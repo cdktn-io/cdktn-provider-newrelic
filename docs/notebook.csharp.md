@@ -4,7 +4,7 @@
 
 ### Notebook <a name="Notebook" id="@cdktn/provider-newrelic.notebook.Notebook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook newrelic_notebook}.
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook newrelic_notebook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.notebook.Notebook.Initializer"></a>
 
@@ -77,6 +77,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.putTimeouts">PutTimeouts</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.resetId">ResetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.resetTimeouts">ResetTimeouts</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.resetVariables">ResetVariables</a></code> | *No description.* |
 
 ---
 
@@ -413,6 +414,12 @@ private void ResetId()
 private void ResetTimeouts()
 ```
 
+##### `ResetVariables` <a name="ResetVariables" id="@cdktn/provider-newrelic.notebook.Notebook.resetVariables"></a>
+
+```csharp
+private void ResetVariables()
+```
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -516,7 +523,7 @@ The construct id used in the generated config for the Notebook to import.
 
 The id of the existing Notebook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -554,9 +561,11 @@ Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.idInput">IdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.timeoutsInput">TimeoutsInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts">NotebookTimeouts</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.titleInput">TitleInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.variablesInput">VariablesInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.content">Content</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.id">Id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.title">Title</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.notebook.Notebook.property.variables">Variables</a></code> | <code>string</code> | *No description.* |
 
 ---
 
@@ -782,6 +791,16 @@ public string TitleInput { get; }
 
 ---
 
+##### `VariablesInput`<sup>Optional</sup> <a name="VariablesInput" id="@cdktn/provider-newrelic.notebook.Notebook.property.variablesInput"></a>
+
+```csharp
+public string VariablesInput { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `Content`<sup>Required</sup> <a name="Content" id="@cdktn/provider-newrelic.notebook.Notebook.property.content"></a>
 
 ```csharp
@@ -806,6 +825,16 @@ public string Id { get; }
 
 ```csharp
 public string Title { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Variables`<sup>Required</sup> <a name="Variables" id="@cdktn/provider-newrelic.notebook.Notebook.property.variables"></a>
+
+```csharp
+public string Variables { get; }
 ```
 
 - *Type:* string
@@ -850,7 +879,8 @@ new NotebookConfig {
     string Content,
     string Title,
     string Id = null,
-    NotebookTimeouts Timeouts = null
+    NotebookTimeouts Timeouts = null,
+    string Variables = null
 };
 ```
 
@@ -867,8 +897,9 @@ new NotebookConfig {
 | <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.content">Content</a></code> | <code>string</code> | The notebook body as a JSON string. Accepts a raw JSON string, a file() reference, or a jsonencode({...}) expression. |
 | <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.title">Title</a></code> | <code>string</code> | The title of the notebook. |
-| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#id Notebook#id}. |
+| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#id Notebook#id}. |
 | <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts">NotebookTimeouts</a></code> | timeouts block. |
+| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookConfig.property.variables">Variables</a></code> | <code>string</code> | Variable definitions for the notebook as a JSON array string. |
 
 ---
 
@@ -952,7 +983,7 @@ public string Content { get; set; }
 
 The notebook body as a JSON string. Accepts a raw JSON string, a file() reference, or a jsonencode({...}) expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#content Notebook#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#content Notebook#content}
 
 ---
 
@@ -966,7 +997,7 @@ public string Title { get; set; }
 
 The title of the notebook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#title Notebook#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#title Notebook#title}
 
 ---
 
@@ -978,7 +1009,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#id Notebook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#id Notebook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -995,7 +1026,23 @@ public NotebookTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#timeouts Notebook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#timeouts Notebook#timeouts}
+
+---
+
+##### `Variables`<sup>Optional</sup> <a name="Variables" id="@cdktn/provider-newrelic.notebook.NotebookConfig.property.variables"></a>
+
+```csharp
+public string Variables { get; set; }
+```
+
+- *Type:* string
+
+Variable definitions for the notebook as a JSON array string.
+
+Variables appear in the notebook's variables bar and can be referenced in widget queries using {{variableName}} syntax. Accepts a raw JSON string or a jsonencode([...]) expression.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#variables Notebook#variables}
 
 ---
 
@@ -1017,9 +1064,9 @@ new NotebookTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#create Notebook#create}. |
-| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#delete Notebook#delete}. |
-| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#update Notebook#update}. |
+| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#create Notebook#create}. |
+| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#delete Notebook#delete}. |
+| <code><a href="#@cdktn/provider-newrelic.notebook.NotebookTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#update Notebook#update}. |
 
 ---
 
@@ -1031,7 +1078,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#create Notebook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#create Notebook#create}.
 
 ---
 
@@ -1043,7 +1090,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#delete Notebook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#delete Notebook#delete}.
 
 ---
 
@@ -1055,7 +1102,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.2/docs/resources/notebook#update Notebook#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/notebook#update Notebook#update}.
 
 ---
 
