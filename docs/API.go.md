@@ -42,6 +42,7 @@ The following submodules are available:
 - [dataNewrelicKeyTransaction](./dataNewrelicKeyTransaction.go.md)
 - [dataNewrelicNotebook](./dataNewrelicNotebook.go.md)
 - [dataNewrelicNotificationDestination](./dataNewrelicNotificationDestination.go.md)
+- [dataNewrelicNrqlAlertConditionTemplate](./dataNewrelicNrqlAlertConditionTemplate.go.md)
 - [dataNewrelicObfuscationExpression](./dataNewrelicObfuscationExpression.go.md)
 - [dataNewrelicServiceLevelAlertHelper](./dataNewrelicServiceLevelAlertHelper.go.md)
 - [dataNewrelicSyntheticsPrivateLocation](./dataNewrelicSyntheticsPrivateLocation.go.md)

@@ -42,6 +42,7 @@ The following submodules are available:
 - [dataNewrelicKeyTransaction](./dataNewrelicKeyTransaction.java.md)
 - [dataNewrelicNotebook](./dataNewrelicNotebook.java.md)
 - [dataNewrelicNotificationDestination](./dataNewrelicNotificationDestination.java.md)
+- [dataNewrelicNrqlAlertConditionTemplate](./dataNewrelicNrqlAlertConditionTemplate.java.md)
 - [dataNewrelicObfuscationExpression](./dataNewrelicObfuscationExpression.java.md)
 - [dataNewrelicServiceLevelAlertHelper](./dataNewrelicServiceLevelAlertHelper.java.md)
 - [dataNewrelicSyntheticsPrivateLocation](./dataNewrelicSyntheticsPrivateLocation.java.md)

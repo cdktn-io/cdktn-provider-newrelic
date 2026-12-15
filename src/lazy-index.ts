@@ -90,6 +90,7 @@ Object.defineProperty(exports, 'dataNewrelicGroup', { get: function () { return 
 Object.defineProperty(exports, 'dataNewrelicKeyTransaction', { get: function () { return require('./data-newrelic-key-transaction'); } });
 Object.defineProperty(exports, 'dataNewrelicNotebook', { get: function () { return require('./data-newrelic-notebook'); } });
 Object.defineProperty(exports, 'dataNewrelicNotificationDestination', { get: function () { return require('./data-newrelic-notification-destination'); } });
+Object.defineProperty(exports, 'dataNewrelicNrqlAlertConditionTemplate', { get: function () { return require('./data-newrelic-nrql-alert-condition-template'); } });
 Object.defineProperty(exports, 'dataNewrelicObfuscationExpression', { get: function () { return require('./data-newrelic-obfuscation-expression'); } });
 Object.defineProperty(exports, 'dataNewrelicServiceLevelAlertHelper', { get: function () { return require('./data-newrelic-service-level-alert-helper'); } });
 Object.defineProperty(exports, 'dataNewrelicSyntheticsPrivateLocation', { get: function () { return require('./data-newrelic-synthetics-private-location'); } });

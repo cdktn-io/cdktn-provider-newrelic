@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition
+// https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,83 +15,83 @@ export interface NrqlAlertConditionConfig extends cdktn.TerraformMetaArguments {
   /**
   * The New Relic account ID for managing your NRQL alert conditions.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
   */
   readonly accountId?: number;
   /**
   * How long we wait for data that belongs in each aggregation window. Depending on your data, a longer delay may increase accuracy but delay notifications. Use aggregationDelay with the EVENT_FLOW and CADENCE aggregation methods.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
   */
   readonly aggregationDelay?: string;
   /**
   * The method that determines when we consider an aggregation window to be complete so that we can evaluate the signal for incidents. Default is EVENT_FLOW.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
   */
   readonly aggregationMethod?: string;
   /**
   * How long we wait after each data point arrives to make sure we've processed the whole batch. Use aggregationTimer with the EVENT_TIMER aggregation method.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
   */
   readonly aggregationTimer?: string;
   /**
   * The duration of the time window used to evaluate the NRQL query, in seconds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
   */
   readonly aggregationWindow?: number;
   /**
   * The baseline direction of a baseline NRQL alert condition. Valid values are: 'LOWER_ONLY', 'UPPER_AND_LOWER', 'UPPER_ONLY' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
   */
   readonly baselineDirection?: string;
   /**
   * Whether to close all open incidents when the signal expires.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
   */
   readonly closeViolationsOnExpiration?: boolean | cdktn.IResolvable;
   /**
   * The description of the NRQL alert condition.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
   */
   readonly description?: string;
   /**
   * Whether or not to enable the alert condition.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * How long we wait until the signal starts evaluating. The maximum delay is 7200 seconds (120 minutes). To turn off the delay, set it to 0 or leave it out.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
   */
   readonly evaluationDelay?: number;
   /**
   * The amount of time (in seconds) to wait before considering the signal expired.  Must be in the range of 30 to 172800 (inclusive)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
   */
   readonly expirationDuration?: number;
   /**
   * Which strategy to use when filling gaps in the signal. If static, the 'fill value' will be used for filling gaps in the signal. Valid values are: 'NONE', 'LAST_VALUE', or 'STATIC' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
   */
   readonly fillOption?: string;
   /**
   * If using the 'static' fill option, this value will be used for filling gaps in the signal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
   */
   readonly fillValue?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -100,109 +100,115 @@ export interface NrqlAlertConditionConfig extends cdktn.TerraformMetaArguments {
   /**
   * Whether to ignore expected termination of a signal when considering whether to create a loss of signal incident
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
   */
   readonly ignoreOnExpectedTermination?: boolean | cdktn.IResolvable;
   /**
-  * The title of the condition.
+  * The title of the condition. Required without a template.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
   */
-  readonly name: string;
+  readonly name?: string;
   /**
   * Whether to create a new incident to capture that the signal expired.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
   */
   readonly openViolationOnExpiration?: boolean | cdktn.IResolvable;
   /**
   * The ID of the policy where this condition should be used.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
   */
   readonly policyId: number;
   /**
   * Runbook URL to display in notifications.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
   */
   readonly runbookUrl?: string;
   /**
   * Seasonality under which a condition's signal(s) are evaluated. Valid values are: 'NEW_RELIC_CALCULATION', 'HOURLY', 'DAILY', 'WEEKLY', or 'NONE'. To have New Relic calculate seasonality automatically, set to 'NEW_RELIC_CALCULATION' (default). To turn off seasonality completely, set to 'NONE'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
   */
   readonly signalSeasonality?: string;
   /**
   * The duration of overlapping time windows used to smooth the chart line, in seconds. Must be a factor of `aggregation_window` and less than the aggregation window. If `aggregation_window` is less than or equal to 3600 seconds, it should be greater or equal to 30 seconds. If `aggregation_window` is greater than 3600 seconds but less than 7200 seconds, it should be greater or equal to `aggregation_window / 120`.  If `aggregation_window` is greater than 7200 seconds, it should be greater or equal to `aggregation_window / 24
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
   */
   readonly slideBy?: number;
   /**
   * BETA PREVIEW: the `target_entity` field is in limited release and only enabled for preview on a per-account basis. - The GUID of the entity explicitly targeted by the condition. Issues triggered by this condition will affect the health status of this entity instead of having the affected entity detected automatically
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
   */
   readonly targetEntity?: string;
   /**
   * This field allows you to create a custom title to be used when incidents are opened by the condition. Setting this field will override the default title. Must be Handlebars format.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
   */
   readonly titleTemplate?: string;
   /**
   * The type of NRQL alert condition to create. Valid values are: 'static', 'baseline', 'outlier'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
   */
   readonly type?: string;
   /**
   * Sets a time limit, in hours, that will automatically force-close a long-lasting incident after the time limit you select. Possible values are 'ONE_HOUR', 'TWO_HOURS', 'FOUR_HOURS', 'EIGHT_HOURS', 'TWELVE_HOURS', 'TWENTY_FOUR_HOURS', 'THIRTY_DAYS' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
   */
   readonly violationTimeLimit?: string;
   /**
   * Sets a time limit, in seconds, that will automatically force-close a long-lasting incident after the time limit you select.  Must be in the range of 300 to 2592000 (inclusive)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
   */
   readonly violationTimeLimitSeconds?: number;
   /**
   * critical block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
   */
   readonly critical?: NrqlAlertConditionCritical;
   /**
   * nrql block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
   */
-  readonly nrql: NrqlAlertConditionNrql;
+  readonly nrql?: NrqlAlertConditionNrql;
   /**
   * outlier_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
   */
   readonly outlierConfiguration?: NrqlAlertConditionOutlierConfiguration;
   /**
+  * template block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#template NrqlAlertCondition#template}
+  */
+  readonly template?: NrqlAlertConditionTemplate;
+  /**
   * term block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
   */
   readonly term?: NrqlAlertConditionTerm[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
   */
   readonly timeouts?: NrqlAlertConditionTimeouts;
   /**
   * warning block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
   */
   readonly warning?: NrqlAlertConditionWarning;
 }
@@ -210,13 +216,13 @@ export interface NrqlAlertConditionCriticalPrediction {
   /**
   * BETA PREVIEW: the `predict_by` field is in limited release and only enabled for preview on a per-account basis. - The duration, in seconds, that the prediction should look into the future.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
   */
   readonly predictBy?: number;
   /**
   * BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and only enabled for preview on a per-account basis. - If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
   */
   readonly preferPredictionViolation?: boolean | cdktn.IResolvable;
 }
@@ -327,61 +333,555 @@ export class NrqlAlertConditionCriticalPredictionOutputReference extends cdktn.C
     return this._preferPredictionViolation;
   }
 }
+export interface NrqlAlertConditionCriticalThresholdGeneration {
+  /**
+  * The highest threshold generation may produce.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#max_value NrqlAlertCondition#max_value}
+  */
+  readonly maxValue?: string;
+  /**
+  * The lowest threshold generation may produce.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#min_value NrqlAlertCondition#min_value}
+  */
+  readonly minValue?: string;
+  /**
+  * Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#multiplier NrqlAlertCondition#multiplier}
+  */
+  readonly multiplier?: string;
+  /**
+  * Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_scope NrqlAlertCondition#threshold_scope}
+  */
+  readonly thresholdScope?: string[];
+}
+
+export function nrqlAlertConditionCriticalThresholdGenerationToTerraform(struct?: NrqlAlertConditionCriticalThresholdGenerationOutputReference | NrqlAlertConditionCriticalThresholdGeneration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    max_value: cdktn.stringToTerraform(struct!.maxValue),
+    min_value: cdktn.stringToTerraform(struct!.minValue),
+    multiplier: cdktn.stringToTerraform(struct!.multiplier),
+    threshold_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.thresholdScope),
+  }
+}
+
+
+export function nrqlAlertConditionCriticalThresholdGenerationToHclTerraform(struct?: NrqlAlertConditionCriticalThresholdGenerationOutputReference | NrqlAlertConditionCriticalThresholdGeneration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    max_value: {
+      value: cdktn.stringToHclTerraform(struct!.maxValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    min_value: {
+      value: cdktn.stringToHclTerraform(struct!.minValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    multiplier: {
+      value: cdktn.stringToHclTerraform(struct!.multiplier),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    threshold_scope: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.thresholdScope),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionCriticalThresholdGenerationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NrqlAlertConditionCriticalThresholdGeneration | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._maxValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxValue = this._maxValue;
+    }
+    if (this._minValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minValue = this._minValue;
+    }
+    if (this._multiplier !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.multiplier = this._multiplier;
+    }
+    if (this._thresholdScope !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.thresholdScope = this._thresholdScope;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionCriticalThresholdGeneration | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._maxValue = undefined;
+      this._minValue = undefined;
+      this._multiplier = undefined;
+      this._thresholdScope = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._maxValue = value.maxValue;
+      this._minValue = value.minValue;
+      this._multiplier = value.multiplier;
+      this._thresholdScope = value.thresholdScope;
+    }
+  }
+
+  // max_value - computed: false, optional: true, required: false
+  private _maxValue?: string; 
+  public get maxValue() {
+    return this.getStringAttribute('max_value');
+  }
+  public set maxValue(value: string) {
+    this._maxValue = value;
+  }
+  public resetMaxValue() {
+    this._maxValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxValueInput() {
+    return this._maxValue;
+  }
+
+  // min_value - computed: false, optional: true, required: false
+  private _minValue?: string; 
+  public get minValue() {
+    return this.getStringAttribute('min_value');
+  }
+  public set minValue(value: string) {
+    this._minValue = value;
+  }
+  public resetMinValue() {
+    this._minValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minValueInput() {
+    return this._minValue;
+  }
+
+  // multiplier - computed: false, optional: true, required: false
+  private _multiplier?: string; 
+  public get multiplier() {
+    return this.getStringAttribute('multiplier');
+  }
+  public set multiplier(value: string) {
+    this._multiplier = value;
+  }
+  public resetMultiplier() {
+    this._multiplier = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get multiplierInput() {
+    return this._multiplier;
+  }
+
+  // threshold_scope - computed: false, optional: true, required: false
+  private _thresholdScope?: string[]; 
+  public get thresholdScope() {
+    return this.getListAttribute('threshold_scope');
+  }
+  public set thresholdScope(value: string[]) {
+    this._thresholdScope = value;
+  }
+  public resetThresholdScope() {
+    this._thresholdScope = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdScopeInput() {
+    return this._thresholdScope;
+  }
+}
+export interface NrqlAlertConditionCriticalUserDefinedThresholdFacet {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
+  */
+  readonly name: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}
+  */
+  readonly value?: string;
+}
+
+export function nrqlAlertConditionCriticalUserDefinedThresholdFacetToTerraform(struct?: NrqlAlertConditionCriticalUserDefinedThresholdFacet | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    name: cdktn.stringToTerraform(struct!.name),
+    value: cdktn.stringToTerraform(struct!.value),
+  }
+}
+
+
+export function nrqlAlertConditionCriticalUserDefinedThresholdFacetToHclTerraform(struct?: NrqlAlertConditionCriticalUserDefinedThresholdFacet | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    value: {
+      value: cdktn.stringToHclTerraform(struct!.value),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): NrqlAlertConditionCriticalUserDefinedThresholdFacet | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._value !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.value = this._value;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionCriticalUserDefinedThresholdFacet | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._name = undefined;
+      this._value = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._name = value.name;
+      this._value = value.value;
+    }
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // value - computed: false, optional: true, required: false
+  private _value?: string; 
+  public get value() {
+    return this.getStringAttribute('value');
+  }
+  public set value(value: string) {
+    this._value = value;
+  }
+  public resetValue() {
+    this._value = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get valueInput() {
+    return this._value;
+  }
+}
+
+export class NrqlAlertConditionCriticalUserDefinedThresholdFacetList extends cdktn.ComplexList {
+  public internalValue? : NrqlAlertConditionCriticalUserDefinedThresholdFacet[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference {
+    return new NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface NrqlAlertConditionCriticalUserDefinedThreshold {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+  */
+  readonly threshold: number;
+  /**
+  * facet block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#facet NrqlAlertCondition#facet}
+  */
+  readonly facet: NrqlAlertConditionCriticalUserDefinedThresholdFacet[] | cdktn.IResolvable;
+}
+
+export function nrqlAlertConditionCriticalUserDefinedThresholdToTerraform(struct?: NrqlAlertConditionCriticalUserDefinedThreshold | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    threshold: cdktn.numberToTerraform(struct!.threshold),
+    facet: cdktn.listMapper(nrqlAlertConditionCriticalUserDefinedThresholdFacetToTerraform, true)(struct!.facet),
+  }
+}
+
+
+export function nrqlAlertConditionCriticalUserDefinedThresholdToHclTerraform(struct?: NrqlAlertConditionCriticalUserDefinedThreshold | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    threshold: {
+      value: cdktn.numberToHclTerraform(struct!.threshold),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    facet: {
+      value: cdktn.listMapperHcl(nrqlAlertConditionCriticalUserDefinedThresholdFacetToHclTerraform, true)(struct!.facet),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionCriticalUserDefinedThresholdFacetList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionCriticalUserDefinedThresholdOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): NrqlAlertConditionCriticalUserDefinedThreshold | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._threshold !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.threshold = this._threshold;
+    }
+    if (this._facet?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.facet = this._facet?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionCriticalUserDefinedThreshold | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._threshold = undefined;
+      this._facet.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._threshold = value.threshold;
+      this._facet.internalValue = value.facet;
+    }
+  }
+
+  // threshold - computed: false, optional: false, required: true
+  private _threshold?: number; 
+  public get threshold() {
+    return this.getNumberAttribute('threshold');
+  }
+  public set threshold(value: number) {
+    this._threshold = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdInput() {
+    return this._threshold;
+  }
+
+  // facet - computed: false, optional: false, required: true
+  private _facet = new NrqlAlertConditionCriticalUserDefinedThresholdFacetList(this, "facet", false);
+  public get facet() {
+    return this._facet;
+  }
+  public putFacet(value: NrqlAlertConditionCriticalUserDefinedThresholdFacet[] | cdktn.IResolvable) {
+    this._facet.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get facetInput() {
+    return this._facet.internalValue;
+  }
+}
+
+export class NrqlAlertConditionCriticalUserDefinedThresholdList extends cdktn.ComplexList {
+  public internalValue? : NrqlAlertConditionCriticalUserDefinedThreshold[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): NrqlAlertConditionCriticalUserDefinedThresholdOutputReference {
+    return new NrqlAlertConditionCriticalUserDefinedThresholdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface NrqlAlertConditionCritical {
   /**
   * BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. When set to true, violations will not create events.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
   */
   readonly disableEventCreation?: boolean | cdktn.IResolvable;
   /**
   * Violations will not change system health status for this term.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
   */
   readonly disableHealthStatusReporting?: boolean | cdktn.IResolvable;
   /**
   * In minutes, must be in the range of 1 to 120 (inclusive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
   */
   readonly duration?: number;
   /**
   * One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
   */
   readonly operator?: string;
   /**
-  * For baseline conditions must be in range [1, 1000].
+  * Required without a template. For baseline conditions must be in range [1, 1000].
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
   */
-  readonly threshold: number;
+  readonly threshold?: number;
   /**
   * The duration, in seconds, that the threshold must violate in order to create an incident. Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
   */
   readonly thresholdDuration?: number;
   /**
   * The criteria for how many data points must be in violation for the specified threshold duration. Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
   */
   readonly thresholdOccurrences?: string;
   /**
   * Valid values are: 'all' or 'any'
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
   */
   readonly timeFunction?: string;
   /**
   * prediction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
   */
   readonly prediction?: NrqlAlertConditionCriticalPrediction;
+  /**
+  * threshold_generation block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_generation NrqlAlertCondition#threshold_generation}
+  */
+  readonly thresholdGeneration?: NrqlAlertConditionCriticalThresholdGeneration;
+  /**
+  * user_defined_threshold block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#user_defined_threshold NrqlAlertCondition#user_defined_threshold}
+  */
+  readonly userDefinedThreshold?: NrqlAlertConditionCriticalUserDefinedThreshold[] | cdktn.IResolvable;
 }
 
 export function nrqlAlertConditionCriticalToTerraform(struct?: NrqlAlertConditionCriticalOutputReference | NrqlAlertConditionCritical): any {
@@ -399,6 +899,8 @@ export function nrqlAlertConditionCriticalToTerraform(struct?: NrqlAlertConditio
     threshold_occurrences: cdktn.stringToTerraform(struct!.thresholdOccurrences),
     time_function: cdktn.stringToTerraform(struct!.timeFunction),
     prediction: nrqlAlertConditionCriticalPredictionToTerraform(struct!.prediction),
+    threshold_generation: nrqlAlertConditionCriticalThresholdGenerationToTerraform(struct!.thresholdGeneration),
+    user_defined_threshold: cdktn.listMapper(nrqlAlertConditionCriticalUserDefinedThresholdToTerraform, true)(struct!.userDefinedThreshold),
   }
 }
 
@@ -463,6 +965,18 @@ export function nrqlAlertConditionCriticalToHclTerraform(struct?: NrqlAlertCondi
       type: "set",
       storageClassType: "NrqlAlertConditionCriticalPredictionList",
     },
+    threshold_generation: {
+      value: nrqlAlertConditionCriticalThresholdGenerationToHclTerraform(struct!.thresholdGeneration),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionCriticalThresholdGenerationList",
+    },
+    user_defined_threshold: {
+      value: cdktn.listMapperHcl(nrqlAlertConditionCriticalUserDefinedThresholdToHclTerraform, true)(struct!.userDefinedThreshold),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionCriticalUserDefinedThresholdList",
+    },
   };
 
   // remove undefined attributes
@@ -519,6 +1033,14 @@ export class NrqlAlertConditionCriticalOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.prediction = this._prediction?.internalValue;
     }
+    if (this._thresholdGeneration?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.thresholdGeneration = this._thresholdGeneration?.internalValue;
+    }
+    if (this._userDefinedThreshold?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.userDefinedThreshold = this._userDefinedThreshold?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -534,6 +1056,8 @@ export class NrqlAlertConditionCriticalOutputReference extends cdktn.ComplexObje
       this._thresholdOccurrences = undefined;
       this._timeFunction = undefined;
       this._prediction.internalValue = undefined;
+      this._thresholdGeneration.internalValue = undefined;
+      this._userDefinedThreshold.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -546,6 +1070,8 @@ export class NrqlAlertConditionCriticalOutputReference extends cdktn.ComplexObje
       this._thresholdOccurrences = value.thresholdOccurrences;
       this._timeFunction = value.timeFunction;
       this._prediction.internalValue = value.prediction;
+      this._thresholdGeneration.internalValue = value.thresholdGeneration;
+      this._userDefinedThreshold.internalValue = value.userDefinedThreshold;
     }
   }
 
@@ -613,13 +1139,16 @@ export class NrqlAlertConditionCriticalOutputReference extends cdktn.ComplexObje
     return this._operator;
   }
 
-  // threshold - computed: false, optional: false, required: true
+  // threshold - computed: false, optional: true, required: false
   private _threshold?: number; 
   public get threshold() {
     return this.getNumberAttribute('threshold');
   }
   public set threshold(value: number) {
     this._threshold = value;
+  }
+  public resetThreshold() {
+    this._threshold = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get thresholdInput() {
@@ -689,28 +1218,60 @@ export class NrqlAlertConditionCriticalOutputReference extends cdktn.ComplexObje
   public get predictionInput() {
     return this._prediction.internalValue;
   }
+
+  // threshold_generation - computed: false, optional: true, required: false
+  private _thresholdGeneration = new NrqlAlertConditionCriticalThresholdGenerationOutputReference(this, "threshold_generation");
+  public get thresholdGeneration() {
+    return this._thresholdGeneration;
+  }
+  public putThresholdGeneration(value: NrqlAlertConditionCriticalThresholdGeneration) {
+    this._thresholdGeneration.internalValue = value;
+  }
+  public resetThresholdGeneration() {
+    this._thresholdGeneration.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdGenerationInput() {
+    return this._thresholdGeneration.internalValue;
+  }
+
+  // user_defined_threshold - computed: false, optional: true, required: false
+  private _userDefinedThreshold = new NrqlAlertConditionCriticalUserDefinedThresholdList(this, "user_defined_threshold", false);
+  public get userDefinedThreshold() {
+    return this._userDefinedThreshold;
+  }
+  public putUserDefinedThreshold(value: NrqlAlertConditionCriticalUserDefinedThreshold[] | cdktn.IResolvable) {
+    this._userDefinedThreshold.internalValue = value;
+  }
+  public resetUserDefinedThreshold() {
+    this._userDefinedThreshold.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get userDefinedThresholdInput() {
+    return this._userDefinedThreshold.internalValue;
+  }
 }
 export interface NrqlAlertConditionNrql {
   /**
   * The New Relic account ID to use as the basis for the NRQL alert condition's `query`; will default to `account_id` if unspecified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#data_account_id NrqlAlertCondition#data_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#data_account_id NrqlAlertCondition#data_account_id}
   */
   readonly dataAccountId?: number;
   /**
   * NRQL queries are evaluated in one-minute time windows. The start time depends on the value you provide in the NRQL condition's `evaluation_offset`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_offset NrqlAlertCondition#evaluation_offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_offset NrqlAlertCondition#evaluation_offset}
   */
   readonly evaluationOffset?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}
   */
   readonly query: string;
   /**
   * NRQL queries are evaluated in one-minute time windows. The start time depends on the value you provide in the NRQL condition's `since_value`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#since_value NrqlAlertCondition#since_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#since_value NrqlAlertCondition#since_value}
   */
   readonly sinceValue?: string;
 }
@@ -880,19 +1441,19 @@ export interface NrqlAlertConditionOutlierConfigurationDbscan {
   /**
   * BETA PREVIEW: the `epsilon` field is in limited release and only enabled for preview on a per-account basis. - Radius (distance threshold) for DBSCAN in the units of the query result. Smaller values tighten clusters; larger values broaden them. Must be > 0.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#epsilon NrqlAlertCondition#epsilon}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#epsilon NrqlAlertCondition#epsilon}
   */
   readonly epsilon: number;
   /**
   * BETA PREVIEW: the `evaluation_group_facet` field is in limited release and only enabled for preview on a per-account basis. - Optional NRQL facet attribute used to segment data into groups (e.g. `host`, `region`) before running outlier detection. Omit to evaluate all results together.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_group_facet NrqlAlertCondition#evaluation_group_facet}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_group_facet NrqlAlertCondition#evaluation_group_facet}
   */
   readonly evaluationGroupFacet?: string;
   /**
   * BETA PREVIEW: the `minimum_points` field is in limited release and only enabled for preview on a per-account basis. - Minimum number of neighboring points needed to form a cluster. Must be >= 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#minimum_points NrqlAlertCondition#minimum_points}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#minimum_points NrqlAlertCondition#minimum_points}
   */
   readonly minimumPoints: number;
 }
@@ -1030,7 +1591,7 @@ export interface NrqlAlertConditionOutlierConfiguration {
   /**
   * dbscan block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#dbscan NrqlAlertCondition#dbscan}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#dbscan NrqlAlertCondition#dbscan}
   */
   readonly dbscan: NrqlAlertConditionOutlierConfigurationDbscan;
 }
@@ -1109,17 +1670,135 @@ export class NrqlAlertConditionOutlierConfigurationOutputReference extends cdktn
     return this._dbscan.internalValue;
   }
 }
+export interface NrqlAlertConditionTemplate {
+  /**
+  * The template's id.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}
+  *
+  * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
+  * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+  */
+  readonly id: string;
+  /**
+  * The template revision. Changing it replaces the condition.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#version NrqlAlertCondition#version}
+  */
+  readonly version: number;
+}
+
+export function nrqlAlertConditionTemplateToTerraform(struct?: NrqlAlertConditionTemplateOutputReference | NrqlAlertConditionTemplate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    id: cdktn.stringToTerraform(struct!.id),
+    version: cdktn.numberToTerraform(struct!.version),
+  }
+}
+
+
+export function nrqlAlertConditionTemplateToHclTerraform(struct?: NrqlAlertConditionTemplateOutputReference | NrqlAlertConditionTemplate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    id: {
+      value: cdktn.stringToHclTerraform(struct!.id),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    version: {
+      value: cdktn.numberToHclTerraform(struct!.version),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionTemplateOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NrqlAlertConditionTemplate | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._id !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.id = this._id;
+    }
+    if (this._version !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.version = this._version;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionTemplate | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._id = undefined;
+      this._version = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._id = value.id;
+      this._version = value.version;
+    }
+  }
+
+  // id - computed: false, optional: false, required: true
+  private _id?: string; 
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+  public set id(value: string) {
+    this._id = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get idInput() {
+    return this._id;
+  }
+
+  // version - computed: false, optional: false, required: true
+  private _version?: number; 
+  public get version() {
+    return this.getNumberAttribute('version');
+  }
+  public set version(value: number) {
+    this._version = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get versionInput() {
+    return this._version;
+  }
+}
 export interface NrqlAlertConditionTermPrediction {
   /**
   * BETA PREVIEW: the `predict_by` field is in limited release and only enabled for preview on a per-account basis. - The duration, in seconds, that the prediction should look into the future.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
   */
   readonly predictBy?: number;
   /**
   * BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and only enabled for preview on a per-account basis. - If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
   */
   readonly preferPredictionViolation?: boolean | cdktn.IResolvable;
 }
@@ -1234,61 +1913,61 @@ export interface NrqlAlertConditionTerm {
   /**
   * BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. When set to true, violations will not create events.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
   */
   readonly disableEventCreation?: boolean | cdktn.IResolvable;
   /**
   * Violations will not change system health status for this term.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
   */
   readonly disableHealthStatusReporting?: boolean | cdktn.IResolvable;
   /**
   * In minutes, must be in the range of 1 to 120 (inclusive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
   */
   readonly duration?: number;
   /**
   * One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
   */
   readonly operator?: string;
   /**
   * One of (critical, warning). Defaults to 'critical'. At least one condition term must have priority set to 'critical'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#priority NrqlAlertCondition#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#priority NrqlAlertCondition#priority}
   */
   readonly priority?: string;
   /**
-  * For baseline conditions must be in range [1, 1000].
+  * Required without a template. For baseline conditions must be in range [1, 1000].
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
   */
   readonly threshold: number;
   /**
   * The duration, in seconds, that the threshold must violate in order to create an incident. Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
   */
   readonly thresholdDuration?: number;
   /**
   * The criteria for how many data points must be in violation for the specified threshold duration. Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
   */
   readonly thresholdOccurrences?: string;
   /**
   * Valid values are: 'all' or 'any'
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
   */
   readonly timeFunction?: string;
   /**
   * prediction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
   */
   readonly prediction?: NrqlAlertConditionTermPrediction;
 }
@@ -1662,7 +2341,7 @@ export class NrqlAlertConditionTermList extends cdktn.ComplexList {
 }
 export interface NrqlAlertConditionTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}
   */
   readonly create?: string;
 }
@@ -1758,13 +2437,13 @@ export interface NrqlAlertConditionWarningPrediction {
   /**
   * BETA PREVIEW: the `predict_by` field is in limited release and only enabled for preview on a per-account basis. - The duration, in seconds, that the prediction should look into the future.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
   */
   readonly predictBy?: number;
   /**
   * BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and only enabled for preview on a per-account basis. - If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
   */
   readonly preferPredictionViolation?: boolean | cdktn.IResolvable;
 }
@@ -1875,61 +2554,555 @@ export class NrqlAlertConditionWarningPredictionOutputReference extends cdktn.Co
     return this._preferPredictionViolation;
   }
 }
+export interface NrqlAlertConditionWarningThresholdGeneration {
+  /**
+  * The highest threshold generation may produce.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#max_value NrqlAlertCondition#max_value}
+  */
+  readonly maxValue?: string;
+  /**
+  * The lowest threshold generation may produce.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#min_value NrqlAlertCondition#min_value}
+  */
+  readonly minValue?: string;
+  /**
+  * Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#multiplier NrqlAlertCondition#multiplier}
+  */
+  readonly multiplier?: string;
+  /**
+  * Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_scope NrqlAlertCondition#threshold_scope}
+  */
+  readonly thresholdScope?: string[];
+}
+
+export function nrqlAlertConditionWarningThresholdGenerationToTerraform(struct?: NrqlAlertConditionWarningThresholdGenerationOutputReference | NrqlAlertConditionWarningThresholdGeneration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    max_value: cdktn.stringToTerraform(struct!.maxValue),
+    min_value: cdktn.stringToTerraform(struct!.minValue),
+    multiplier: cdktn.stringToTerraform(struct!.multiplier),
+    threshold_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.thresholdScope),
+  }
+}
+
+
+export function nrqlAlertConditionWarningThresholdGenerationToHclTerraform(struct?: NrqlAlertConditionWarningThresholdGenerationOutputReference | NrqlAlertConditionWarningThresholdGeneration): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    max_value: {
+      value: cdktn.stringToHclTerraform(struct!.maxValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    min_value: {
+      value: cdktn.stringToHclTerraform(struct!.minValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    multiplier: {
+      value: cdktn.stringToHclTerraform(struct!.multiplier),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    threshold_scope: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.thresholdScope),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionWarningThresholdGenerationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): NrqlAlertConditionWarningThresholdGeneration | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._maxValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.maxValue = this._maxValue;
+    }
+    if (this._minValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.minValue = this._minValue;
+    }
+    if (this._multiplier !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.multiplier = this._multiplier;
+    }
+    if (this._thresholdScope !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.thresholdScope = this._thresholdScope;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionWarningThresholdGeneration | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._maxValue = undefined;
+      this._minValue = undefined;
+      this._multiplier = undefined;
+      this._thresholdScope = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._maxValue = value.maxValue;
+      this._minValue = value.minValue;
+      this._multiplier = value.multiplier;
+      this._thresholdScope = value.thresholdScope;
+    }
+  }
+
+  // max_value - computed: false, optional: true, required: false
+  private _maxValue?: string; 
+  public get maxValue() {
+    return this.getStringAttribute('max_value');
+  }
+  public set maxValue(value: string) {
+    this._maxValue = value;
+  }
+  public resetMaxValue() {
+    this._maxValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get maxValueInput() {
+    return this._maxValue;
+  }
+
+  // min_value - computed: false, optional: true, required: false
+  private _minValue?: string; 
+  public get minValue() {
+    return this.getStringAttribute('min_value');
+  }
+  public set minValue(value: string) {
+    this._minValue = value;
+  }
+  public resetMinValue() {
+    this._minValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get minValueInput() {
+    return this._minValue;
+  }
+
+  // multiplier - computed: false, optional: true, required: false
+  private _multiplier?: string; 
+  public get multiplier() {
+    return this.getStringAttribute('multiplier');
+  }
+  public set multiplier(value: string) {
+    this._multiplier = value;
+  }
+  public resetMultiplier() {
+    this._multiplier = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get multiplierInput() {
+    return this._multiplier;
+  }
+
+  // threshold_scope - computed: false, optional: true, required: false
+  private _thresholdScope?: string[]; 
+  public get thresholdScope() {
+    return this.getListAttribute('threshold_scope');
+  }
+  public set thresholdScope(value: string[]) {
+    this._thresholdScope = value;
+  }
+  public resetThresholdScope() {
+    this._thresholdScope = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdScopeInput() {
+    return this._thresholdScope;
+  }
+}
+export interface NrqlAlertConditionWarningUserDefinedThresholdFacet {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
+  */
+  readonly name: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}
+  */
+  readonly value?: string;
+}
+
+export function nrqlAlertConditionWarningUserDefinedThresholdFacetToTerraform(struct?: NrqlAlertConditionWarningUserDefinedThresholdFacet | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    name: cdktn.stringToTerraform(struct!.name),
+    value: cdktn.stringToTerraform(struct!.value),
+  }
+}
+
+
+export function nrqlAlertConditionWarningUserDefinedThresholdFacetToHclTerraform(struct?: NrqlAlertConditionWarningUserDefinedThresholdFacet | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    value: {
+      value: cdktn.stringToHclTerraform(struct!.value),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): NrqlAlertConditionWarningUserDefinedThresholdFacet | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._value !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.value = this._value;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionWarningUserDefinedThresholdFacet | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._name = undefined;
+      this._value = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._name = value.name;
+      this._value = value.value;
+    }
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // value - computed: false, optional: true, required: false
+  private _value?: string; 
+  public get value() {
+    return this.getStringAttribute('value');
+  }
+  public set value(value: string) {
+    this._value = value;
+  }
+  public resetValue() {
+    this._value = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get valueInput() {
+    return this._value;
+  }
+}
+
+export class NrqlAlertConditionWarningUserDefinedThresholdFacetList extends cdktn.ComplexList {
+  public internalValue? : NrqlAlertConditionWarningUserDefinedThresholdFacet[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference {
+    return new NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface NrqlAlertConditionWarningUserDefinedThreshold {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+  */
+  readonly threshold: number;
+  /**
+  * facet block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#facet NrqlAlertCondition#facet}
+  */
+  readonly facet: NrqlAlertConditionWarningUserDefinedThresholdFacet[] | cdktn.IResolvable;
+}
+
+export function nrqlAlertConditionWarningUserDefinedThresholdToTerraform(struct?: NrqlAlertConditionWarningUserDefinedThreshold | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    threshold: cdktn.numberToTerraform(struct!.threshold),
+    facet: cdktn.listMapper(nrqlAlertConditionWarningUserDefinedThresholdFacetToTerraform, true)(struct!.facet),
+  }
+}
+
+
+export function nrqlAlertConditionWarningUserDefinedThresholdToHclTerraform(struct?: NrqlAlertConditionWarningUserDefinedThreshold | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    threshold: {
+      value: cdktn.numberToHclTerraform(struct!.threshold),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    facet: {
+      value: cdktn.listMapperHcl(nrqlAlertConditionWarningUserDefinedThresholdFacetToHclTerraform, true)(struct!.facet),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionWarningUserDefinedThresholdFacetList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class NrqlAlertConditionWarningUserDefinedThresholdOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): NrqlAlertConditionWarningUserDefinedThreshold | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._threshold !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.threshold = this._threshold;
+    }
+    if (this._facet?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.facet = this._facet?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: NrqlAlertConditionWarningUserDefinedThreshold | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._threshold = undefined;
+      this._facet.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._threshold = value.threshold;
+      this._facet.internalValue = value.facet;
+    }
+  }
+
+  // threshold - computed: false, optional: false, required: true
+  private _threshold?: number; 
+  public get threshold() {
+    return this.getNumberAttribute('threshold');
+  }
+  public set threshold(value: number) {
+    this._threshold = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdInput() {
+    return this._threshold;
+  }
+
+  // facet - computed: false, optional: false, required: true
+  private _facet = new NrqlAlertConditionWarningUserDefinedThresholdFacetList(this, "facet", false);
+  public get facet() {
+    return this._facet;
+  }
+  public putFacet(value: NrqlAlertConditionWarningUserDefinedThresholdFacet[] | cdktn.IResolvable) {
+    this._facet.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get facetInput() {
+    return this._facet.internalValue;
+  }
+}
+
+export class NrqlAlertConditionWarningUserDefinedThresholdList extends cdktn.ComplexList {
+  public internalValue? : NrqlAlertConditionWarningUserDefinedThreshold[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): NrqlAlertConditionWarningUserDefinedThresholdOutputReference {
+    return new NrqlAlertConditionWarningUserDefinedThresholdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface NrqlAlertConditionWarning {
   /**
   * BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. When set to true, violations will not create events.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
   */
   readonly disableEventCreation?: boolean | cdktn.IResolvable;
   /**
   * Violations will not change system health status for this term.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
   */
   readonly disableHealthStatusReporting?: boolean | cdktn.IResolvable;
   /**
   * In minutes, must be in the range of 1 to 120 (inclusive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
   */
   readonly duration?: number;
   /**
   * One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
   */
   readonly operator?: string;
   /**
-  * For baseline conditions must be in range [1, 1000].
+  * Required without a template. For baseline conditions must be in range [1, 1000].
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
   */
-  readonly threshold: number;
+  readonly threshold?: number;
   /**
   * The duration, in seconds, that the threshold must violate in order to create an incident. Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
   */
   readonly thresholdDuration?: number;
   /**
   * The criteria for how many data points must be in violation for the specified threshold duration. Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
   */
   readonly thresholdOccurrences?: string;
   /**
   * Valid values are: 'all' or 'any'
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
   */
   readonly timeFunction?: string;
   /**
   * prediction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
   */
   readonly prediction?: NrqlAlertConditionWarningPrediction;
+  /**
+  * threshold_generation block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_generation NrqlAlertCondition#threshold_generation}
+  */
+  readonly thresholdGeneration?: NrqlAlertConditionWarningThresholdGeneration;
+  /**
+  * user_defined_threshold block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#user_defined_threshold NrqlAlertCondition#user_defined_threshold}
+  */
+  readonly userDefinedThreshold?: NrqlAlertConditionWarningUserDefinedThreshold[] | cdktn.IResolvable;
 }
 
 export function nrqlAlertConditionWarningToTerraform(struct?: NrqlAlertConditionWarningOutputReference | NrqlAlertConditionWarning): any {
@@ -1947,6 +3120,8 @@ export function nrqlAlertConditionWarningToTerraform(struct?: NrqlAlertCondition
     threshold_occurrences: cdktn.stringToTerraform(struct!.thresholdOccurrences),
     time_function: cdktn.stringToTerraform(struct!.timeFunction),
     prediction: nrqlAlertConditionWarningPredictionToTerraform(struct!.prediction),
+    threshold_generation: nrqlAlertConditionWarningThresholdGenerationToTerraform(struct!.thresholdGeneration),
+    user_defined_threshold: cdktn.listMapper(nrqlAlertConditionWarningUserDefinedThresholdToTerraform, true)(struct!.userDefinedThreshold),
   }
 }
 
@@ -2011,6 +3186,18 @@ export function nrqlAlertConditionWarningToHclTerraform(struct?: NrqlAlertCondit
       type: "set",
       storageClassType: "NrqlAlertConditionWarningPredictionList",
     },
+    threshold_generation: {
+      value: nrqlAlertConditionWarningThresholdGenerationToHclTerraform(struct!.thresholdGeneration),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionWarningThresholdGenerationList",
+    },
+    user_defined_threshold: {
+      value: cdktn.listMapperHcl(nrqlAlertConditionWarningUserDefinedThresholdToHclTerraform, true)(struct!.userDefinedThreshold),
+      isBlock: true,
+      type: "list",
+      storageClassType: "NrqlAlertConditionWarningUserDefinedThresholdList",
+    },
   };
 
   // remove undefined attributes
@@ -2067,6 +3254,14 @@ export class NrqlAlertConditionWarningOutputReference extends cdktn.ComplexObjec
       hasAnyValues = true;
       internalValueResult.prediction = this._prediction?.internalValue;
     }
+    if (this._thresholdGeneration?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.thresholdGeneration = this._thresholdGeneration?.internalValue;
+    }
+    if (this._userDefinedThreshold?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.userDefinedThreshold = this._userDefinedThreshold?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -2082,6 +3277,8 @@ export class NrqlAlertConditionWarningOutputReference extends cdktn.ComplexObjec
       this._thresholdOccurrences = undefined;
       this._timeFunction = undefined;
       this._prediction.internalValue = undefined;
+      this._thresholdGeneration.internalValue = undefined;
+      this._userDefinedThreshold.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
@@ -2094,6 +3291,8 @@ export class NrqlAlertConditionWarningOutputReference extends cdktn.ComplexObjec
       this._thresholdOccurrences = value.thresholdOccurrences;
       this._timeFunction = value.timeFunction;
       this._prediction.internalValue = value.prediction;
+      this._thresholdGeneration.internalValue = value.thresholdGeneration;
+      this._userDefinedThreshold.internalValue = value.userDefinedThreshold;
     }
   }
 
@@ -2161,13 +3360,16 @@ export class NrqlAlertConditionWarningOutputReference extends cdktn.ComplexObjec
     return this._operator;
   }
 
-  // threshold - computed: false, optional: false, required: true
+  // threshold - computed: false, optional: true, required: false
   private _threshold?: number; 
   public get threshold() {
     return this.getNumberAttribute('threshold');
   }
   public set threshold(value: number) {
     this._threshold = value;
+  }
+  public resetThreshold() {
+    this._threshold = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get thresholdInput() {
@@ -2237,10 +3439,42 @@ export class NrqlAlertConditionWarningOutputReference extends cdktn.ComplexObjec
   public get predictionInput() {
     return this._prediction.internalValue;
   }
+
+  // threshold_generation - computed: false, optional: true, required: false
+  private _thresholdGeneration = new NrqlAlertConditionWarningThresholdGenerationOutputReference(this, "threshold_generation");
+  public get thresholdGeneration() {
+    return this._thresholdGeneration;
+  }
+  public putThresholdGeneration(value: NrqlAlertConditionWarningThresholdGeneration) {
+    this._thresholdGeneration.internalValue = value;
+  }
+  public resetThresholdGeneration() {
+    this._thresholdGeneration.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get thresholdGenerationInput() {
+    return this._thresholdGeneration.internalValue;
+  }
+
+  // user_defined_threshold - computed: false, optional: true, required: false
+  private _userDefinedThreshold = new NrqlAlertConditionWarningUserDefinedThresholdList(this, "user_defined_threshold", false);
+  public get userDefinedThreshold() {
+    return this._userDefinedThreshold;
+  }
+  public putUserDefinedThreshold(value: NrqlAlertConditionWarningUserDefinedThreshold[] | cdktn.IResolvable) {
+    this._userDefinedThreshold.internalValue = value;
+  }
+  public resetUserDefinedThreshold() {
+    this._userDefinedThreshold.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get userDefinedThresholdInput() {
+    return this._userDefinedThreshold.internalValue;
+  }
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition}
+* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition}
 */
 export class NrqlAlertCondition extends cdktn.TerraformResource {
 
@@ -2256,7 +3490,7 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a NrqlAlertCondition resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the NrqlAlertCondition to import
-  * @param importFromId The id of the existing NrqlAlertCondition that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing NrqlAlertCondition that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the NrqlAlertCondition to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2268,7 +3502,7 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition} Resource
+  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2279,7 +3513,7 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
       terraformResourceType: 'newrelic_nrql_alert_condition',
       terraformGeneratorMetadata: {
         providerName: 'newrelic',
-        providerVersion: '3.102.4',
+        providerVersion: '3.104.0',
         providerVersionConstraint: '~> 3.7'
       },
       provider: config.provider,
@@ -2319,6 +3553,7 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
     this._critical.internalValue = config.critical;
     this._nrql.internalValue = config.nrql;
     this._outlierConfiguration.internalValue = config.outlierConfiguration;
+    this._template.internalValue = config.template;
     this._term.internalValue = config.term;
     this._timeouts.internalValue = config.timeouts;
     this._warning.internalValue = config.warning;
@@ -2573,13 +3808,16 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
     return this._ignoreOnExpectedTermination;
   }
 
-  // name - computed: false, optional: false, required: true
+  // name - computed: false, optional: true, required: false
   private _name?: string; 
   public get name() {
     return this.getStringAttribute('name');
   }
   public set name(value: string) {
     this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get nameInput() {
@@ -2759,13 +3997,16 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
     return this._critical.internalValue;
   }
 
-  // nrql - computed: false, optional: false, required: true
+  // nrql - computed: false, optional: true, required: false
   private _nrql = new NrqlAlertConditionNrqlOutputReference(this, "nrql");
   public get nrql() {
     return this._nrql;
   }
   public putNrql(value: NrqlAlertConditionNrql) {
     this._nrql.internalValue = value;
+  }
+  public resetNrql() {
+    this._nrql.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get nrqlInput() {
@@ -2786,6 +4027,22 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get outlierConfigurationInput() {
     return this._outlierConfiguration.internalValue;
+  }
+
+  // template - computed: false, optional: true, required: false
+  private _template = new NrqlAlertConditionTemplateOutputReference(this, "template");
+  public get template() {
+    return this._template;
+  }
+  public putTemplate(value: NrqlAlertConditionTemplate) {
+    this._template.internalValue = value;
+  }
+  public resetTemplate() {
+    this._template.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get templateInput() {
+    return this._template.internalValue;
   }
 
   // term - computed: false, optional: true, required: false
@@ -2871,6 +4128,7 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
       critical: nrqlAlertConditionCriticalToTerraform(this._critical.internalValue),
       nrql: nrqlAlertConditionNrqlToTerraform(this._nrql.internalValue),
       outlier_configuration: nrqlAlertConditionOutlierConfigurationToTerraform(this._outlierConfiguration.internalValue),
+      template: nrqlAlertConditionTemplateToTerraform(this._template.internalValue),
       term: cdktn.listMapper(nrqlAlertConditionTermToTerraform, true)(this._term.internalValue),
       timeouts: nrqlAlertConditionTimeoutsToTerraform(this._timeouts.internalValue),
       warning: nrqlAlertConditionWarningToTerraform(this._warning.internalValue),
@@ -3052,6 +4310,12 @@ export class NrqlAlertCondition extends cdktn.TerraformResource {
         isBlock: true,
         type: "list",
         storageClassType: "NrqlAlertConditionOutlierConfigurationList",
+      },
+      template: {
+        value: nrqlAlertConditionTemplateToHclTerraform(this._template.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "NrqlAlertConditionTemplateList",
       },
       term: {
         value: cdktn.listMapperHcl(nrqlAlertConditionTermToHclTerraform, true)(this._term.internalValue),

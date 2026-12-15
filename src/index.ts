@@ -90,6 +90,7 @@ export * as dataNewrelicGroup from './data-newrelic-group/index';
 export * as dataNewrelicKeyTransaction from './data-newrelic-key-transaction/index';
 export * as dataNewrelicNotebook from './data-newrelic-notebook/index';
 export * as dataNewrelicNotificationDestination from './data-newrelic-notification-destination/index';
+export * as dataNewrelicNrqlAlertConditionTemplate from './data-newrelic-nrql-alert-condition-template/index';
 export * as dataNewrelicObfuscationExpression from './data-newrelic-obfuscation-expression/index';
 export * as dataNewrelicServiceLevelAlertHelper from './data-newrelic-service-level-alert-helper/index';
 export * as dataNewrelicSyntheticsPrivateLocation from './data-newrelic-synthetics-private-location/index';

@@ -4,7 +4,7 @@
 
 ### NrqlAlertCondition <a name="NrqlAlertCondition" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition}.
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition newrelic_nrql_alert_condition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer"></a>
 
@@ -19,8 +19,6 @@ NrqlAlertCondition.Builder.create(Construct scope, java.lang.String id)
 //  .lifecycle(TerraformResourceLifecycle)
 //  .provider(TerraformProvider)
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
-    .name(java.lang.String)
-    .nrql(NrqlAlertConditionNrql)
     .policyId(java.lang.Number)
 //  .accountId(java.lang.Number)
 //  .aggregationDelay(java.lang.String)
@@ -38,12 +36,15 @@ NrqlAlertCondition.Builder.create(Construct scope, java.lang.String id)
 //  .fillValue(java.lang.Number)
 //  .id(java.lang.String)
 //  .ignoreOnExpectedTermination(java.lang.Boolean|IResolvable)
+//  .name(java.lang.String)
+//  .nrql(NrqlAlertConditionNrql)
 //  .openViolationOnExpiration(java.lang.Boolean|IResolvable)
 //  .outlierConfiguration(NrqlAlertConditionOutlierConfiguration)
 //  .runbookUrl(java.lang.String)
 //  .signalSeasonality(java.lang.String)
 //  .slideBy(java.lang.Number)
 //  .targetEntity(java.lang.String)
+//  .template(NrqlAlertConditionTemplate)
 //  .term(IResolvable|java.util.List<NrqlAlertConditionTerm>)
 //  .timeouts(NrqlAlertConditionTimeouts)
 //  .titleTemplate(java.lang.String)
@@ -65,8 +66,6 @@ NrqlAlertCondition.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The title of the condition. |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.nrql">nrql</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a></code> | nrql block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.policyId">policyId</a></code> | <code>java.lang.Number</code> | The ID of the policy where this condition should be used. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.accountId">accountId</a></code> | <code>java.lang.Number</code> | The New Relic account ID for managing your NRQL alert conditions. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.aggregationDelay">aggregationDelay</a></code> | <code>java.lang.String</code> | How long we wait for data that belongs in each aggregation window. |
@@ -82,14 +81,17 @@ NrqlAlertCondition.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.expirationDuration">expirationDuration</a></code> | <code>java.lang.Number</code> | The amount of time (in seconds) to wait before considering the signal expired. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.fillOption">fillOption</a></code> | <code>java.lang.String</code> | Which strategy to use when filling gaps in the signal. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.fillValue">fillValue</a></code> | <code>java.lang.Number</code> | If using the 'static' fill option, this value will be used for filling gaps in the signal. |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.ignoreOnExpectedTermination">ignoreOnExpectedTermination</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to ignore expected termination of a signal when considering whether to create a loss of signal incident. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The title of the condition. Required without a template. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.nrql">nrql</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a></code> | nrql block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.openViolationOnExpiration">openViolationOnExpiration</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to create a new incident to capture that the signal expired. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.outlierConfiguration">outlierConfiguration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionOutlierConfiguration">NrqlAlertConditionOutlierConfiguration</a></code> | outlier_configuration block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.runbookUrl">runbookUrl</a></code> | <code>java.lang.String</code> | Runbook URL to display in notifications. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.signalSeasonality">signalSeasonality</a></code> | <code>java.lang.String</code> | Seasonality under which a condition's signal(s) are evaluated. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.slideBy">slideBy</a></code> | <code>java.lang.Number</code> | The duration of overlapping time windows used to smooth the chart line, in seconds. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.targetEntity">targetEntity</a></code> | <code>java.lang.String</code> | BETA PREVIEW: the `target_entity` field is in limited release and only enabled for preview on a per-account basis. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.template">template</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a></code> | template block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.term">term</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm">NrqlAlertConditionTerm</a>></code> | term block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeouts">NrqlAlertConditionTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.titleTemplate">titleTemplate</a></code> | <code>java.lang.String</code> | This field allows you to create a custom title to be used when incidents are opened by the condition. |
@@ -160,33 +162,13 @@ Must be unique amongst siblings in the same scope
 
 ---
 
-##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.name"></a>
-
-- *Type:* java.lang.String
-
-The title of the condition.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
-
----
-
-##### `nrql`<sup>Required</sup> <a name="nrql" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.nrql"></a>
-
-- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a>
-
-nrql block.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
-
----
-
 ##### `policyId`<sup>Required</sup> <a name="policyId" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.policyId"></a>
 
 - *Type:* java.lang.Number
 
 The ID of the policy where this condition should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
 
 ---
 
@@ -196,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The New Relic account ID for managing your NRQL alert conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
 
 ---
 
@@ -208,7 +190,7 @@ How long we wait for data that belongs in each aggregation window.
 
 Depending on your data, a longer delay may increase accuracy but delay notifications. Use aggregationDelay with the EVENT_FLOW and CADENCE aggregation methods.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
 
 ---
 
@@ -220,7 +202,7 @@ The method that determines when we consider an aggregation window to be complete
 
 Default is EVENT_FLOW.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
 
 ---
 
@@ -232,7 +214,7 @@ How long we wait after each data point arrives to make sure we've processed the 
 
 Use aggregationTimer with the EVENT_TIMER aggregation method.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
 
 ---
 
@@ -242,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The duration of the time window used to evaluate the NRQL query, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
 
 ---
 
@@ -252,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The baseline direction of a baseline NRQL alert condition. Valid values are: 'LOWER_ONLY', 'UPPER_AND_LOWER', 'UPPER_ONLY' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
 
 ---
 
@@ -262,7 +244,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Whether to close all open incidents when the signal expires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
 
 ---
 
@@ -272,7 +254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 critical block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
 
 ---
 
@@ -282,7 +264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The description of the NRQL alert condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
 
 ---
 
@@ -292,7 +274,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Whether or not to enable the alert condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
 
 ---
 
@@ -304,7 +286,7 @@ How long we wait until the signal starts evaluating.
 
 The maximum delay is 7200 seconds (120 minutes). To turn off the delay, set it to 0 or leave it out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
 
 ---
 
@@ -316,7 +298,7 @@ The amount of time (in seconds) to wait before considering the signal expired.
 
 Must be in the range of 30 to 172800 (inclusive)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
 
 ---
 
@@ -328,7 +310,7 @@ Which strategy to use when filling gaps in the signal.
 
 If static, the 'fill value' will be used for filling gaps in the signal. Valid values are: 'NONE', 'LAST_VALUE', or 'STATIC' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
 
 ---
 
@@ -338,7 +320,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 If using the 'static' fill option, this value will be used for filling gaps in the signal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
 
 ---
 
@@ -346,7 +328,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -359,7 +341,27 @@ If you experience problems setting this value it might not be settable. Please t
 
 Whether to ignore expected termination of a signal when considering whether to create a loss of signal incident.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
+
+---
+
+##### `name`<sup>Optional</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.name"></a>
+
+- *Type:* java.lang.String
+
+The title of the condition. Required without a template.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
+
+---
+
+##### `nrql`<sup>Optional</sup> <a name="nrql" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.nrql"></a>
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a>
+
+nrql block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
 
 ---
 
@@ -369,7 +371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Whether to create a new incident to capture that the signal expired.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
 
 ---
 
@@ -379,7 +381,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 outlier_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
 
 ---
 
@@ -389,7 +391,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Runbook URL to display in notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
 
 ---
 
@@ -401,7 +403,7 @@ Seasonality under which a condition's signal(s) are evaluated.
 
 Valid values are: 'NEW_RELIC_CALCULATION', 'HOURLY', 'DAILY', 'WEEKLY', or 'NONE'. To have New Relic calculate seasonality automatically, set to 'NEW_RELIC_CALCULATION' (default). To turn off seasonality completely, set to 'NONE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
 
 ---
 
@@ -413,7 +415,7 @@ The duration of overlapping time windows used to smooth the chart line, in secon
 
 Must be a factor of `aggregation_window` and less than the aggregation window. If `aggregation_window` is less than or equal to 3600 seconds, it should be greater or equal to 30 seconds. If `aggregation_window` is greater than 3600 seconds but less than 7200 seconds, it should be greater or equal to `aggregation_window / 120`.  If `aggregation_window` is greater than 7200 seconds, it should be greater or equal to `aggregation_window / 24
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
 
 ---
 
@@ -425,7 +427,17 @@ BETA PREVIEW: the `target_entity` field is in limited release and only enabled f
 
 * The GUID of the entity explicitly targeted by the condition. Issues triggered by this condition will affect the health status of this entity instead of having the affected entity detected automatically
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
+
+---
+
+##### `template`<sup>Optional</sup> <a name="template" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.Initializer.parameter.template"></a>
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a>
+
+template block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#template NrqlAlertCondition#template}
 
 ---
 
@@ -435,7 +447,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
 
 ---
 
@@ -445,7 +457,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
 
 ---
 
@@ -457,7 +469,7 @@ This field allows you to create a custom title to be used when incidents are ope
 
 Setting this field will override the default title. Must be Handlebars format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
 
 ---
 
@@ -467,7 +479,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The type of NRQL alert condition to create. Valid values are: 'static', 'baseline', 'outlier'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
 
 ---
 
@@ -479,7 +491,7 @@ Sets a time limit, in hours, that will automatically force-close a long-lasting 
 
 Possible values are 'ONE_HOUR', 'TWO_HOURS', 'FOUR_HOURS', 'EIGHT_HOURS', 'TWELVE_HOURS', 'TWENTY_FOUR_HOURS', 'THIRTY_DAYS' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
 
 ---
 
@@ -491,7 +503,7 @@ Sets a time limit, in seconds, that will automatically force-close a long-lastin
 
 Must be in the range of 300 to 2592000 (inclusive)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
 
 ---
 
@@ -501,7 +513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 warning block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
 
 ---
 
@@ -536,6 +548,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putCritical">putCritical</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putNrql">putNrql</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putOutlierConfiguration">putOutlierConfiguration</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTemplate">putTemplate</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTerm">putTerm</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTimeouts">putTimeouts</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putWarning">putWarning</a></code> | *No description.* |
@@ -555,12 +568,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetFillValue">resetFillValue</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetId">resetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetIgnoreOnExpectedTermination">resetIgnoreOnExpectedTermination</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetName">resetName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetNrql">resetNrql</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetOpenViolationOnExpiration">resetOpenViolationOnExpiration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetOutlierConfiguration">resetOutlierConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetRunbookUrl">resetRunbookUrl</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetSignalSeasonality">resetSignalSeasonality</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetSlideBy">resetSlideBy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTargetEntity">resetTargetEntity</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTemplate">resetTemplate</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTerm">resetTerm</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTimeouts">resetTimeouts</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTitleTemplate">resetTitleTemplate</a></code> | *No description.* |
@@ -918,6 +934,18 @@ public void putOutlierConfiguration(NrqlAlertConditionOutlierConfiguration value
 
 ---
 
+##### `putTemplate` <a name="putTemplate" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTemplate"></a>
+
+```java
+public void putTemplate(NrqlAlertConditionTemplate value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTemplate.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a>
+
+---
+
 ##### `putTerm` <a name="putTerm" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.putTerm"></a>
 
 ```java
@@ -1050,6 +1078,18 @@ public void resetId()
 public void resetIgnoreOnExpectedTermination()
 ```
 
+##### `resetName` <a name="resetName" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetName"></a>
+
+```java
+public void resetName()
+```
+
+##### `resetNrql` <a name="resetNrql" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetNrql"></a>
+
+```java
+public void resetNrql()
+```
+
 ##### `resetOpenViolationOnExpiration` <a name="resetOpenViolationOnExpiration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetOpenViolationOnExpiration"></a>
 
 ```java
@@ -1084,6 +1124,12 @@ public void resetSlideBy()
 
 ```java
 public void resetTargetEntity()
+```
+
+##### `resetTemplate` <a name="resetTemplate" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTemplate"></a>
+
+```java
+public void resetTemplate()
 ```
 
 ##### `resetTerm` <a name="resetTerm" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.resetTerm"></a>
@@ -1231,7 +1277,7 @@ The construct id used in the generated config for the NrqlAlertCondition to impo
 
 The id of the existing NrqlAlertCondition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1265,6 +1311,7 @@ Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.entityGuid">entityGuid</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.nrql">nrql</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrqlOutputReference">NrqlAlertConditionNrqlOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.outlierConfiguration">outlierConfiguration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionOutlierConfigurationOutputReference">NrqlAlertConditionOutlierConfigurationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.template">template</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference">NrqlAlertConditionTemplateOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.term">term</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTermList">NrqlAlertConditionTermList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeoutsOutputReference">NrqlAlertConditionTimeoutsOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.warning">warning</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference">NrqlAlertConditionWarningOutputReference</a></code> | *No description.* |
@@ -1293,6 +1340,7 @@ Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.signalSeasonalityInput">signalSeasonalityInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.slideByInput">slideByInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.targetEntityInput">targetEntityInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.templateInput">templateInput</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.termInput">termInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm">NrqlAlertConditionTerm</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.timeoutsInput">timeoutsInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeouts">NrqlAlertConditionTimeouts</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.titleTemplateInput">titleTemplateInput</a></code> | <code>java.lang.String</code> | *No description.* |
@@ -1508,6 +1556,16 @@ public NrqlAlertConditionOutlierConfigurationOutputReference getOutlierConfigura
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionOutlierConfigurationOutputReference">NrqlAlertConditionOutlierConfigurationOutputReference</a>
+
+---
+
+##### `template`<sup>Required</sup> <a name="template" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.template"></a>
+
+```java
+public NrqlAlertConditionTemplateOutputReference getTemplate();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference">NrqlAlertConditionTemplateOutputReference</a>
 
 ---
 
@@ -1788,6 +1846,16 @@ public java.lang.String getTargetEntityInput();
 ```
 
 - *Type:* java.lang.String
+
+---
+
+##### `templateInput`<sup>Optional</sup> <a name="templateInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertCondition.property.templateInput"></a>
+
+```java
+public NrqlAlertConditionTemplate getTemplateInput();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a>
 
 ---
 
@@ -2156,8 +2224,6 @@ NrqlAlertConditionConfig.builder()
 //  .lifecycle(TerraformResourceLifecycle)
 //  .provider(TerraformProvider)
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
-    .name(java.lang.String)
-    .nrql(NrqlAlertConditionNrql)
     .policyId(java.lang.Number)
 //  .accountId(java.lang.Number)
 //  .aggregationDelay(java.lang.String)
@@ -2175,12 +2241,15 @@ NrqlAlertConditionConfig.builder()
 //  .fillValue(java.lang.Number)
 //  .id(java.lang.String)
 //  .ignoreOnExpectedTermination(java.lang.Boolean|IResolvable)
+//  .name(java.lang.String)
+//  .nrql(NrqlAlertConditionNrql)
 //  .openViolationOnExpiration(java.lang.Boolean|IResolvable)
 //  .outlierConfiguration(NrqlAlertConditionOutlierConfiguration)
 //  .runbookUrl(java.lang.String)
 //  .signalSeasonality(java.lang.String)
 //  .slideBy(java.lang.Number)
 //  .targetEntity(java.lang.String)
+//  .template(NrqlAlertConditionTemplate)
 //  .term(IResolvable|java.util.List<NrqlAlertConditionTerm>)
 //  .timeouts(NrqlAlertConditionTimeouts)
 //  .titleTemplate(java.lang.String)
@@ -2202,8 +2271,6 @@ NrqlAlertConditionConfig.builder()
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.name">name</a></code> | <code>java.lang.String</code> | The title of the condition. |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.nrql">nrql</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a></code> | nrql block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.policyId">policyId</a></code> | <code>java.lang.Number</code> | The ID of the policy where this condition should be used. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.accountId">accountId</a></code> | <code>java.lang.Number</code> | The New Relic account ID for managing your NRQL alert conditions. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.aggregationDelay">aggregationDelay</a></code> | <code>java.lang.String</code> | How long we wait for data that belongs in each aggregation window. |
@@ -2219,14 +2286,17 @@ NrqlAlertConditionConfig.builder()
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.expirationDuration">expirationDuration</a></code> | <code>java.lang.Number</code> | The amount of time (in seconds) to wait before considering the signal expired. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.fillOption">fillOption</a></code> | <code>java.lang.String</code> | Which strategy to use when filling gaps in the signal. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.fillValue">fillValue</a></code> | <code>java.lang.Number</code> | If using the 'static' fill option, this value will be used for filling gaps in the signal. |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.ignoreOnExpectedTermination">ignoreOnExpectedTermination</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to ignore expected termination of a signal when considering whether to create a loss of signal incident. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.name">name</a></code> | <code>java.lang.String</code> | The title of the condition. Required without a template. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.nrql">nrql</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a></code> | nrql block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.openViolationOnExpiration">openViolationOnExpiration</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether to create a new incident to capture that the signal expired. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.outlierConfiguration">outlierConfiguration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionOutlierConfiguration">NrqlAlertConditionOutlierConfiguration</a></code> | outlier_configuration block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.runbookUrl">runbookUrl</a></code> | <code>java.lang.String</code> | Runbook URL to display in notifications. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.signalSeasonality">signalSeasonality</a></code> | <code>java.lang.String</code> | Seasonality under which a condition's signal(s) are evaluated. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.slideBy">slideBy</a></code> | <code>java.lang.Number</code> | The duration of overlapping time windows used to smooth the chart line, in seconds. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.targetEntity">targetEntity</a></code> | <code>java.lang.String</code> | BETA PREVIEW: the `target_entity` field is in limited release and only enabled for preview on a per-account basis. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.template">template</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a></code> | template block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.term">term</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm">NrqlAlertConditionTerm</a>></code> | term block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeouts">NrqlAlertConditionTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.titleTemplate">titleTemplate</a></code> | <code>java.lang.String</code> | This field allows you to create a custom title to be used when incidents are opened by the condition. |
@@ -2307,34 +2377,6 @@ public java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner
 
 ---
 
-##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.name"></a>
-
-```java
-public java.lang.String getName();
-```
-
-- *Type:* java.lang.String
-
-The title of the condition.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
-
----
-
-##### `nrql`<sup>Required</sup> <a name="nrql" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.nrql"></a>
-
-```java
-public NrqlAlertConditionNrql getNrql();
-```
-
-- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a>
-
-nrql block.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
-
----
-
 ##### `policyId`<sup>Required</sup> <a name="policyId" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.policyId"></a>
 
 ```java
@@ -2345,7 +2387,7 @@ public java.lang.Number getPolicyId();
 
 The ID of the policy where this condition should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#policy_id NrqlAlertCondition#policy_id}
 
 ---
 
@@ -2359,7 +2401,7 @@ public java.lang.Number getAccountId();
 
 The New Relic account ID for managing your NRQL alert conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#account_id NrqlAlertCondition#account_id}
 
 ---
 
@@ -2375,7 +2417,7 @@ How long we wait for data that belongs in each aggregation window.
 
 Depending on your data, a longer delay may increase accuracy but delay notifications. Use aggregationDelay with the EVENT_FLOW and CADENCE aggregation methods.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_delay NrqlAlertCondition#aggregation_delay}
 
 ---
 
@@ -2391,7 +2433,7 @@ The method that determines when we consider an aggregation window to be complete
 
 Default is EVENT_FLOW.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_method NrqlAlertCondition#aggregation_method}
 
 ---
 
@@ -2407,7 +2449,7 @@ How long we wait after each data point arrives to make sure we've processed the 
 
 Use aggregationTimer with the EVENT_TIMER aggregation method.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_timer NrqlAlertCondition#aggregation_timer}
 
 ---
 
@@ -2421,7 +2463,7 @@ public java.lang.Number getAggregationWindow();
 
 The duration of the time window used to evaluate the NRQL query, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#aggregation_window NrqlAlertCondition#aggregation_window}
 
 ---
 
@@ -2435,7 +2477,7 @@ public java.lang.String getBaselineDirection();
 
 The baseline direction of a baseline NRQL alert condition. Valid values are: 'LOWER_ONLY', 'UPPER_AND_LOWER', 'UPPER_ONLY' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#baseline_direction NrqlAlertCondition#baseline_direction}
 
 ---
 
@@ -2449,7 +2491,7 @@ public java.lang.Boolean|IResolvable getCloseViolationsOnExpiration();
 
 Whether to close all open incidents when the signal expires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#close_violations_on_expiration NrqlAlertCondition#close_violations_on_expiration}
 
 ---
 
@@ -2463,7 +2505,7 @@ public NrqlAlertConditionCritical getCritical();
 
 critical block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#critical NrqlAlertCondition#critical}
 
 ---
 
@@ -2477,7 +2519,7 @@ public java.lang.String getDescription();
 
 The description of the NRQL alert condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#description NrqlAlertCondition#description}
 
 ---
 
@@ -2491,7 +2533,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether or not to enable the alert condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#enabled NrqlAlertCondition#enabled}
 
 ---
 
@@ -2507,7 +2549,7 @@ How long we wait until the signal starts evaluating.
 
 The maximum delay is 7200 seconds (120 minutes). To turn off the delay, set it to 0 or leave it out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_delay NrqlAlertCondition#evaluation_delay}
 
 ---
 
@@ -2523,7 +2565,7 @@ The amount of time (in seconds) to wait before considering the signal expired.
 
 Must be in the range of 30 to 172800 (inclusive)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#expiration_duration NrqlAlertCondition#expiration_duration}
 
 ---
 
@@ -2539,7 +2581,7 @@ Which strategy to use when filling gaps in the signal.
 
 If static, the 'fill value' will be used for filling gaps in the signal. Valid values are: 'NONE', 'LAST_VALUE', or 'STATIC' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_option NrqlAlertCondition#fill_option}
 
 ---
 
@@ -2553,7 +2595,7 @@ public java.lang.Number getFillValue();
 
 If using the 'static' fill option, this value will be used for filling gaps in the signal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#fill_value NrqlAlertCondition#fill_value}
 
 ---
 
@@ -2565,7 +2607,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2582,7 +2624,35 @@ public java.lang.Boolean|IResolvable getIgnoreOnExpectedTermination();
 
 Whether to ignore expected termination of a signal when considering whether to create a loss of signal incident.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#ignore_on_expected_termination NrqlAlertCondition#ignore_on_expected_termination}
+
+---
+
+##### `name`<sup>Optional</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+The title of the condition. Required without a template.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}
+
+---
+
+##### `nrql`<sup>Optional</sup> <a name="nrql" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.nrql"></a>
+
+```java
+public NrqlAlertConditionNrql getNrql();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql">NrqlAlertConditionNrql</a>
+
+nrql block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#nrql NrqlAlertCondition#nrql}
 
 ---
 
@@ -2596,7 +2666,7 @@ public java.lang.Boolean|IResolvable getOpenViolationOnExpiration();
 
 Whether to create a new incident to capture that the signal expired.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#open_violation_on_expiration NrqlAlertCondition#open_violation_on_expiration}
 
 ---
 
@@ -2610,7 +2680,7 @@ public NrqlAlertConditionOutlierConfiguration getOutlierConfiguration();
 
 outlier_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#outlier_configuration NrqlAlertCondition#outlier_configuration}
 
 ---
 
@@ -2624,7 +2694,7 @@ public java.lang.String getRunbookUrl();
 
 Runbook URL to display in notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#runbook_url NrqlAlertCondition#runbook_url}
 
 ---
 
@@ -2640,7 +2710,7 @@ Seasonality under which a condition's signal(s) are evaluated.
 
 Valid values are: 'NEW_RELIC_CALCULATION', 'HOURLY', 'DAILY', 'WEEKLY', or 'NONE'. To have New Relic calculate seasonality automatically, set to 'NEW_RELIC_CALCULATION' (default). To turn off seasonality completely, set to 'NONE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#signal_seasonality NrqlAlertCondition#signal_seasonality}
 
 ---
 
@@ -2656,7 +2726,7 @@ The duration of overlapping time windows used to smooth the chart line, in secon
 
 Must be a factor of `aggregation_window` and less than the aggregation window. If `aggregation_window` is less than or equal to 3600 seconds, it should be greater or equal to 30 seconds. If `aggregation_window` is greater than 3600 seconds but less than 7200 seconds, it should be greater or equal to `aggregation_window / 120`.  If `aggregation_window` is greater than 7200 seconds, it should be greater or equal to `aggregation_window / 24
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#slide_by NrqlAlertCondition#slide_by}
 
 ---
 
@@ -2672,7 +2742,21 @@ BETA PREVIEW: the `target_entity` field is in limited release and only enabled f
 
 * The GUID of the entity explicitly targeted by the condition. Issues triggered by this condition will affect the health status of this entity instead of having the affected entity detected automatically
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#target_entity NrqlAlertCondition#target_entity}
+
+---
+
+##### `template`<sup>Optional</sup> <a name="template" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionConfig.property.template"></a>
+
+```java
+public NrqlAlertConditionTemplate getTemplate();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a>
+
+template block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#template NrqlAlertCondition#template}
 
 ---
 
@@ -2686,7 +2770,7 @@ public IResolvable|java.util.List<NrqlAlertConditionTerm> getTerm();
 
 term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#term NrqlAlertCondition#term}
 
 ---
 
@@ -2700,7 +2784,7 @@ public NrqlAlertConditionTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#timeouts NrqlAlertCondition#timeouts}
 
 ---
 
@@ -2716,7 +2800,7 @@ This field allows you to create a custom title to be used when incidents are ope
 
 Setting this field will override the default title. Must be Handlebars format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#title_template NrqlAlertCondition#title_template}
 
 ---
 
@@ -2730,7 +2814,7 @@ public java.lang.String getType();
 
 The type of NRQL alert condition to create. Valid values are: 'static', 'baseline', 'outlier'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#type NrqlAlertCondition#type}
 
 ---
 
@@ -2746,7 +2830,7 @@ Sets a time limit, in hours, that will automatically force-close a long-lasting 
 
 Possible values are 'ONE_HOUR', 'TWO_HOURS', 'FOUR_HOURS', 'EIGHT_HOURS', 'TWELVE_HOURS', 'TWENTY_FOUR_HOURS', 'THIRTY_DAYS' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit NrqlAlertCondition#violation_time_limit}
 
 ---
 
@@ -2762,7 +2846,7 @@ Sets a time limit, in seconds, that will automatically force-close a long-lastin
 
 Must be in the range of 300 to 2592000 (inclusive)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#violation_time_limit_seconds NrqlAlertCondition#violation_time_limit_seconds}
 
 ---
 
@@ -2776,7 +2860,7 @@ public NrqlAlertConditionWarning getWarning();
 
 warning block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#warning NrqlAlertCondition#warning}
 
 ---
 
@@ -2788,15 +2872,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCritical;
 
 NrqlAlertConditionCritical.builder()
-    .threshold(java.lang.Number)
 //  .disableEventCreation(java.lang.Boolean|IResolvable)
 //  .disableHealthStatusReporting(java.lang.Boolean|IResolvable)
 //  .duration(java.lang.Number)
 //  .operator(java.lang.String)
 //  .prediction(NrqlAlertConditionCriticalPrediction)
+//  .threshold(java.lang.Number)
 //  .thresholdDuration(java.lang.Number)
+//  .thresholdGeneration(NrqlAlertConditionCriticalThresholdGeneration)
 //  .thresholdOccurrences(java.lang.String)
 //  .timeFunction(java.lang.String)
+//  .userDefinedThreshold(IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThreshold>)
     .build();
 ```
 
@@ -2804,29 +2890,17 @@ NrqlAlertConditionCritical.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | For baseline conditions must be in range [1, 1000]. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.disableEventCreation">disableEventCreation</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.disableHealthStatusReporting">disableHealthStatusReporting</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Violations will not change system health status for this term. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.duration">duration</a></code> | <code>java.lang.Number</code> | In minutes, must be in the range of 1 to 120 (inclusive). |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.operator">operator</a></code> | <code>java.lang.String</code> | One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.prediction">prediction</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalPrediction">NrqlAlertConditionCriticalPrediction</a></code> | prediction block. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | Required without a template. For baseline conditions must be in range [1, 1000]. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.thresholdDuration">thresholdDuration</a></code> | <code>java.lang.Number</code> | The duration, in seconds, that the threshold must violate in order to create an incident. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.thresholdGeneration">thresholdGeneration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a></code> | threshold_generation block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.thresholdOccurrences">thresholdOccurrences</a></code> | <code>java.lang.String</code> | The criteria for how many data points must be in violation for the specified threshold duration. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.timeFunction">timeFunction</a></code> | <code>java.lang.String</code> | Valid values are: 'all' or 'any'. |
-
----
-
-##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.threshold"></a>
-
-```java
-public java.lang.Number getThreshold();
-```
-
-- *Type:* java.lang.Number
-
-For baseline conditions must be in range [1, 1000].
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.userDefinedThreshold">userDefinedThreshold</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>></code> | user_defined_threshold block. |
 
 ---
 
@@ -2842,7 +2916,7 @@ BETA PREVIEW: the `disable_event_creation` field is in limited release and only 
 
 When set to true, violations will not create events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
 
 ---
 
@@ -2856,7 +2930,7 @@ public java.lang.Boolean|IResolvable getDisableHealthStatusReporting();
 
 Violations will not change system health status for this term.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
 
 ---
 
@@ -2870,7 +2944,7 @@ public java.lang.Number getDuration();
 
 In minutes, must be in the range of 1 to 120 (inclusive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
 
 ---
 
@@ -2884,7 +2958,7 @@ public java.lang.String getOperator();
 
 One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
 
 ---
 
@@ -2898,7 +2972,21 @@ public NrqlAlertConditionCriticalPrediction getPrediction();
 
 prediction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+
+---
+
+##### `threshold`<sup>Optional</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+Required without a template. For baseline conditions must be in range [1, 1000].
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
 
 ---
 
@@ -2914,7 +3002,21 @@ The duration, in seconds, that the threshold must violate in order to create an 
 
 Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+
+---
+
+##### `thresholdGeneration`<sup>Optional</sup> <a name="thresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.thresholdGeneration"></a>
+
+```java
+public NrqlAlertConditionCriticalThresholdGeneration getThresholdGeneration();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a>
+
+threshold_generation block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_generation NrqlAlertCondition#threshold_generation}
 
 ---
 
@@ -2930,7 +3032,7 @@ The criteria for how many data points must be in violation for the specified thr
 
 Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
 
 ---
 
@@ -2944,7 +3046,21 @@ public java.lang.String getTimeFunction();
 
 Valid values are: 'all' or 'any'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+
+---
+
+##### `userDefinedThreshold`<sup>Optional</sup> <a name="userDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCritical.property.userDefinedThreshold"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThreshold> getUserDefinedThreshold();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>>
+
+user_defined_threshold block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#user_defined_threshold NrqlAlertCondition#user_defined_threshold}
 
 ---
 
@@ -2982,7 +3098,7 @@ BETA PREVIEW: the `predict_by` field is in limited release and only enabled for 
 
 * The duration, in seconds, that the prediction should look into the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
 
 ---
 
@@ -2998,7 +3114,183 @@ BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and 
 
 * If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+
+---
+
+### NrqlAlertConditionCriticalThresholdGeneration <a name="NrqlAlertConditionCriticalThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalThresholdGeneration;
+
+NrqlAlertConditionCriticalThresholdGeneration.builder()
+//  .maxValue(java.lang.String)
+//  .minValue(java.lang.String)
+//  .multiplier(java.lang.String)
+//  .thresholdScope(java.util.List<java.lang.String>)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.maxValue">maxValue</a></code> | <code>java.lang.String</code> | The highest threshold generation may produce. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.minValue">minValue</a></code> | <code>java.lang.String</code> | The lowest threshold generation may produce. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.multiplier">multiplier</a></code> | <code>java.lang.String</code> | Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.thresholdScope">thresholdScope</a></code> | <code>java.util.List<java.lang.String></code> | Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query. |
+
+---
+
+##### `maxValue`<sup>Optional</sup> <a name="maxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.maxValue"></a>
+
+```java
+public java.lang.String getMaxValue();
+```
+
+- *Type:* java.lang.String
+
+The highest threshold generation may produce.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#max_value NrqlAlertCondition#max_value}
+
+---
+
+##### `minValue`<sup>Optional</sup> <a name="minValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.minValue"></a>
+
+```java
+public java.lang.String getMinValue();
+```
+
+- *Type:* java.lang.String
+
+The lowest threshold generation may produce.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#min_value NrqlAlertCondition#min_value}
+
+---
+
+##### `multiplier`<sup>Optional</sup> <a name="multiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.multiplier"></a>
+
+```java
+public java.lang.String getMultiplier();
+```
+
+- *Type:* java.lang.String
+
+Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#multiplier NrqlAlertCondition#multiplier}
+
+---
+
+##### `thresholdScope`<sup>Optional</sup> <a name="thresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration.property.thresholdScope"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScope();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_scope NrqlAlertCondition#threshold_scope}
+
+---
+
+### NrqlAlertConditionCriticalUserDefinedThreshold <a name="NrqlAlertConditionCriticalUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThreshold;
+
+NrqlAlertConditionCriticalUserDefinedThreshold.builder()
+    .facet(IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThresholdFacet>)
+    .threshold(java.lang.Number)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold.property.facet">facet</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>></code> | facet block. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}. |
+
+---
+
+##### `facet`<sup>Required</sup> <a name="facet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold.property.facet"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThresholdFacet> getFacet();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>>
+
+facet block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#facet NrqlAlertCondition#facet}
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}.
+
+---
+
+### NrqlAlertConditionCriticalUserDefinedThresholdFacet <a name="NrqlAlertConditionCriticalUserDefinedThresholdFacet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThresholdFacet;
+
+NrqlAlertConditionCriticalUserDefinedThresholdFacet.builder()
+    .name(java.lang.String)
+//  .value(java.lang.String)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}. |
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}.
+
+---
+
+##### `value`<sup>Optional</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet.property.value"></a>
+
+```java
+public java.lang.String getValue();
+```
+
+- *Type:* java.lang.String
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}.
 
 ---
 
@@ -3021,7 +3313,7 @@ NrqlAlertConditionNrql.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql.property.query">query</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql.property.query">query</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql.property.dataAccountId">dataAccountId</a></code> | <code>java.lang.Number</code> | The New Relic account ID to use as the basis for the NRQL alert condition's `query`; |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql.property.evaluationOffset">evaluationOffset</a></code> | <code>java.lang.Number</code> | NRQL queries are evaluated in one-minute time windows. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionNrql.property.sinceValue">sinceValue</a></code> | <code>java.lang.String</code> | NRQL queries are evaluated in one-minute time windows. |
@@ -3036,7 +3328,7 @@ public java.lang.String getQuery();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#query NrqlAlertCondition#query}.
 
 ---
 
@@ -3052,7 +3344,7 @@ The New Relic account ID to use as the basis for the NRQL alert condition's `que
 
 will default to `account_id` if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#data_account_id NrqlAlertCondition#data_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#data_account_id NrqlAlertCondition#data_account_id}
 
 ---
 
@@ -3068,7 +3360,7 @@ NRQL queries are evaluated in one-minute time windows.
 
 The start time depends on the value you provide in the NRQL condition's `evaluation_offset`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_offset NrqlAlertCondition#evaluation_offset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_offset NrqlAlertCondition#evaluation_offset}
 
 ---
 
@@ -3084,7 +3376,7 @@ NRQL queries are evaluated in one-minute time windows.
 
 The start time depends on the value you provide in the NRQL condition's `since_value`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#since_value NrqlAlertCondition#since_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#since_value NrqlAlertCondition#since_value}
 
 ---
 
@@ -3118,7 +3410,7 @@ public NrqlAlertConditionOutlierConfigurationDbscan getDbscan();
 
 dbscan block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#dbscan NrqlAlertCondition#dbscan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#dbscan NrqlAlertCondition#dbscan}
 
 ---
 
@@ -3158,7 +3450,7 @@ BETA PREVIEW: the `epsilon` field is in limited release and only enabled for pre
 
 * Radius (distance threshold) for DBSCAN in the units of the query result. Smaller values tighten clusters; larger values broaden them. Must be > 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#epsilon NrqlAlertCondition#epsilon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#epsilon NrqlAlertCondition#epsilon}
 
 ---
 
@@ -3174,7 +3466,7 @@ BETA PREVIEW: the `minimum_points` field is in limited release and only enabled 
 
 * Minimum number of neighboring points needed to form a cluster. Must be >= 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#minimum_points NrqlAlertCondition#minimum_points}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#minimum_points NrqlAlertCondition#minimum_points}
 
 ---
 
@@ -3190,7 +3482,60 @@ BETA PREVIEW: the `evaluation_group_facet` field is in limited release and only 
 
 * Optional NRQL facet attribute used to segment data into groups (e.g. `host`, `region`) before running outlier detection. Omit to evaluate all results together.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#evaluation_group_facet NrqlAlertCondition#evaluation_group_facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#evaluation_group_facet NrqlAlertCondition#evaluation_group_facet}
+
+---
+
+### NrqlAlertConditionTemplate <a name="NrqlAlertConditionTemplate" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionTemplate;
+
+NrqlAlertConditionTemplate.builder()
+    .id(java.lang.String)
+    .version(java.lang.Number)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate.property.id">id</a></code> | <code>java.lang.String</code> | The template's id. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate.property.version">version</a></code> | <code>java.lang.Number</code> | The template revision. Changing it replaces the condition. |
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate.property.id"></a>
+
+```java
+public java.lang.String getId();
+```
+
+- *Type:* java.lang.String
+
+The template's id.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#id NrqlAlertCondition#id}
+
+Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
+If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+
+---
+
+##### `version`<sup>Required</sup> <a name="version" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate.property.version"></a>
+
+```java
+public java.lang.Number getVersion();
+```
+
+- *Type:* java.lang.Number
+
+The template revision. Changing it replaces the condition.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#version NrqlAlertCondition#version}
 
 ---
 
@@ -3219,7 +3564,7 @@ NrqlAlertConditionTerm.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | For baseline conditions must be in range [1, 1000]. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | Required without a template. For baseline conditions must be in range [1, 1000]. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm.property.disableEventCreation">disableEventCreation</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm.property.disableHealthStatusReporting">disableHealthStatusReporting</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Violations will not change system health status for this term. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTerm.property.duration">duration</a></code> | <code>java.lang.Number</code> | In minutes, must be in the range of 1 to 120 (inclusive). |
@@ -3240,9 +3585,9 @@ public java.lang.Number getThreshold();
 
 - *Type:* java.lang.Number
 
-For baseline conditions must be in range [1, 1000].
+Required without a template. For baseline conditions must be in range [1, 1000].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
 
 ---
 
@@ -3258,7 +3603,7 @@ BETA PREVIEW: the `disable_event_creation` field is in limited release and only 
 
 When set to true, violations will not create events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
 
 ---
 
@@ -3272,7 +3617,7 @@ public java.lang.Boolean|IResolvable getDisableHealthStatusReporting();
 
 Violations will not change system health status for this term.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
 
 ---
 
@@ -3286,7 +3631,7 @@ public java.lang.Number getDuration();
 
 In minutes, must be in the range of 1 to 120 (inclusive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
 
 ---
 
@@ -3300,7 +3645,7 @@ public java.lang.String getOperator();
 
 One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
 
 ---
 
@@ -3314,7 +3659,7 @@ public NrqlAlertConditionTermPrediction getPrediction();
 
 prediction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
 
 ---
 
@@ -3328,7 +3673,7 @@ public java.lang.String getPriority();
 
 One of (critical, warning). Defaults to 'critical'. At least one condition term must have priority set to 'critical'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#priority NrqlAlertCondition#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#priority NrqlAlertCondition#priority}
 
 ---
 
@@ -3344,7 +3689,7 @@ The duration, in seconds, that the threshold must violate in order to create an 
 
 Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
 
 ---
 
@@ -3360,7 +3705,7 @@ The criteria for how many data points must be in violation for the specified thr
 
 Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
 
 ---
 
@@ -3374,7 +3719,7 @@ public java.lang.String getTimeFunction();
 
 Valid values are: 'all' or 'any'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
 
 ---
 
@@ -3412,7 +3757,7 @@ BETA PREVIEW: the `predict_by` field is in limited release and only enabled for 
 
 * The duration, in seconds, that the prediction should look into the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
 
 ---
 
@@ -3428,7 +3773,7 @@ BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and 
 
 * If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
 
 ---
 
@@ -3448,7 +3793,7 @@ NrqlAlertConditionTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}. |
 
 ---
 
@@ -3460,7 +3805,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#create NrqlAlertCondition#create}.
 
 ---
 
@@ -3472,15 +3817,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarning;
 
 NrqlAlertConditionWarning.builder()
-    .threshold(java.lang.Number)
 //  .disableEventCreation(java.lang.Boolean|IResolvable)
 //  .disableHealthStatusReporting(java.lang.Boolean|IResolvable)
 //  .duration(java.lang.Number)
 //  .operator(java.lang.String)
 //  .prediction(NrqlAlertConditionWarningPrediction)
+//  .threshold(java.lang.Number)
 //  .thresholdDuration(java.lang.Number)
+//  .thresholdGeneration(NrqlAlertConditionWarningThresholdGeneration)
 //  .thresholdOccurrences(java.lang.String)
 //  .timeFunction(java.lang.String)
+//  .userDefinedThreshold(IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThreshold>)
     .build();
 ```
 
@@ -3488,29 +3835,17 @@ NrqlAlertConditionWarning.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | For baseline conditions must be in range [1, 1000]. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.disableEventCreation">disableEventCreation</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | BETA PREVIEW: the `disable_event_creation` field is in limited release and only enabled for preview on a per-account basis. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.disableHealthStatusReporting">disableHealthStatusReporting</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Violations will not change system health status for this term. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.duration">duration</a></code> | <code>java.lang.Number</code> | In minutes, must be in the range of 1 to 120 (inclusive). |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.operator">operator</a></code> | <code>java.lang.String</code> | One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.prediction">prediction</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningPrediction">NrqlAlertConditionWarningPrediction</a></code> | prediction block. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | Required without a template. For baseline conditions must be in range [1, 1000]. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.thresholdDuration">thresholdDuration</a></code> | <code>java.lang.Number</code> | The duration, in seconds, that the threshold must violate in order to create an incident. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.thresholdGeneration">thresholdGeneration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a></code> | threshold_generation block. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.thresholdOccurrences">thresholdOccurrences</a></code> | <code>java.lang.String</code> | The criteria for how many data points must be in violation for the specified threshold duration. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.timeFunction">timeFunction</a></code> | <code>java.lang.String</code> | Valid values are: 'all' or 'any'. |
-
----
-
-##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.threshold"></a>
-
-```java
-public java.lang.Number getThreshold();
-```
-
-- *Type:* java.lang.Number
-
-For baseline conditions must be in range [1, 1000].
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.userDefinedThreshold">userDefinedThreshold</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>></code> | user_defined_threshold block. |
 
 ---
 
@@ -3526,7 +3861,7 @@ BETA PREVIEW: the `disable_event_creation` field is in limited release and only 
 
 When set to true, violations will not create events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_event_creation NrqlAlertCondition#disable_event_creation}
 
 ---
 
@@ -3540,7 +3875,7 @@ public java.lang.Boolean|IResolvable getDisableHealthStatusReporting();
 
 Violations will not change system health status for this term.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#disable_health_status_reporting NrqlAlertCondition#disable_health_status_reporting}
 
 ---
 
@@ -3554,7 +3889,7 @@ public java.lang.Number getDuration();
 
 In minutes, must be in the range of 1 to 120 (inclusive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#duration NrqlAlertCondition#duration}
 
 ---
 
@@ -3568,7 +3903,7 @@ public java.lang.String getOperator();
 
 One of (above, above_or_equals, below, below_or_equals, equals, not_equals). Defaults to 'equals'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#operator NrqlAlertCondition#operator}
 
 ---
 
@@ -3582,7 +3917,21 @@ public NrqlAlertConditionWarningPrediction getPrediction();
 
 prediction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prediction NrqlAlertCondition#prediction}
+
+---
+
+##### `threshold`<sup>Optional</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+Required without a template. For baseline conditions must be in range [1, 1000].
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}
 
 ---
 
@@ -3598,7 +3947,21 @@ The duration, in seconds, that the threshold must violate in order to create an 
 
 Value must be a multiple of the 'aggregation_window' (which has a default of 60 seconds). Value must be within 120-86400 seconds for baseline conditions, and within 60-86400 seconds for static conditions
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_duration NrqlAlertCondition#threshold_duration}
+
+---
+
+##### `thresholdGeneration`<sup>Optional</sup> <a name="thresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.thresholdGeneration"></a>
+
+```java
+public NrqlAlertConditionWarningThresholdGeneration getThresholdGeneration();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a>
+
+threshold_generation block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_generation NrqlAlertCondition#threshold_generation}
 
 ---
 
@@ -3614,7 +3977,7 @@ The criteria for how many data points must be in violation for the specified thr
 
 Valid values are: 'ALL' or 'AT_LEAST_ONCE' (case insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_occurrences NrqlAlertCondition#threshold_occurrences}
 
 ---
 
@@ -3628,7 +3991,21 @@ public java.lang.String getTimeFunction();
 
 Valid values are: 'all' or 'any'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#time_function NrqlAlertCondition#time_function}
+
+---
+
+##### `userDefinedThreshold`<sup>Optional</sup> <a name="userDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarning.property.userDefinedThreshold"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThreshold> getUserDefinedThreshold();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>>
+
+user_defined_threshold block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#user_defined_threshold NrqlAlertCondition#user_defined_threshold}
 
 ---
 
@@ -3666,7 +4043,7 @@ BETA PREVIEW: the `predict_by` field is in limited release and only enabled for 
 
 * The duration, in seconds, that the prediction should look into the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#predict_by NrqlAlertCondition#predict_by}
 
 ---
 
@@ -3682,7 +4059,183 @@ BETA PREVIEW: the `prefer_prediction_violation` field is in limited release and 
 
 * If a prediction incident is open when a term's static threshold is breached by the actual signal, default behavior is to close the prediction incident and open a static incident. Setting `prefer_prediction_violation` to `true` overrides this behavior leaving the prediction incident open and preventing a static incident from opening.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#prefer_prediction_violation NrqlAlertCondition#prefer_prediction_violation}
+
+---
+
+### NrqlAlertConditionWarningThresholdGeneration <a name="NrqlAlertConditionWarningThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningThresholdGeneration;
+
+NrqlAlertConditionWarningThresholdGeneration.builder()
+//  .maxValue(java.lang.String)
+//  .minValue(java.lang.String)
+//  .multiplier(java.lang.String)
+//  .thresholdScope(java.util.List<java.lang.String>)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.maxValue">maxValue</a></code> | <code>java.lang.String</code> | The highest threshold generation may produce. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.minValue">minValue</a></code> | <code>java.lang.String</code> | The lowest threshold generation may produce. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.multiplier">multiplier</a></code> | <code>java.lang.String</code> | Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.thresholdScope">thresholdScope</a></code> | <code>java.util.List<java.lang.String></code> | Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query. |
+
+---
+
+##### `maxValue`<sup>Optional</sup> <a name="maxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.maxValue"></a>
+
+```java
+public java.lang.String getMaxValue();
+```
+
+- *Type:* java.lang.String
+
+The highest threshold generation may produce.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#max_value NrqlAlertCondition#max_value}
+
+---
+
+##### `minValue`<sup>Optional</sup> <a name="minValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.minValue"></a>
+
+```java
+public java.lang.String getMinValue();
+```
+
+- *Type:* java.lang.String
+
+The lowest threshold generation may produce.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#min_value NrqlAlertCondition#min_value}
+
+---
+
+##### `multiplier`<sup>Optional</sup> <a name="multiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.multiplier"></a>
+
+```java
+public java.lang.String getMultiplier();
+```
+
+- *Type:* java.lang.String
+
+Adjusts each generated threshold by a factor of 1.2 to the power of the multiplier.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#multiplier NrqlAlertCondition#multiplier}
+
+---
+
+##### `thresholdScope`<sup>Optional</sup> <a name="thresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration.property.thresholdScope"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScope();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+Attributes to group signals by, one threshold per group. Each must be a FACET attribute of the condition's query.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold_scope NrqlAlertCondition#threshold_scope}
+
+---
+
+### NrqlAlertConditionWarningUserDefinedThreshold <a name="NrqlAlertConditionWarningUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThreshold;
+
+NrqlAlertConditionWarningUserDefinedThreshold.builder()
+    .facet(IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThresholdFacet>)
+    .threshold(java.lang.Number)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold.property.facet">facet</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>></code> | facet block. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}. |
+
+---
+
+##### `facet`<sup>Required</sup> <a name="facet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold.property.facet"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThresholdFacet> getFacet();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>>
+
+facet block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#facet NrqlAlertCondition#facet}
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#threshold NrqlAlertCondition#threshold}.
+
+---
+
+### NrqlAlertConditionWarningUserDefinedThresholdFacet <a name="NrqlAlertConditionWarningUserDefinedThresholdFacet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThresholdFacet;
+
+NrqlAlertConditionWarningUserDefinedThresholdFacet.builder()
+    .name(java.lang.String)
+//  .value(java.lang.String)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}. |
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#name NrqlAlertCondition#name}.
+
+---
+
+##### `value`<sup>Optional</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet.property.value"></a>
+
+```java
+public java.lang.String getValue();
+```
+
+- *Type:* java.lang.String
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/nrql_alert_condition#value NrqlAlertCondition#value}.
 
 ---
 
@@ -3739,14 +4292,19 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putPrediction">putPrediction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putThresholdGeneration">putThresholdGeneration</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putUserDefinedThreshold">putUserDefinedThreshold</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetDisableEventCreation">resetDisableEventCreation</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetDisableHealthStatusReporting">resetDisableHealthStatusReporting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetDuration">resetDuration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetOperator">resetOperator</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetPrediction">resetPrediction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThreshold">resetThreshold</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdDuration">resetThresholdDuration</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdGeneration">resetThresholdGeneration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdOccurrences">resetThresholdOccurrences</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetTimeFunction">resetTimeFunction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetUserDefinedThreshold">resetUserDefinedThreshold</a></code> | *No description.* |
 
 ---
 
@@ -3912,6 +4470,30 @@ public void putPrediction(NrqlAlertConditionCriticalPrediction value)
 
 ---
 
+##### `putThresholdGeneration` <a name="putThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putThresholdGeneration"></a>
+
+```java
+public void putThresholdGeneration(NrqlAlertConditionCriticalThresholdGeneration value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putThresholdGeneration.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a>
+
+---
+
+##### `putUserDefinedThreshold` <a name="putUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putUserDefinedThreshold"></a>
+
+```java
+public void putUserDefinedThreshold(IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThreshold> value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.putUserDefinedThreshold.parameter.value"></a>
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>>
+
+---
+
 ##### `resetDisableEventCreation` <a name="resetDisableEventCreation" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetDisableEventCreation"></a>
 
 ```java
@@ -3942,10 +4524,22 @@ public void resetOperator()
 public void resetPrediction()
 ```
 
+##### `resetThreshold` <a name="resetThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThreshold"></a>
+
+```java
+public void resetThreshold()
+```
+
 ##### `resetThresholdDuration` <a name="resetThresholdDuration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdDuration"></a>
 
 ```java
 public void resetThresholdDuration()
+```
+
+##### `resetThresholdGeneration` <a name="resetThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdGeneration"></a>
+
+```java
+public void resetThresholdGeneration()
 ```
 
 ##### `resetThresholdOccurrences` <a name="resetThresholdOccurrences" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetThresholdOccurrences"></a>
@@ -3960,6 +4554,12 @@ public void resetThresholdOccurrences()
 public void resetTimeFunction()
 ```
 
+##### `resetUserDefinedThreshold` <a name="resetUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.resetUserDefinedThreshold"></a>
+
+```java
+public void resetUserDefinedThreshold()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -3968,15 +4568,19 @@ public void resetTimeFunction()
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.prediction">prediction</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalPredictionOutputReference">NrqlAlertConditionCriticalPredictionOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdGeneration">thresholdGeneration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference">NrqlAlertConditionCriticalThresholdGenerationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.userDefinedThreshold">userDefinedThreshold</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList">NrqlAlertConditionCriticalUserDefinedThresholdList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.disableEventCreationInput">disableEventCreationInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.disableHealthStatusReportingInput">disableHealthStatusReportingInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.durationInput">durationInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.operatorInput">operatorInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.predictionInput">predictionInput</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalPrediction">NrqlAlertConditionCriticalPrediction</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdDurationInput">thresholdDurationInput</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdGenerationInput">thresholdGenerationInput</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdInput">thresholdInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdOccurrencesInput">thresholdOccurrencesInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.timeFunctionInput">timeFunctionInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.userDefinedThresholdInput">userDefinedThresholdInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.disableEventCreation">disableEventCreation</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.disableHealthStatusReporting">disableHealthStatusReporting</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.duration">duration</a></code> | <code>java.lang.Number</code> | *No description.* |
@@ -4020,6 +4624,26 @@ public NrqlAlertConditionCriticalPredictionOutputReference getPrediction();
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalPredictionOutputReference">NrqlAlertConditionCriticalPredictionOutputReference</a>
+
+---
+
+##### `thresholdGeneration`<sup>Required</sup> <a name="thresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdGeneration"></a>
+
+```java
+public NrqlAlertConditionCriticalThresholdGenerationOutputReference getThresholdGeneration();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference">NrqlAlertConditionCriticalThresholdGenerationOutputReference</a>
+
+---
+
+##### `userDefinedThreshold`<sup>Required</sup> <a name="userDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.userDefinedThreshold"></a>
+
+```java
+public NrqlAlertConditionCriticalUserDefinedThresholdList getUserDefinedThreshold();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList">NrqlAlertConditionCriticalUserDefinedThresholdList</a>
 
 ---
 
@@ -4083,6 +4707,16 @@ public java.lang.Number getThresholdDurationInput();
 
 ---
 
+##### `thresholdGenerationInput`<sup>Optional</sup> <a name="thresholdGenerationInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdGenerationInput"></a>
+
+```java
+public NrqlAlertConditionCriticalThresholdGeneration getThresholdGenerationInput();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a>
+
+---
+
 ##### `thresholdInput`<sup>Optional</sup> <a name="thresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.thresholdInput"></a>
 
 ```java
@@ -4110,6 +4744,16 @@ public java.lang.String getTimeFunctionInput();
 ```
 
 - *Type:* java.lang.String
+
+---
+
+##### `userDefinedThresholdInput`<sup>Optional</sup> <a name="userDefinedThresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalOutputReference.property.userDefinedThresholdInput"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThreshold> getUserDefinedThresholdInput();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>>
 
 ---
 
@@ -4507,6 +5151,1333 @@ public NrqlAlertConditionCriticalPrediction getInternalValue();
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalPrediction">NrqlAlertConditionCriticalPrediction</a>
+
+---
+
+
+### NrqlAlertConditionCriticalThresholdGenerationOutputReference <a name="NrqlAlertConditionCriticalThresholdGenerationOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalThresholdGenerationOutputReference;
+
+new NrqlAlertConditionCriticalThresholdGenerationOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMaxValue">resetMaxValue</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMinValue">resetMinValue</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMultiplier">resetMultiplier</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetThresholdScope">resetThresholdScope</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetMaxValue` <a name="resetMaxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMaxValue"></a>
+
+```java
+public void resetMaxValue()
+```
+
+##### `resetMinValue` <a name="resetMinValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMinValue"></a>
+
+```java
+public void resetMinValue()
+```
+
+##### `resetMultiplier` <a name="resetMultiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetMultiplier"></a>
+
+```java
+public void resetMultiplier()
+```
+
+##### `resetThresholdScope` <a name="resetThresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.resetThresholdScope"></a>
+
+```java
+public void resetThresholdScope()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.maxValueInput">maxValueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.minValueInput">minValueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.multiplierInput">multiplierInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.thresholdScopeInput">thresholdScopeInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.maxValue">maxValue</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.minValue">minValue</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.multiplier">multiplier</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.thresholdScope">thresholdScope</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `maxValueInput`<sup>Optional</sup> <a name="maxValueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.maxValueInput"></a>
+
+```java
+public java.lang.String getMaxValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `minValueInput`<sup>Optional</sup> <a name="minValueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.minValueInput"></a>
+
+```java
+public java.lang.String getMinValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `multiplierInput`<sup>Optional</sup> <a name="multiplierInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.multiplierInput"></a>
+
+```java
+public java.lang.String getMultiplierInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `thresholdScopeInput`<sup>Optional</sup> <a name="thresholdScopeInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.thresholdScopeInput"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScopeInput();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
+##### `maxValue`<sup>Required</sup> <a name="maxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.maxValue"></a>
+
+```java
+public java.lang.String getMaxValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `minValue`<sup>Required</sup> <a name="minValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.minValue"></a>
+
+```java
+public java.lang.String getMinValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `multiplier`<sup>Required</sup> <a name="multiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.multiplier"></a>
+
+```java
+public java.lang.String getMultiplier();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `thresholdScope`<sup>Required</sup> <a name="thresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.thresholdScope"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScope();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGenerationOutputReference.property.internalValue"></a>
+
+```java
+public NrqlAlertConditionCriticalThresholdGeneration getInternalValue();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalThresholdGeneration">NrqlAlertConditionCriticalThresholdGeneration</a>
+
+---
+
+
+### NrqlAlertConditionCriticalUserDefinedThresholdFacetList <a name="NrqlAlertConditionCriticalUserDefinedThresholdFacetList" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList;
+
+new NrqlAlertConditionCriticalUserDefinedThresholdFacetList(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Boolean wrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.allWithMapKey"></a>
+
+```java
+public DynamicListTerraformIterator allWithMapKey(java.lang.String mapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.get"></a>
+
+```java
+public NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference get(java.lang.Number index)
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.get.parameter.index"></a>
+
+- *Type:* java.lang.Number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList.property.internalValue"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThresholdFacet> getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>>
+
+---
+
+
+### NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference <a name="NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference;
+
+new NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Number complexObjectIndex, java.lang.Boolean complexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>java.lang.Number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* java.lang.Number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.resetValue">resetValue</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetValue` <a name="resetValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.resetValue"></a>
+
+```java
+public void resetValue()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.valueInput">valueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.value">value</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.nameInput"></a>
+
+```java
+public java.lang.String getNameInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `valueInput`<sup>Optional</sup> <a name="valueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.valueInput"></a>
+
+```java
+public java.lang.String getValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.value"></a>
+
+```java
+public java.lang.String getValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetOutputReference.property.internalValue"></a>
+
+```java
+public IResolvable|NrqlAlertConditionCriticalUserDefinedThresholdFacet getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>
+
+---
+
+
+### NrqlAlertConditionCriticalUserDefinedThresholdList <a name="NrqlAlertConditionCriticalUserDefinedThresholdList" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThresholdList;
+
+new NrqlAlertConditionCriticalUserDefinedThresholdList(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Boolean wrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.allWithMapKey"></a>
+
+```java
+public DynamicListTerraformIterator allWithMapKey(java.lang.String mapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.get"></a>
+
+```java
+public NrqlAlertConditionCriticalUserDefinedThresholdOutputReference get(java.lang.Number index)
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.get.parameter.index"></a>
+
+- *Type:* java.lang.Number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdList.property.internalValue"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThreshold> getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>>
+
+---
+
+
+### NrqlAlertConditionCriticalUserDefinedThresholdOutputReference <a name="NrqlAlertConditionCriticalUserDefinedThresholdOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference;
+
+new NrqlAlertConditionCriticalUserDefinedThresholdOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Number complexObjectIndex, java.lang.Boolean complexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>java.lang.Number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* java.lang.Number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.putFacet">putFacet</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `putFacet` <a name="putFacet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.putFacet"></a>
+
+```java
+public void putFacet(IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThresholdFacet> value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.putFacet.parameter.value"></a>
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>>
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.facet">facet</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList">NrqlAlertConditionCriticalUserDefinedThresholdFacetList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.facetInput">facetInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.thresholdInput">thresholdInput</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `facet`<sup>Required</sup> <a name="facet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.facet"></a>
+
+```java
+public NrqlAlertConditionCriticalUserDefinedThresholdFacetList getFacet();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacetList">NrqlAlertConditionCriticalUserDefinedThresholdFacetList</a>
+
+---
+
+##### `facetInput`<sup>Optional</sup> <a name="facetInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.facetInput"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionCriticalUserDefinedThresholdFacet> getFacetInput();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdFacet">NrqlAlertConditionCriticalUserDefinedThresholdFacet</a>>
+
+---
+
+##### `thresholdInput`<sup>Optional</sup> <a name="thresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.thresholdInput"></a>
+
+```java
+public java.lang.Number getThresholdInput();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThresholdOutputReference.property.internalValue"></a>
+
+```java
+public IResolvable|NrqlAlertConditionCriticalUserDefinedThreshold getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionCriticalUserDefinedThreshold">NrqlAlertConditionCriticalUserDefinedThreshold</a>
 
 ---
 
@@ -5471,6 +7442,299 @@ public NrqlAlertConditionOutlierConfiguration getInternalValue();
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionOutlierConfiguration">NrqlAlertConditionOutlierConfiguration</a>
+
+---
+
+
+### NrqlAlertConditionTemplateOutputReference <a name="NrqlAlertConditionTemplateOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionTemplateOutputReference;
+
+new NrqlAlertConditionTemplateOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.idInput">idInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.versionInput">versionInput</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.id">id</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.version">version</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `idInput`<sup>Optional</sup> <a name="idInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.idInput"></a>
+
+```java
+public java.lang.String getIdInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `versionInput`<sup>Optional</sup> <a name="versionInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.versionInput"></a>
+
+```java
+public java.lang.Number getVersionInput();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.id"></a>
+
+```java
+public java.lang.String getId();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `version`<sup>Required</sup> <a name="version" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.version"></a>
+
+```java
+public java.lang.Number getVersion();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplateOutputReference.property.internalValue"></a>
+
+```java
+public NrqlAlertConditionTemplate getInternalValue();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionTemplate">NrqlAlertConditionTemplate</a>
 
 ---
 
@@ -6834,14 +9098,19 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putPrediction">putPrediction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putThresholdGeneration">putThresholdGeneration</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putUserDefinedThreshold">putUserDefinedThreshold</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetDisableEventCreation">resetDisableEventCreation</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetDisableHealthStatusReporting">resetDisableHealthStatusReporting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetDuration">resetDuration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetOperator">resetOperator</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetPrediction">resetPrediction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThreshold">resetThreshold</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdDuration">resetThresholdDuration</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdGeneration">resetThresholdGeneration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdOccurrences">resetThresholdOccurrences</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetTimeFunction">resetTimeFunction</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetUserDefinedThreshold">resetUserDefinedThreshold</a></code> | *No description.* |
 
 ---
 
@@ -7007,6 +9276,30 @@ public void putPrediction(NrqlAlertConditionWarningPrediction value)
 
 ---
 
+##### `putThresholdGeneration` <a name="putThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putThresholdGeneration"></a>
+
+```java
+public void putThresholdGeneration(NrqlAlertConditionWarningThresholdGeneration value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putThresholdGeneration.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a>
+
+---
+
+##### `putUserDefinedThreshold` <a name="putUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putUserDefinedThreshold"></a>
+
+```java
+public void putUserDefinedThreshold(IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThreshold> value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.putUserDefinedThreshold.parameter.value"></a>
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>>
+
+---
+
 ##### `resetDisableEventCreation` <a name="resetDisableEventCreation" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetDisableEventCreation"></a>
 
 ```java
@@ -7037,10 +9330,22 @@ public void resetOperator()
 public void resetPrediction()
 ```
 
+##### `resetThreshold` <a name="resetThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThreshold"></a>
+
+```java
+public void resetThreshold()
+```
+
 ##### `resetThresholdDuration` <a name="resetThresholdDuration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdDuration"></a>
 
 ```java
 public void resetThresholdDuration()
+```
+
+##### `resetThresholdGeneration` <a name="resetThresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdGeneration"></a>
+
+```java
+public void resetThresholdGeneration()
 ```
 
 ##### `resetThresholdOccurrences` <a name="resetThresholdOccurrences" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetThresholdOccurrences"></a>
@@ -7055,6 +9360,12 @@ public void resetThresholdOccurrences()
 public void resetTimeFunction()
 ```
 
+##### `resetUserDefinedThreshold` <a name="resetUserDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.resetUserDefinedThreshold"></a>
+
+```java
+public void resetUserDefinedThreshold()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -7063,15 +9374,19 @@ public void resetTimeFunction()
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.prediction">prediction</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningPredictionOutputReference">NrqlAlertConditionWarningPredictionOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdGeneration">thresholdGeneration</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference">NrqlAlertConditionWarningThresholdGenerationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.userDefinedThreshold">userDefinedThreshold</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList">NrqlAlertConditionWarningUserDefinedThresholdList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.disableEventCreationInput">disableEventCreationInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.disableHealthStatusReportingInput">disableHealthStatusReportingInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.durationInput">durationInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.operatorInput">operatorInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.predictionInput">predictionInput</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningPrediction">NrqlAlertConditionWarningPrediction</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdDurationInput">thresholdDurationInput</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdGenerationInput">thresholdGenerationInput</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdInput">thresholdInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdOccurrencesInput">thresholdOccurrencesInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.timeFunctionInput">timeFunctionInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.userDefinedThresholdInput">userDefinedThresholdInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.disableEventCreation">disableEventCreation</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.disableHealthStatusReporting">disableHealthStatusReporting</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.duration">duration</a></code> | <code>java.lang.Number</code> | *No description.* |
@@ -7115,6 +9430,26 @@ public NrqlAlertConditionWarningPredictionOutputReference getPrediction();
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningPredictionOutputReference">NrqlAlertConditionWarningPredictionOutputReference</a>
+
+---
+
+##### `thresholdGeneration`<sup>Required</sup> <a name="thresholdGeneration" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdGeneration"></a>
+
+```java
+public NrqlAlertConditionWarningThresholdGenerationOutputReference getThresholdGeneration();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference">NrqlAlertConditionWarningThresholdGenerationOutputReference</a>
+
+---
+
+##### `userDefinedThreshold`<sup>Required</sup> <a name="userDefinedThreshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.userDefinedThreshold"></a>
+
+```java
+public NrqlAlertConditionWarningUserDefinedThresholdList getUserDefinedThreshold();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList">NrqlAlertConditionWarningUserDefinedThresholdList</a>
 
 ---
 
@@ -7178,6 +9513,16 @@ public java.lang.Number getThresholdDurationInput();
 
 ---
 
+##### `thresholdGenerationInput`<sup>Optional</sup> <a name="thresholdGenerationInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdGenerationInput"></a>
+
+```java
+public NrqlAlertConditionWarningThresholdGeneration getThresholdGenerationInput();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a>
+
+---
+
 ##### `thresholdInput`<sup>Optional</sup> <a name="thresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.thresholdInput"></a>
 
 ```java
@@ -7205,6 +9550,16 @@ public java.lang.String getTimeFunctionInput();
 ```
 
 - *Type:* java.lang.String
+
+---
+
+##### `userDefinedThresholdInput`<sup>Optional</sup> <a name="userDefinedThresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningOutputReference.property.userDefinedThresholdInput"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThreshold> getUserDefinedThresholdInput();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>>
 
 ---
 
@@ -7602,6 +9957,1333 @@ public NrqlAlertConditionWarningPrediction getInternalValue();
 ```
 
 - *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningPrediction">NrqlAlertConditionWarningPrediction</a>
+
+---
+
+
+### NrqlAlertConditionWarningThresholdGenerationOutputReference <a name="NrqlAlertConditionWarningThresholdGenerationOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningThresholdGenerationOutputReference;
+
+new NrqlAlertConditionWarningThresholdGenerationOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMaxValue">resetMaxValue</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMinValue">resetMinValue</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMultiplier">resetMultiplier</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetThresholdScope">resetThresholdScope</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetMaxValue` <a name="resetMaxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMaxValue"></a>
+
+```java
+public void resetMaxValue()
+```
+
+##### `resetMinValue` <a name="resetMinValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMinValue"></a>
+
+```java
+public void resetMinValue()
+```
+
+##### `resetMultiplier` <a name="resetMultiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetMultiplier"></a>
+
+```java
+public void resetMultiplier()
+```
+
+##### `resetThresholdScope` <a name="resetThresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.resetThresholdScope"></a>
+
+```java
+public void resetThresholdScope()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.maxValueInput">maxValueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.minValueInput">minValueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.multiplierInput">multiplierInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.thresholdScopeInput">thresholdScopeInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.maxValue">maxValue</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.minValue">minValue</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.multiplier">multiplier</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.thresholdScope">thresholdScope</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `maxValueInput`<sup>Optional</sup> <a name="maxValueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.maxValueInput"></a>
+
+```java
+public java.lang.String getMaxValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `minValueInput`<sup>Optional</sup> <a name="minValueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.minValueInput"></a>
+
+```java
+public java.lang.String getMinValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `multiplierInput`<sup>Optional</sup> <a name="multiplierInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.multiplierInput"></a>
+
+```java
+public java.lang.String getMultiplierInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `thresholdScopeInput`<sup>Optional</sup> <a name="thresholdScopeInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.thresholdScopeInput"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScopeInput();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
+##### `maxValue`<sup>Required</sup> <a name="maxValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.maxValue"></a>
+
+```java
+public java.lang.String getMaxValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `minValue`<sup>Required</sup> <a name="minValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.minValue"></a>
+
+```java
+public java.lang.String getMinValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `multiplier`<sup>Required</sup> <a name="multiplier" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.multiplier"></a>
+
+```java
+public java.lang.String getMultiplier();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `thresholdScope`<sup>Required</sup> <a name="thresholdScope" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.thresholdScope"></a>
+
+```java
+public java.util.List<java.lang.String> getThresholdScope();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGenerationOutputReference.property.internalValue"></a>
+
+```java
+public NrqlAlertConditionWarningThresholdGeneration getInternalValue();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningThresholdGeneration">NrqlAlertConditionWarningThresholdGeneration</a>
+
+---
+
+
+### NrqlAlertConditionWarningUserDefinedThresholdFacetList <a name="NrqlAlertConditionWarningUserDefinedThresholdFacetList" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThresholdFacetList;
+
+new NrqlAlertConditionWarningUserDefinedThresholdFacetList(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Boolean wrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.allWithMapKey"></a>
+
+```java
+public DynamicListTerraformIterator allWithMapKey(java.lang.String mapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.get"></a>
+
+```java
+public NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference get(java.lang.Number index)
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.get.parameter.index"></a>
+
+- *Type:* java.lang.Number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList.property.internalValue"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThresholdFacet> getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>>
+
+---
+
+
+### NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference <a name="NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference;
+
+new NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Number complexObjectIndex, java.lang.Boolean complexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>java.lang.Number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* java.lang.Number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.resetValue">resetValue</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetValue` <a name="resetValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.resetValue"></a>
+
+```java
+public void resetValue()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.valueInput">valueInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.value">value</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.nameInput"></a>
+
+```java
+public java.lang.String getNameInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `valueInput`<sup>Optional</sup> <a name="valueInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.valueInput"></a>
+
+```java
+public java.lang.String getValueInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.value"></a>
+
+```java
+public java.lang.String getValue();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetOutputReference.property.internalValue"></a>
+
+```java
+public IResolvable|NrqlAlertConditionWarningUserDefinedThresholdFacet getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>
+
+---
+
+
+### NrqlAlertConditionWarningUserDefinedThresholdList <a name="NrqlAlertConditionWarningUserDefinedThresholdList" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThresholdList;
+
+new NrqlAlertConditionWarningUserDefinedThresholdList(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Boolean wrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.allWithMapKey"></a>
+
+```java
+public DynamicListTerraformIterator allWithMapKey(java.lang.String mapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.get"></a>
+
+```java
+public NrqlAlertConditionWarningUserDefinedThresholdOutputReference get(java.lang.Number index)
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.get.parameter.index"></a>
+
+- *Type:* java.lang.Number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdList.property.internalValue"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThreshold> getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>>
+
+---
+
+
+### NrqlAlertConditionWarningUserDefinedThresholdOutputReference <a name="NrqlAlertConditionWarningUserDefinedThresholdOutputReference" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.newrelic.nrql_alert_condition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference;
+
+new NrqlAlertConditionWarningUserDefinedThresholdOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Number complexObjectIndex, java.lang.Boolean complexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>java.lang.Number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* java.lang.Number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.putFacet">putFacet</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `putFacet` <a name="putFacet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.putFacet"></a>
+
+```java
+public void putFacet(IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThresholdFacet> value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.putFacet.parameter.value"></a>
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>>
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.facet">facet</a></code> | <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList">NrqlAlertConditionWarningUserDefinedThresholdFacetList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.facetInput">facetInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.thresholdInput">thresholdInput</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.threshold">threshold</a></code> | <code>java.lang.Number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `facet`<sup>Required</sup> <a name="facet" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.facet"></a>
+
+```java
+public NrqlAlertConditionWarningUserDefinedThresholdFacetList getFacet();
+```
+
+- *Type:* <a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacetList">NrqlAlertConditionWarningUserDefinedThresholdFacetList</a>
+
+---
+
+##### `facetInput`<sup>Optional</sup> <a name="facetInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.facetInput"></a>
+
+```java
+public IResolvable|java.util.List<NrqlAlertConditionWarningUserDefinedThresholdFacet> getFacetInput();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdFacet">NrqlAlertConditionWarningUserDefinedThresholdFacet</a>>
+
+---
+
+##### `thresholdInput`<sup>Optional</sup> <a name="thresholdInput" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.thresholdInput"></a>
+
+```java
+public java.lang.Number getThresholdInput();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `threshold`<sup>Required</sup> <a name="threshold" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.threshold"></a>
+
+```java
+public java.lang.Number getThreshold();
+```
+
+- *Type:* java.lang.Number
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThresholdOutputReference.property.internalValue"></a>
+
+```java
+public IResolvable|NrqlAlertConditionWarningUserDefinedThreshold getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|<a href="#@cdktn/provider-newrelic.nrqlAlertCondition.NrqlAlertConditionWarningUserDefinedThreshold">NrqlAlertConditionWarningUserDefinedThreshold</a>
 
 ---
 
