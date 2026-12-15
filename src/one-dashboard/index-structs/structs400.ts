@@ -4,26 +4,34 @@
  */
 
 import * as cdktn from 'cdktn';
-import { OneDashboardPageWidgetLineChartStyles,
-oneDashboardPageWidgetLineChartStylesToTerraform,
-oneDashboardPageWidgetLineChartStylesToHclTerraform,
-OneDashboardPageWidgetLineChartStylesOutputReference,
-OneDashboardPageWidgetLineColors,
-oneDashboardPageWidgetLineColorsToTerraform,
-oneDashboardPageWidgetLineColorsToHclTerraform,
-OneDashboardPageWidgetLineColorsList,
-OneDashboardPageWidgetLineDataFormat,
-oneDashboardPageWidgetLineDataFormatToTerraform,
-oneDashboardPageWidgetLineDataFormatToHclTerraform,
-OneDashboardPageWidgetLineDataFormatList,
-OneDashboardPageWidgetLineInitialSorting,
-oneDashboardPageWidgetLineInitialSortingToTerraform,
-oneDashboardPageWidgetLineInitialSortingToHclTerraform,
-OneDashboardPageWidgetLineInitialSortingOutputReference,
-OneDashboardPageWidgetLineNrqlQuery,
-oneDashboardPageWidgetLineNrqlQueryToTerraform,
-oneDashboardPageWidgetLineNrqlQueryToHclTerraform,
-OneDashboardPageWidgetLineNrqlQueryList,
+import { OneDashboardPageWidgetJsonUnitsSeriesOverrides,
+oneDashboardPageWidgetJsonUnitsSeriesOverridesToTerraform,
+oneDashboardPageWidgetJsonUnitsSeriesOverridesToHclTerraform,
+OneDashboardPageWidgetJsonUnitsSeriesOverridesList,
+OneDashboardPageWidgetJsonChartStyles,
+oneDashboardPageWidgetJsonChartStylesToTerraform,
+oneDashboardPageWidgetJsonChartStylesToHclTerraform,
+OneDashboardPageWidgetJsonChartStylesOutputReference,
+OneDashboardPageWidgetJsonColors,
+oneDashboardPageWidgetJsonColorsToTerraform,
+oneDashboardPageWidgetJsonColorsToHclTerraform,
+OneDashboardPageWidgetJsonColorsList,
+OneDashboardPageWidgetJsonDataFormat,
+oneDashboardPageWidgetJsonDataFormatToTerraform,
+oneDashboardPageWidgetJsonDataFormatToHclTerraform,
+OneDashboardPageWidgetJsonDataFormatList,
+OneDashboardPageWidgetJsonInitialSorting,
+oneDashboardPageWidgetJsonInitialSortingToTerraform,
+oneDashboardPageWidgetJsonInitialSortingToHclTerraform,
+OneDashboardPageWidgetJsonInitialSortingOutputReference,
+OneDashboardPageWidgetJsonNrqlQuery,
+oneDashboardPageWidgetJsonNrqlQueryToTerraform,
+oneDashboardPageWidgetJsonNrqlQueryToHclTerraform,
+OneDashboardPageWidgetJsonNrqlQueryList,
+OneDashboardPageWidgetJsonNullValues,
+oneDashboardPageWidgetJsonNullValuesToTerraform,
+oneDashboardPageWidgetJsonNullValuesToHclTerraform,
+OneDashboardPageWidgetJsonNullValuesList,
 OneDashboardPageWidgetArea,
 oneDashboardPageWidgetAreaToTerraform,
 oneDashboardPageWidgetAreaToHclTerraform,
@@ -51,22 +59,2951 @@ OneDashboardPageWidgetHeatmapList,
 OneDashboardPageWidgetHistogram,
 oneDashboardPageWidgetHistogramToTerraform,
 oneDashboardPageWidgetHistogramToHclTerraform,
-OneDashboardPageWidgetHistogramList,
-OneDashboardPageWidgetJson,
-oneDashboardPageWidgetJsonToTerraform,
-oneDashboardPageWidgetJsonToHclTerraform,
-OneDashboardPageWidgetJsonList } from './structs0';
+OneDashboardPageWidgetHistogramList } from './structs0';
+export interface OneDashboardPageWidgetJsonUnits {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+  */
+  readonly unit?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetJsonUnitsSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetJsonUnitsToTerraform(struct?: OneDashboardPageWidgetJsonUnits | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    unit: cdktn.stringToTerraform(struct!.unit),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetJsonUnitsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetJsonUnitsToHclTerraform(struct?: OneDashboardPageWidgetJsonUnits | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    unit: {
+      value: cdktn.stringToHclTerraform(struct!.unit),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonUnitsSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonUnitsSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetJsonUnitsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetJsonUnits | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._unit !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.unit = this._unit;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetJsonUnits | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._unit = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._unit = value.unit;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // unit - computed: false, optional: true, required: false
+  private _unit?: string; 
+  public get unit() {
+    return this.getStringAttribute('unit');
+  }
+  public set unit(value: string) {
+    this._unit = value;
+  }
+  public resetUnit() {
+    this._unit = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unitInput() {
+    return this._unit;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetJsonUnitsSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetJsonUnitsSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetJsonUnitsList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetJsonUnits[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetJsonUnitsOutputReference {
+    return new OneDashboardPageWidgetJsonUnitsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetJson {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
+  */
+  readonly column: number;
+  /**
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  */
+  readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
+  */
+  readonly height?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  */
+  readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  */
+  readonly legendEnabled?: boolean | cdktn.IResolvable;
+  /**
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  */
+  readonly refreshRate?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
+  */
+  readonly row: number;
+  /**
+  * A title for the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+  */
+  readonly title: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
+  */
+  readonly width?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  */
+  readonly yAxisLeftMax?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  */
+  readonly yAxisLeftMin?: number;
+  /**
+  * chart_styles block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  */
+  readonly chartStyles?: OneDashboardPageWidgetJsonChartStyles;
+  /**
+  * colors block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+  */
+  readonly colors?: OneDashboardPageWidgetJsonColors[] | cdktn.IResolvable;
+  /**
+  * data_format block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  */
+  readonly dataFormat?: OneDashboardPageWidgetJsonDataFormat[] | cdktn.IResolvable;
+  /**
+  * initial_sorting block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  */
+  readonly initialSorting?: OneDashboardPageWidgetJsonInitialSorting;
+  /**
+  * nrql_query block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  */
+  readonly nrqlQuery: OneDashboardPageWidgetJsonNrqlQuery[] | cdktn.IResolvable;
+  /**
+  * null_values block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  */
+  readonly nullValues?: OneDashboardPageWidgetJsonNullValues[] | cdktn.IResolvable;
+  /**
+  * units block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+  */
+  readonly units?: OneDashboardPageWidgetJsonUnits[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetJsonToTerraform(struct?: OneDashboardPageWidgetJson | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
+    facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
+    height: cdktn.numberToTerraform(struct!.height),
+    ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
+    legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
+    refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
+    row: cdktn.numberToTerraform(struct!.row),
+    title: cdktn.stringToTerraform(struct!.title),
+    width: cdktn.numberToTerraform(struct!.width),
+    y_axis_left_max: cdktn.numberToTerraform(struct!.yAxisLeftMax),
+    y_axis_left_min: cdktn.numberToTerraform(struct!.yAxisLeftMin),
+    chart_styles: oneDashboardPageWidgetJsonChartStylesToTerraform(struct!.chartStyles),
+    colors: cdktn.listMapper(oneDashboardPageWidgetJsonColorsToTerraform, true)(struct!.colors),
+    data_format: cdktn.listMapper(oneDashboardPageWidgetJsonDataFormatToTerraform, true)(struct!.dataFormat),
+    initial_sorting: oneDashboardPageWidgetJsonInitialSortingToTerraform(struct!.initialSorting),
+    nrql_query: cdktn.listMapper(oneDashboardPageWidgetJsonNrqlQueryToTerraform, true)(struct!.nrqlQuery),
+    null_values: cdktn.listMapper(oneDashboardPageWidgetJsonNullValuesToTerraform, true)(struct!.nullValues),
+    units: cdktn.listMapper(oneDashboardPageWidgetJsonUnitsToTerraform, true)(struct!.units),
+  }
+}
+
+
+export function oneDashboardPageWidgetJsonToHclTerraform(struct?: OneDashboardPageWidgetJson | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.numberToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    facet_show_other_series: {
+      value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    height: {
+      value: cdktn.numberToHclTerraform(struct!.height),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    ignore_time_range: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreTimeRange),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    legend_enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.legendEnabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    refresh_rate: {
+      value: cdktn.stringToHclTerraform(struct!.refreshRate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    row: {
+      value: cdktn.numberToHclTerraform(struct!.row),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    title: {
+      value: cdktn.stringToHclTerraform(struct!.title),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    width: {
+      value: cdktn.numberToHclTerraform(struct!.width),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    y_axis_left_max: {
+      value: cdktn.numberToHclTerraform(struct!.yAxisLeftMax),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    y_axis_left_min: {
+      value: cdktn.numberToHclTerraform(struct!.yAxisLeftMin),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    chart_styles: {
+      value: oneDashboardPageWidgetJsonChartStylesToHclTerraform(struct!.chartStyles),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonChartStylesList",
+    },
+    colors: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonColorsToHclTerraform, true)(struct!.colors),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonColorsList",
+    },
+    data_format: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonDataFormatToHclTerraform, true)(struct!.dataFormat),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonDataFormatList",
+    },
+    initial_sorting: {
+      value: oneDashboardPageWidgetJsonInitialSortingToHclTerraform(struct!.initialSorting),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonInitialSortingList",
+    },
+    nrql_query: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonNrqlQueryToHclTerraform, true)(struct!.nrqlQuery),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonNrqlQueryList",
+    },
+    null_values: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonNullValuesToHclTerraform, true)(struct!.nullValues),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonNullValuesList",
+    },
+    units: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetJsonUnitsToHclTerraform, true)(struct!.units),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetJsonUnitsList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetJsonOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetJson | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
+    if (this._facetShowOtherSeries !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
+    }
+    if (this._height !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.height = this._height;
+    }
+    if (this._ignoreTimeRange !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreTimeRange = this._ignoreTimeRange;
+    }
+    if (this._legendEnabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
+    }
+    if (this._refreshRate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.refreshRate = this._refreshRate;
+    }
+    if (this._row !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.row = this._row;
+    }
+    if (this._title !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.title = this._title;
+    }
+    if (this._width !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.width = this._width;
+    }
+    if (this._yAxisLeftMax !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisLeftMax = this._yAxisLeftMax;
+    }
+    if (this._yAxisLeftMin !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisLeftMin = this._yAxisLeftMin;
+    }
+    if (this._chartStyles?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartStyles = this._chartStyles?.internalValue;
+    }
+    if (this._colors?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colors = this._colors?.internalValue;
+    }
+    if (this._dataFormat?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.dataFormat = this._dataFormat?.internalValue;
+    }
+    if (this._initialSorting?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.initialSorting = this._initialSorting?.internalValue;
+    }
+    if (this._nrqlQuery?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nrqlQuery = this._nrqlQuery?.internalValue;
+    }
+    if (this._nullValues?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nullValues = this._nullValues?.internalValue;
+    }
+    if (this._units?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.units = this._units?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetJson | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._description = undefined;
+      this._facetShowOtherSeries = undefined;
+      this._height = undefined;
+      this._ignoreTimeRange = undefined;
+      this._legendEnabled = undefined;
+      this._link = undefined;
+      this._refreshRate = undefined;
+      this._row = undefined;
+      this._title = undefined;
+      this._width = undefined;
+      this._yAxisLeftMax = undefined;
+      this._yAxisLeftMin = undefined;
+      this._chartStyles.internalValue = undefined;
+      this._colors.internalValue = undefined;
+      this._dataFormat.internalValue = undefined;
+      this._initialSorting.internalValue = undefined;
+      this._nrqlQuery.internalValue = undefined;
+      this._nullValues.internalValue = undefined;
+      this._units.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._description = value.description;
+      this._facetShowOtherSeries = value.facetShowOtherSeries;
+      this._height = value.height;
+      this._ignoreTimeRange = value.ignoreTimeRange;
+      this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
+      this._refreshRate = value.refreshRate;
+      this._row = value.row;
+      this._title = value.title;
+      this._width = value.width;
+      this._yAxisLeftMax = value.yAxisLeftMax;
+      this._yAxisLeftMin = value.yAxisLeftMin;
+      this._chartStyles.internalValue = value.chartStyles;
+      this._colors.internalValue = value.colors;
+      this._dataFormat.internalValue = value.dataFormat;
+      this._initialSorting.internalValue = value.initialSorting;
+      this._nrqlQuery.internalValue = value.nrqlQuery;
+      this._nullValues.internalValue = value.nullValues;
+      this._units.internalValue = value.units;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: number; 
+  public get column() {
+    return this.getNumberAttribute('column');
+  }
+  public set column(value: number) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
+  }
+
+  // facet_show_other_series - computed: false, optional: true, required: false
+  private _facetShowOtherSeries?: boolean | cdktn.IResolvable; 
+  public get facetShowOtherSeries() {
+    return this.getBooleanAttribute('facet_show_other_series');
+  }
+  public set facetShowOtherSeries(value: boolean | cdktn.IResolvable) {
+    this._facetShowOtherSeries = value;
+  }
+  public resetFacetShowOtherSeries() {
+    this._facetShowOtherSeries = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get facetShowOtherSeriesInput() {
+    return this._facetShowOtherSeries;
+  }
+
+  // height - computed: false, optional: true, required: false
+  private _height?: number; 
+  public get height() {
+    return this.getNumberAttribute('height');
+  }
+  public set height(value: number) {
+    this._height = value;
+  }
+  public resetHeight() {
+    this._height = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get heightInput() {
+    return this._height;
+  }
+
+  // id - computed: true, optional: false, required: false
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+
+  // ignore_time_range - computed: false, optional: true, required: false
+  private _ignoreTimeRange?: boolean | cdktn.IResolvable; 
+  public get ignoreTimeRange() {
+    return this.getBooleanAttribute('ignore_time_range');
+  }
+  public set ignoreTimeRange(value: boolean | cdktn.IResolvable) {
+    this._ignoreTimeRange = value;
+  }
+  public resetIgnoreTimeRange() {
+    this._ignoreTimeRange = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreTimeRangeInput() {
+    return this._ignoreTimeRange;
+  }
+
+  // legend_enabled - computed: false, optional: true, required: false
+  private _legendEnabled?: boolean | cdktn.IResolvable; 
+  public get legendEnabled() {
+    return this.getBooleanAttribute('legend_enabled');
+  }
+  public set legendEnabled(value: boolean | cdktn.IResolvable) {
+    this._legendEnabled = value;
+  }
+  public resetLegendEnabled() {
+    this._legendEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get legendEnabledInput() {
+    return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
+  }
+
+  // refresh_rate - computed: false, optional: true, required: false
+  private _refreshRate?: string; 
+  public get refreshRate() {
+    return this.getStringAttribute('refresh_rate');
+  }
+  public set refreshRate(value: string) {
+    this._refreshRate = value;
+  }
+  public resetRefreshRate() {
+    this._refreshRate = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get refreshRateInput() {
+    return this._refreshRate;
+  }
+
+  // row - computed: false, optional: false, required: true
+  private _row?: number; 
+  public get row() {
+    return this.getNumberAttribute('row');
+  }
+  public set row(value: number) {
+    this._row = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get rowInput() {
+    return this._row;
+  }
+
+  // title - computed: false, optional: false, required: true
+  private _title?: string; 
+  public get title() {
+    return this.getStringAttribute('title');
+  }
+  public set title(value: string) {
+    this._title = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get titleInput() {
+    return this._title;
+  }
+
+  // width - computed: false, optional: true, required: false
+  private _width?: number; 
+  public get width() {
+    return this.getNumberAttribute('width');
+  }
+  public set width(value: number) {
+    this._width = value;
+  }
+  public resetWidth() {
+    this._width = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get widthInput() {
+    return this._width;
+  }
+
+  // y_axis_left_max - computed: false, optional: true, required: false
+  private _yAxisLeftMax?: number; 
+  public get yAxisLeftMax() {
+    return this.getNumberAttribute('y_axis_left_max');
+  }
+  public set yAxisLeftMax(value: number) {
+    this._yAxisLeftMax = value;
+  }
+  public resetYAxisLeftMax() {
+    this._yAxisLeftMax = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisLeftMaxInput() {
+    return this._yAxisLeftMax;
+  }
+
+  // y_axis_left_min - computed: false, optional: true, required: false
+  private _yAxisLeftMin?: number; 
+  public get yAxisLeftMin() {
+    return this.getNumberAttribute('y_axis_left_min');
+  }
+  public set yAxisLeftMin(value: number) {
+    this._yAxisLeftMin = value;
+  }
+  public resetYAxisLeftMin() {
+    this._yAxisLeftMin = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisLeftMinInput() {
+    return this._yAxisLeftMin;
+  }
+
+  // chart_styles - computed: false, optional: true, required: false
+  private _chartStyles = new OneDashboardPageWidgetJsonChartStylesOutputReference(this, "chart_styles");
+  public get chartStyles() {
+    return this._chartStyles;
+  }
+  public putChartStyles(value: OneDashboardPageWidgetJsonChartStyles) {
+    this._chartStyles.internalValue = value;
+  }
+  public resetChartStyles() {
+    this._chartStyles.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartStylesInput() {
+    return this._chartStyles.internalValue;
+  }
+
+  // colors - computed: false, optional: true, required: false
+  private _colors = new OneDashboardPageWidgetJsonColorsList(this, "colors", false);
+  public get colors() {
+    return this._colors;
+  }
+  public putColors(value: OneDashboardPageWidgetJsonColors[] | cdktn.IResolvable) {
+    this._colors.internalValue = value;
+  }
+  public resetColors() {
+    this._colors.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorsInput() {
+    return this._colors.internalValue;
+  }
+
+  // data_format - computed: false, optional: true, required: false
+  private _dataFormat = new OneDashboardPageWidgetJsonDataFormatList(this, "data_format", false);
+  public get dataFormat() {
+    return this._dataFormat;
+  }
+  public putDataFormat(value: OneDashboardPageWidgetJsonDataFormat[] | cdktn.IResolvable) {
+    this._dataFormat.internalValue = value;
+  }
+  public resetDataFormat() {
+    this._dataFormat.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dataFormatInput() {
+    return this._dataFormat.internalValue;
+  }
+
+  // initial_sorting - computed: false, optional: true, required: false
+  private _initialSorting = new OneDashboardPageWidgetJsonInitialSortingOutputReference(this, "initial_sorting");
+  public get initialSorting() {
+    return this._initialSorting;
+  }
+  public putInitialSorting(value: OneDashboardPageWidgetJsonInitialSorting) {
+    this._initialSorting.internalValue = value;
+  }
+  public resetInitialSorting() {
+    this._initialSorting.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get initialSortingInput() {
+    return this._initialSorting.internalValue;
+  }
+
+  // nrql_query - computed: false, optional: false, required: true
+  private _nrqlQuery = new OneDashboardPageWidgetJsonNrqlQueryList(this, "nrql_query", false);
+  public get nrqlQuery() {
+    return this._nrqlQuery;
+  }
+  public putNrqlQuery(value: OneDashboardPageWidgetJsonNrqlQuery[] | cdktn.IResolvable) {
+    this._nrqlQuery.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nrqlQueryInput() {
+    return this._nrqlQuery.internalValue;
+  }
+
+  // null_values - computed: false, optional: true, required: false
+  private _nullValues = new OneDashboardPageWidgetJsonNullValuesList(this, "null_values", false);
+  public get nullValues() {
+    return this._nullValues;
+  }
+  public putNullValues(value: OneDashboardPageWidgetJsonNullValues[] | cdktn.IResolvable) {
+    this._nullValues.internalValue = value;
+  }
+  public resetNullValues() {
+    this._nullValues.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nullValuesInput() {
+    return this._nullValues.internalValue;
+  }
+
+  // units - computed: false, optional: true, required: false
+  private _units = new OneDashboardPageWidgetJsonUnitsList(this, "units", false);
+  public get units() {
+    return this._units;
+  }
+  public putUnits(value: OneDashboardPageWidgetJsonUnits[] | cdktn.IResolvable) {
+    this._units.internalValue = value;
+  }
+  public resetUnits() {
+    this._units.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unitsInput() {
+    return this._units.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetJsonList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetJson[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetJsonOutputReference {
+    return new OneDashboardPageWidgetJsonOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineChartStylesGradient {
+  /**
+  * Enable or disable gradient effect.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  */
+  readonly enabled: boolean | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineChartStylesGradientToTerraform(struct?: OneDashboardPageWidgetLineChartStylesGradientOutputReference | OneDashboardPageWidgetLineChartStylesGradient): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesGradientToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesGradientOutputReference | OneDashboardPageWidgetLineChartStylesGradient): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesGradientOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStylesGradient | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStylesGradient | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._enabled = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._enabled = value.enabled;
+    }
+  }
+
+  // enabled - computed: false, optional: false, required: true
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+}
+export interface OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides {
+  /**
+  * Line width for this series. Accepted values are 1, 2, 3, 4.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+  */
+  readonly lineWidth?: number;
+  /**
+  * Series name to override.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName: string;
+}
+
+export function oneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    line_width: cdktn.numberToTerraform(struct!.lineWidth),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    line_width: {
+      value: cdktn.numberToHclTerraform(struct!.lineWidth),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._lineWidth !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lineWidth = this._lineWidth;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._lineWidth = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._lineWidth = value.lineWidth;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // line_width - computed: false, optional: true, required: false
+  private _lineWidth?: number; 
+  public get lineWidth() {
+    return this.getNumberAttribute('line_width');
+  }
+  public set lineWidth(value: number) {
+    this._lineWidth = value;
+  }
+  public resetLineWidth() {
+    this._lineWidth = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lineWidthInput() {
+    return this._lineWidth;
+  }
+
+  // series_name - computed: false, optional: false, required: true
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineChartStylesLineWidths {
+  /**
+  * Global line width for all series. Accepted values are 1, 2, 3, 4.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+  */
+  readonly lineWidth?: number;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineChartStylesLineWidthsToTerraform(struct?: OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference | OneDashboardPageWidgetLineChartStylesLineWidths): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    line_width: cdktn.numberToTerraform(struct!.lineWidth),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesLineWidthsToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference | OneDashboardPageWidgetLineChartStylesLineWidths): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    line_width: {
+      value: cdktn.numberToHclTerraform(struct!.lineWidth),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStylesLineWidths | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._lineWidth !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lineWidth = this._lineWidth;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStylesLineWidths | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._lineWidth = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._lineWidth = value.lineWidth;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // line_width - computed: false, optional: true, required: false
+  private _lineWidth?: number; 
+  public get lineWidth() {
+    return this.getNumberAttribute('line_width');
+  }
+  public set lineWidth(value: number) {
+    this._lineWidth = value;
+  }
+  public resetLineWidth() {
+    this._lineWidth = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lineWidthInput() {
+    return this._lineWidth;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+export interface OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides {
+  /**
+  * Point type for this series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+  */
+  readonly pointType?: string;
+  /**
+  * Series name to override.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName: string;
+}
+
+export function oneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    point_type: cdktn.stringToTerraform(struct!.pointType),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    point_type: {
+      value: cdktn.stringToHclTerraform(struct!.pointType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._pointType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.pointType = this._pointType;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._pointType = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._pointType = value.pointType;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // point_type - computed: false, optional: true, required: false
+  private _pointType?: string; 
+  public get pointType() {
+    return this.getStringAttribute('point_type');
+  }
+  public set pointType(value: string) {
+    this._pointType = value;
+  }
+  public resetPointType() {
+    this._pointType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pointTypeInput() {
+    return this._pointType;
+  }
+
+  // series_name - computed: false, optional: false, required: true
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineChartStylesPointTypes {
+  /**
+  * Global point type for all series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+  */
+  readonly pointType?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineChartStylesPointTypesToTerraform(struct?: OneDashboardPageWidgetLineChartStylesPointTypesOutputReference | OneDashboardPageWidgetLineChartStylesPointTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    point_type: cdktn.stringToTerraform(struct!.pointType),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesPointTypesToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesPointTypesOutputReference | OneDashboardPageWidgetLineChartStylesPointTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    point_type: {
+      value: cdktn.stringToHclTerraform(struct!.pointType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesPointTypesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStylesPointTypes | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._pointType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.pointType = this._pointType;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStylesPointTypes | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._pointType = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._pointType = value.pointType;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // point_type - computed: false, optional: true, required: false
+  private _pointType?: string; 
+  public get pointType() {
+    return this.getStringAttribute('point_type');
+  }
+  public set pointType(value: string) {
+    this._pointType = value;
+  }
+  public resetPointType() {
+    this._pointType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pointTypeInput() {
+    return this._pointType;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+export interface OneDashboardPageWidgetLineChartStyles {
+  /**
+  * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+  */
+  readonly lineInterpolation?: string;
+  /**
+  * gradient block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  */
+  readonly gradient?: OneDashboardPageWidgetLineChartStylesGradient;
+  /**
+  * line_widths block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_widths OneDashboard#line_widths}
+  */
+  readonly lineWidths?: OneDashboardPageWidgetLineChartStylesLineWidths;
+  /**
+  * point_types block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_types OneDashboard#point_types}
+  */
+  readonly pointTypes?: OneDashboardPageWidgetLineChartStylesPointTypes;
+}
+
+export function oneDashboardPageWidgetLineChartStylesToTerraform(struct?: OneDashboardPageWidgetLineChartStylesOutputReference | OneDashboardPageWidgetLineChartStyles): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    line_interpolation: cdktn.stringToTerraform(struct!.lineInterpolation),
+    gradient: oneDashboardPageWidgetLineChartStylesGradientToTerraform(struct!.gradient),
+    line_widths: oneDashboardPageWidgetLineChartStylesLineWidthsToTerraform(struct!.lineWidths),
+    point_types: oneDashboardPageWidgetLineChartStylesPointTypesToTerraform(struct!.pointTypes),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartStylesToHclTerraform(struct?: OneDashboardPageWidgetLineChartStylesOutputReference | OneDashboardPageWidgetLineChartStyles): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    line_interpolation: {
+      value: cdktn.stringToHclTerraform(struct!.lineInterpolation),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    gradient: {
+      value: oneDashboardPageWidgetLineChartStylesGradientToHclTerraform(struct!.gradient),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartStylesGradientList",
+    },
+    line_widths: {
+      value: oneDashboardPageWidgetLineChartStylesLineWidthsToHclTerraform(struct!.lineWidths),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartStylesLineWidthsList",
+    },
+    point_types: {
+      value: oneDashboardPageWidgetLineChartStylesPointTypesToHclTerraform(struct!.pointTypes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartStylesPointTypesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartStylesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartStyles | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._lineInterpolation !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lineInterpolation = this._lineInterpolation;
+    }
+    if (this._gradient?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.gradient = this._gradient?.internalValue;
+    }
+    if (this._lineWidths?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.lineWidths = this._lineWidths?.internalValue;
+    }
+    if (this._pointTypes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.pointTypes = this._pointTypes?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartStyles | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._lineInterpolation = undefined;
+      this._gradient.internalValue = undefined;
+      this._lineWidths.internalValue = undefined;
+      this._pointTypes.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._lineInterpolation = value.lineInterpolation;
+      this._gradient.internalValue = value.gradient;
+      this._lineWidths.internalValue = value.lineWidths;
+      this._pointTypes.internalValue = value.pointTypes;
+    }
+  }
+
+  // line_interpolation - computed: false, optional: true, required: false
+  private _lineInterpolation?: string; 
+  public get lineInterpolation() {
+    return this.getStringAttribute('line_interpolation');
+  }
+  public set lineInterpolation(value: string) {
+    this._lineInterpolation = value;
+  }
+  public resetLineInterpolation() {
+    this._lineInterpolation = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lineInterpolationInput() {
+    return this._lineInterpolation;
+  }
+
+  // gradient - computed: false, optional: true, required: false
+  private _gradient = new OneDashboardPageWidgetLineChartStylesGradientOutputReference(this, "gradient");
+  public get gradient() {
+    return this._gradient;
+  }
+  public putGradient(value: OneDashboardPageWidgetLineChartStylesGradient) {
+    this._gradient.internalValue = value;
+  }
+  public resetGradient() {
+    this._gradient.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get gradientInput() {
+    return this._gradient.internalValue;
+  }
+
+  // line_widths - computed: false, optional: true, required: false
+  private _lineWidths = new OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference(this, "line_widths");
+  public get lineWidths() {
+    return this._lineWidths;
+  }
+  public putLineWidths(value: OneDashboardPageWidgetLineChartStylesLineWidths) {
+    this._lineWidths.internalValue = value;
+  }
+  public resetLineWidths() {
+    this._lineWidths.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get lineWidthsInput() {
+    return this._lineWidths.internalValue;
+  }
+
+  // point_types - computed: false, optional: true, required: false
+  private _pointTypes = new OneDashboardPageWidgetLineChartStylesPointTypesOutputReference(this, "point_types");
+  public get pointTypes() {
+    return this._pointTypes;
+  }
+  public putPointTypes(value: OneDashboardPageWidgetLineChartStylesPointTypes) {
+    this._pointTypes.internalValue = value;
+  }
+  public resetPointTypes() {
+    this._pointTypes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pointTypesInput() {
+    return this._pointTypes.internalValue;
+  }
+}
+export interface OneDashboardPageWidgetLineChartTypesSeriesOverrides {
+  /**
+  * Chart type for this series. Valid values: 'line', 'area'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+  */
+  readonly chartType?: string;
+  /**
+  * Series name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetLineChartTypesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetLineChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    chart_type: cdktn.stringToTerraform(struct!.chartType),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartTypesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetLineChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    chart_type: {
+      value: cdktn.stringToHclTerraform(struct!.chartType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartTypesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._chartType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartType = this._chartType;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartTypesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._chartType = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._chartType = value.chartType;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // chart_type - computed: false, optional: true, required: false
+  private _chartType?: string; 
+  public get chartType() {
+    return this.getStringAttribute('chart_type');
+  }
+  public set chartType(value: string) {
+    this._chartType = value;
+  }
+  public resetChartType() {
+    this._chartType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypeInput() {
+    return this._chartType;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetLineChartTypesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineChartTypesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineChartTypes {
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetLineChartTypesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineChartTypesToTerraform(struct?: OneDashboardPageWidgetLineChartTypesOutputReference | OneDashboardPageWidgetLineChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetLineChartTypesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineChartTypesToHclTerraform(struct?: OneDashboardPageWidgetLineChartTypesOutputReference | OneDashboardPageWidgetLineChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineChartTypesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartTypesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineChartTypesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineChartTypes | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineChartTypes | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetLineChartTypesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetLineChartTypesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+export interface OneDashboardPageWidgetLineColorsSeriesOverrides {
+  /**
+  * Color code
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+  */
+  readonly color?: string;
+  /**
+  * Series name
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetLineColorsSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetLineColorsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    color: cdktn.stringToTerraform(struct!.color),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineColorsSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetLineColorsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    color: {
+      value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineColorsSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._color !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.color = this._color;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineColorsSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._color = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._color = value.color;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // color - computed: false, optional: true, required: false
+  private _color?: string; 
+  public get color() {
+    return this.getStringAttribute('color');
+  }
+  public set color(value: string) {
+    this._color = value;
+  }
+  public resetColor() {
+    this._color = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorInput() {
+    return this._color;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetLineColorsSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineColorsSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineColors {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+  */
+  readonly color?: string;
+  /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetLineColorsSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineColorsToTerraform(struct?: OneDashboardPageWidgetLineColors | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetLineColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineColorsToHclTerraform(struct?: OneDashboardPageWidgetLineColors | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    color: {
+      value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineColorsSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineColorsSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineColorsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineColors | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._color !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.color = this._color;
+    }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineColors | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._color = undefined;
+      this._colorPalette = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._color = value.color;
+      this._colorPalette = value.colorPalette;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // color - computed: false, optional: true, required: false
+  private _color?: string; 
+  public get color() {
+    return this.getStringAttribute('color');
+  }
+  public set color(value: string) {
+    this._color = value;
+  }
+  public resetColor() {
+    this._color = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorInput() {
+    return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetLineColorsSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetLineColorsSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetLineColorsList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineColors[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineColorsOutputReference {
+    return new OneDashboardPageWidgetLineColorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineDataFormat {
+  /**
+  * Defines the format of the mentioned type
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+  */
+  readonly format?: string;
+  /**
+  * The column name to be sorted
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+  */
+  readonly name: string;
+  /**
+  * The precision of the type
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+  */
+  readonly precision?: number;
+  /**
+  * Defines the type of the mentioned column
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+  */
+  readonly type: string;
+}
+
+export function oneDashboardPageWidgetLineDataFormatToTerraform(struct?: OneDashboardPageWidgetLineDataFormat | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    format: cdktn.stringToTerraform(struct!.format),
+    name: cdktn.stringToTerraform(struct!.name),
+    precision: cdktn.numberToTerraform(struct!.precision),
+    type: cdktn.stringToTerraform(struct!.type),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineDataFormatToHclTerraform(struct?: OneDashboardPageWidgetLineDataFormat | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    format: {
+      value: cdktn.stringToHclTerraform(struct!.format),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    precision: {
+      value: cdktn.numberToHclTerraform(struct!.precision),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    type: {
+      value: cdktn.stringToHclTerraform(struct!.type),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineDataFormatOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineDataFormat | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._format !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.format = this._format;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._precision !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.precision = this._precision;
+    }
+    if (this._type !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.type = this._type;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineDataFormat | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._format = undefined;
+      this._name = undefined;
+      this._precision = undefined;
+      this._type = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._format = value.format;
+      this._name = value.name;
+      this._precision = value.precision;
+      this._type = value.type;
+    }
+  }
+
+  // format - computed: false, optional: true, required: false
+  private _format?: string; 
+  public get format() {
+    return this.getStringAttribute('format');
+  }
+  public set format(value: string) {
+    this._format = value;
+  }
+  public resetFormat() {
+    this._format = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get formatInput() {
+    return this._format;
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // precision - computed: false, optional: true, required: false
+  private _precision?: number; 
+  public get precision() {
+    return this.getNumberAttribute('precision');
+  }
+  public set precision(value: number) {
+    this._precision = value;
+  }
+  public resetPrecision() {
+    this._precision = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get precisionInput() {
+    return this._precision;
+  }
+
+  // type - computed: false, optional: false, required: true
+  private _type?: string; 
+  public get type() {
+    return this.getStringAttribute('type');
+  }
+  public set type(value: string) {
+    this._type = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get typeInput() {
+    return this._type;
+  }
+}
+
+export class OneDashboardPageWidgetLineDataFormatList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineDataFormat[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineDataFormatOutputReference {
+    return new OneDashboardPageWidgetLineDataFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineFormulas {
+  /**
+  * Display name for the computed series.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+  */
+  readonly alias?: string;
+  /**
+  * The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+  */
+  readonly expression: string;
+}
+
+export function oneDashboardPageWidgetLineFormulasToTerraform(struct?: OneDashboardPageWidgetLineFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    alias: cdktn.stringToTerraform(struct!.alias),
+    expression: cdktn.stringToTerraform(struct!.expression),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineFormulasToHclTerraform(struct?: OneDashboardPageWidgetLineFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    alias: {
+      value: cdktn.stringToHclTerraform(struct!.alias),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    expression: {
+      value: cdktn.stringToHclTerraform(struct!.expression),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineFormulasOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineFormulas | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._alias !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.alias = this._alias;
+    }
+    if (this._expression !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.expression = this._expression;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineFormulas | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._alias = undefined;
+      this._expression = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._alias = value.alias;
+      this._expression = value.expression;
+    }
+  }
+
+  // alias - computed: false, optional: true, required: false
+  private _alias?: string; 
+  public get alias() {
+    return this.getStringAttribute('alias');
+  }
+  public set alias(value: string) {
+    this._alias = value;
+  }
+  public resetAlias() {
+    this._alias = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get aliasInput() {
+    return this._alias;
+  }
+
+  // expression - computed: false, optional: false, required: true
+  private _expression?: string; 
+  public get expression() {
+    return this.getStringAttribute('expression');
+  }
+  public set expression(value: string) {
+    this._expression = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get expressionInput() {
+    return this._expression;
+  }
+}
+
+export class OneDashboardPageWidgetLineFormulasList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineFormulas[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineFormulasOutputReference {
+    return new OneDashboardPageWidgetLineFormulasOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineInitialSorting {
+  /**
+  * Defines the sort order. Either ascending or descending.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+  */
+  readonly direction: string;
+  /**
+  * The column name to be sorted
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+  */
+  readonly name: string;
+}
+
+export function oneDashboardPageWidgetLineInitialSortingToTerraform(struct?: OneDashboardPageWidgetLineInitialSortingOutputReference | OneDashboardPageWidgetLineInitialSorting): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    direction: cdktn.stringToTerraform(struct!.direction),
+    name: cdktn.stringToTerraform(struct!.name),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineInitialSortingToHclTerraform(struct?: OneDashboardPageWidgetLineInitialSortingOutputReference | OneDashboardPageWidgetLineInitialSorting): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    direction: {
+      value: cdktn.stringToHclTerraform(struct!.direction),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineInitialSortingOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineInitialSorting | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._direction !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.direction = this._direction;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineInitialSorting | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._direction = undefined;
+      this._name = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._direction = value.direction;
+      this._name = value.name;
+    }
+  }
+
+  // direction - computed: false, optional: false, required: true
+  private _direction?: string; 
+  public get direction() {
+    return this.getStringAttribute('direction');
+  }
+  public set direction(value: string) {
+    this._direction = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get directionInput() {
+    return this._direction;
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+}
+export interface OneDashboardPageWidgetLineNrqlQuery {
+  /**
+  * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  */
+  readonly accountId?: string;
+  /**
+  * The NRQL query.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+  */
+  readonly query: string;
+}
+
+export function oneDashboardPageWidgetLineNrqlQueryToTerraform(struct?: OneDashboardPageWidgetLineNrqlQuery | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    account_id: cdktn.stringToTerraform(struct!.accountId),
+    query: cdktn.stringToTerraform(struct!.query),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineNrqlQueryToHclTerraform(struct?: OneDashboardPageWidgetLineNrqlQuery | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    account_id: {
+      value: cdktn.stringToHclTerraform(struct!.accountId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    query: {
+      value: cdktn.stringToHclTerraform(struct!.query),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineNrqlQueryOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineNrqlQuery | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._accountId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accountId = this._accountId;
+    }
+    if (this._query !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.query = this._query;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineNrqlQuery | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._accountId = undefined;
+      this._query = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._accountId = value.accountId;
+      this._query = value.query;
+    }
+  }
+
+  // account_id - computed: true, optional: true, required: false
+  private _accountId?: string; 
+  public get accountId() {
+    return this.getStringAttribute('account_id');
+  }
+  public set accountId(value: string) {
+    this._accountId = value;
+  }
+  public resetAccountId() {
+    this._accountId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accountIdInput() {
+    return this._accountId;
+  }
+
+  // query - computed: false, optional: false, required: true
+  private _query?: string; 
+  public get query() {
+    return this.getStringAttribute('query');
+  }
+  public set query(value: string) {
+    this._query = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get queryInput() {
+    return this._query;
+  }
+}
+
+export class OneDashboardPageWidgetLineNrqlQueryList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineNrqlQuery[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineNrqlQueryOutputReference {
+    return new OneDashboardPageWidgetLineNrqlQueryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface OneDashboardPageWidgetLineNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -211,13 +3148,13 @@ export class OneDashboardPageWidgetLineNullValuesSeriesOverridesList extends cdk
 }
 export interface OneDashboardPageWidgetLineNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetLineNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -364,25 +3301,25 @@ export interface OneDashboardPageWidgetLineThreshold {
   /**
   * The number from which the range starts in thresholds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#from OneDashboard#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#from OneDashboard#from}
   */
   readonly from?: string;
   /**
   * Name of the threshold created.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name?: string;
   /**
   * Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#severity OneDashboard#severity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#severity OneDashboard#severity}
   */
   readonly severity?: string;
   /**
   * The number at which the range ends in thresholds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#to OneDashboard#to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#to OneDashboard#to}
   */
   readonly to?: string;
 }
@@ -587,7 +3524,7 @@ export interface OneDashboardPageWidgetLineTooltip {
   /**
   * Tooltip display mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#mode OneDashboard#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#mode OneDashboard#mode}
   */
   readonly mode: string;
 }
@@ -670,13 +3607,13 @@ export interface OneDashboardPageWidgetLineUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -821,13 +3758,13 @@ export class OneDashboardPageWidgetLineUnitsSeriesOverridesList extends cdktn.Co
 }
 export interface OneDashboardPageWidgetLineUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetLineUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -970,29 +3907,274 @@ export class OneDashboardPageWidgetLineUnitsList extends cdktn.ComplexList {
     return new OneDashboardPageWidgetLineUnitsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides {
+  /**
+  * Chart type for this series. Valid values: 'line', 'area'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+  */
+  readonly chartType?: string;
+  /**
+  * Series name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    chart_type: cdktn.stringToTerraform(struct!.chartType),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    chart_type: {
+      value: cdktn.stringToHclTerraform(struct!.chartType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._chartType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartType = this._chartType;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._chartType = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._chartType = value.chartType;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // chart_type - computed: false, optional: true, required: false
+  private _chartType?: string; 
+  public get chartType() {
+    return this.getStringAttribute('chart_type');
+  }
+  public set chartType(value: string) {
+    this._chartType = value;
+  }
+  public resetChartType() {
+    this._chartType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypeInput() {
+    return this._chartType;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetLineUnstableChartTypes {
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetLineUnstableChartTypesToTerraform(struct?: OneDashboardPageWidgetLineUnstableChartTypesOutputReference | OneDashboardPageWidgetLineUnstableChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetLineUnstableChartTypesToHclTerraform(struct?: OneDashboardPageWidgetLineUnstableChartTypesOutputReference | OneDashboardPageWidgetLineUnstableChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetLineUnstableChartTypesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetLineUnstableChartTypes | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetLineUnstableChartTypes | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
 export interface OneDashboardPageWidgetLineYAxisRight {
   /**
   * Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_right_max OneDashboard#y_axis_right_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_max OneDashboard#y_axis_right_max}
   */
   readonly yAxisRightMax?: number;
   /**
   * Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_right_min OneDashboard#y_axis_right_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_min OneDashboard#y_axis_right_min}
   */
   readonly yAxisRightMin?: number;
   /**
+  * Y-axis right scale type. Valid values: 'linear', 'logarithmic'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_scale OneDashboard#y_axis_right_scale}
+  */
+  readonly yAxisRightScale?: string;
+  /**
   * A set of series that helps specify the Y-Axis on the right of the line widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_right_series OneDashboard#y_axis_right_series}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_series OneDashboard#y_axis_right_series}
   */
   readonly yAxisRightSeries?: string[];
   /**
   * An attribute that helps specify the Y-Axis on the right of the line widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_right_zero OneDashboard#y_axis_right_zero}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_zero OneDashboard#y_axis_right_zero}
   */
   readonly yAxisRightZero?: boolean | cdktn.IResolvable;
 }
@@ -1005,6 +4187,7 @@ export function oneDashboardPageWidgetLineYAxisRightToTerraform(struct?: OneDash
   return {
     y_axis_right_max: cdktn.numberToTerraform(struct!.yAxisRightMax),
     y_axis_right_min: cdktn.numberToTerraform(struct!.yAxisRightMin),
+    y_axis_right_scale: cdktn.stringToTerraform(struct!.yAxisRightScale),
     y_axis_right_series: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.yAxisRightSeries),
     y_axis_right_zero: cdktn.booleanToTerraform(struct!.yAxisRightZero),
   }
@@ -1028,6 +4211,12 @@ export function oneDashboardPageWidgetLineYAxisRightToHclTerraform(struct?: OneD
       isBlock: false,
       type: "simple",
       storageClassType: "number",
+    },
+    y_axis_right_scale: {
+      value: cdktn.stringToHclTerraform(struct!.yAxisRightScale),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     y_axis_right_series: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.yAxisRightSeries),
@@ -1069,6 +4258,10 @@ export class OneDashboardPageWidgetLineYAxisRightOutputReference extends cdktn.C
       hasAnyValues = true;
       internalValueResult.yAxisRightMin = this._yAxisRightMin;
     }
+    if (this._yAxisRightScale !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisRightScale = this._yAxisRightScale;
+    }
     if (this._yAxisRightSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.yAxisRightSeries = this._yAxisRightSeries;
@@ -1085,6 +4278,7 @@ export class OneDashboardPageWidgetLineYAxisRightOutputReference extends cdktn.C
       this.isEmptyObject = false;
       this._yAxisRightMax = undefined;
       this._yAxisRightMin = undefined;
+      this._yAxisRightScale = undefined;
       this._yAxisRightSeries = undefined;
       this._yAxisRightZero = undefined;
     }
@@ -1092,6 +4286,7 @@ export class OneDashboardPageWidgetLineYAxisRightOutputReference extends cdktn.C
       this.isEmptyObject = Object.keys(value).length === 0;
       this._yAxisRightMax = value.yAxisRightMax;
       this._yAxisRightMin = value.yAxisRightMin;
+      this._yAxisRightScale = value.yAxisRightScale;
       this._yAxisRightSeries = value.yAxisRightSeries;
       this._yAxisRightZero = value.yAxisRightZero;
     }
@@ -1129,6 +4324,22 @@ export class OneDashboardPageWidgetLineYAxisRightOutputReference extends cdktn.C
     return this._yAxisRightMin;
   }
 
+  // y_axis_right_scale - computed: false, optional: true, required: false
+  private _yAxisRightScale?: string; 
+  public get yAxisRightScale() {
+    return this.getStringAttribute('y_axis_right_scale');
+  }
+  public set yAxisRightScale(value: string) {
+    this._yAxisRightScale = value;
+  }
+  public resetYAxisRightScale() {
+    this._yAxisRightScale = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisRightScaleInput() {
+    return this._yAxisRightScale;
+  }
+
   // y_axis_right_series - computed: false, optional: true, required: false
   private _yAxisRightSeries?: string[]; 
   public get yAxisRightSeries() {
@@ -1163,121 +4374,157 @@ export class OneDashboardPageWidgetLineYAxisRightOutputReference extends cdktn.C
 }
 export interface OneDashboardPageWidgetLine {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
   * Specified if the label should be visible in the graph created when specified with thresholds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#is_label_visible OneDashboard#is_label_visible}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#is_label_visible OneDashboard#is_label_visible}
   */
   readonly isLabelVisible?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
+  * Y-axis left scale type. Valid values: 'linear', 'logarithmic'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_scale OneDashboard#y_axis_left_scale}
+  */
+  readonly yAxisLeftScale?: string;
+  /**
   * Specifies if the values on the graph to be rendered need to be fit to scale, or printed within the specified range.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_zero OneDashboard#y_axis_left_zero}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_zero OneDashboard#y_axis_left_zero}
   */
   readonly yAxisLeftZero?: boolean | cdktn.IResolvable;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetLineChartStyles;
   /**
+  * chart_types block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+  */
+  readonly chartTypes?: OneDashboardPageWidgetLineChartTypes;
+  /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetLineColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetLineDataFormat[] | cdktn.IResolvable;
   /**
+  * formulas block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+  */
+  readonly formulas?: OneDashboardPageWidgetLineFormulas[] | cdktn.IResolvable;
+  /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetLineInitialSorting;
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
   */
   readonly nrqlQuery: OneDashboardPageWidgetLineNrqlQuery[] | cdktn.IResolvable;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetLineNullValues[] | cdktn.IResolvable;
   /**
   * threshold block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#threshold OneDashboard#threshold}
   */
   readonly threshold?: OneDashboardPageWidgetLineThreshold[] | cdktn.IResolvable;
   /**
   * tooltip block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
   */
   readonly tooltip?: OneDashboardPageWidgetLineTooltip;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetLineUnits[] | cdktn.IResolvable;
   /**
+  * unstable_chart_types block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+  */
+  readonly unstableChartTypes?: OneDashboardPageWidgetLineUnstableChartTypes;
+  /**
   * y_axis_right block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_right OneDashboard#y_axis_right}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right OneDashboard#y_axis_right}
   */
   readonly yAxisRight?: OneDashboardPageWidgetLineYAxisRight;
 }
@@ -1289,27 +4536,33 @@ export function oneDashboardPageWidgetLineToTerraform(struct?: OneDashboardPageW
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     is_label_visible: cdktn.booleanToTerraform(struct!.isLabelVisible),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
     title: cdktn.stringToTerraform(struct!.title),
     width: cdktn.numberToTerraform(struct!.width),
     y_axis_left_max: cdktn.numberToTerraform(struct!.yAxisLeftMax),
     y_axis_left_min: cdktn.numberToTerraform(struct!.yAxisLeftMin),
+    y_axis_left_scale: cdktn.stringToTerraform(struct!.yAxisLeftScale),
     y_axis_left_zero: cdktn.booleanToTerraform(struct!.yAxisLeftZero),
     chart_styles: oneDashboardPageWidgetLineChartStylesToTerraform(struct!.chartStyles),
+    chart_types: oneDashboardPageWidgetLineChartTypesToTerraform(struct!.chartTypes),
     colors: cdktn.listMapper(oneDashboardPageWidgetLineColorsToTerraform, true)(struct!.colors),
     data_format: cdktn.listMapper(oneDashboardPageWidgetLineDataFormatToTerraform, true)(struct!.dataFormat),
+    formulas: cdktn.listMapper(oneDashboardPageWidgetLineFormulasToTerraform, true)(struct!.formulas),
     initial_sorting: oneDashboardPageWidgetLineInitialSortingToTerraform(struct!.initialSorting),
     nrql_query: cdktn.listMapper(oneDashboardPageWidgetLineNrqlQueryToTerraform, true)(struct!.nrqlQuery),
     null_values: cdktn.listMapper(oneDashboardPageWidgetLineNullValuesToTerraform, true)(struct!.nullValues),
     threshold: cdktn.listMapper(oneDashboardPageWidgetLineThresholdToTerraform, true)(struct!.threshold),
     tooltip: oneDashboardPageWidgetLineTooltipToTerraform(struct!.tooltip),
     units: cdktn.listMapper(oneDashboardPageWidgetLineUnitsToTerraform, true)(struct!.units),
+    unstable_chart_types: oneDashboardPageWidgetLineUnstableChartTypesToTerraform(struct!.unstableChartTypes),
     y_axis_right: oneDashboardPageWidgetLineYAxisRightToTerraform(struct!.yAxisRight),
   }
 }
@@ -1326,6 +4579,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       isBlock: false,
       type: "simple",
       storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
@@ -1356,6 +4615,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     refresh_rate: {
       value: cdktn.stringToHclTerraform(struct!.refreshRate),
@@ -1393,6 +4658,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       type: "simple",
       storageClassType: "number",
     },
+    y_axis_left_scale: {
+      value: cdktn.stringToHclTerraform(struct!.yAxisLeftScale),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     y_axis_left_zero: {
       value: cdktn.booleanToHclTerraform(struct!.yAxisLeftZero),
       isBlock: false,
@@ -1405,6 +4676,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       type: "list",
       storageClassType: "OneDashboardPageWidgetLineChartStylesList",
     },
+    chart_types: {
+      value: oneDashboardPageWidgetLineChartTypesToHclTerraform(struct!.chartTypes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineChartTypesList",
+    },
     colors: {
       value: cdktn.listMapperHcl(oneDashboardPageWidgetLineColorsToHclTerraform, true)(struct!.colors),
       isBlock: true,
@@ -1416,6 +4693,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       isBlock: true,
       type: "list",
       storageClassType: "OneDashboardPageWidgetLineDataFormatList",
+    },
+    formulas: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetLineFormulasToHclTerraform, true)(struct!.formulas),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineFormulasList",
     },
     initial_sorting: {
       value: oneDashboardPageWidgetLineInitialSortingToHclTerraform(struct!.initialSorting),
@@ -1453,6 +4736,12 @@ export function oneDashboardPageWidgetLineToHclTerraform(struct?: OneDashboardPa
       type: "list",
       storageClassType: "OneDashboardPageWidgetLineUnitsList",
     },
+    unstable_chart_types: {
+      value: oneDashboardPageWidgetLineUnstableChartTypesToHclTerraform(struct!.unstableChartTypes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetLineUnstableChartTypesList",
+    },
     y_axis_right: {
       value: oneDashboardPageWidgetLineYAxisRightToHclTerraform(struct!.yAxisRight),
       isBlock: true,
@@ -1489,6 +4778,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -1508,6 +4801,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._refreshRate !== undefined) {
       hasAnyValues = true;
@@ -1533,6 +4830,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.yAxisLeftMin = this._yAxisLeftMin;
     }
+    if (this._yAxisLeftScale !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisLeftScale = this._yAxisLeftScale;
+    }
     if (this._yAxisLeftZero !== undefined) {
       hasAnyValues = true;
       internalValueResult.yAxisLeftZero = this._yAxisLeftZero;
@@ -1541,6 +4842,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.chartStyles = this._chartStyles?.internalValue;
     }
+    if (this._chartTypes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartTypes = this._chartTypes?.internalValue;
+    }
     if (this._colors?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.colors = this._colors?.internalValue;
@@ -1548,6 +4853,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
     if (this._dataFormat?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.dataFormat = this._dataFormat?.internalValue;
+    }
+    if (this._formulas?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.formulas = this._formulas?.internalValue;
     }
     if (this._initialSorting?.internalValue !== undefined) {
       hasAnyValues = true;
@@ -1573,6 +4882,10 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.units = this._units?.internalValue;
     }
+    if (this._unstableChartTypes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.unstableChartTypes = this._unstableChartTypes?.internalValue;
+    }
     if (this._yAxisRight?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.yAxisRight = this._yAxisRight?.internalValue;
@@ -1585,27 +4898,33 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._isLabelVisible = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
       this._title = undefined;
       this._width = undefined;
       this._yAxisLeftMax = undefined;
       this._yAxisLeftMin = undefined;
+      this._yAxisLeftScale = undefined;
       this._yAxisLeftZero = undefined;
       this._chartStyles.internalValue = undefined;
+      this._chartTypes.internalValue = undefined;
       this._colors.internalValue = undefined;
       this._dataFormat.internalValue = undefined;
+      this._formulas.internalValue = undefined;
       this._initialSorting.internalValue = undefined;
       this._nrqlQuery.internalValue = undefined;
       this._nullValues.internalValue = undefined;
       this._threshold.internalValue = undefined;
       this._tooltip.internalValue = undefined;
       this._units.internalValue = undefined;
+      this._unstableChartTypes.internalValue = undefined;
       this._yAxisRight.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -1616,27 +4935,33 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._isLabelVisible = value.isLabelVisible;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
       this._title = value.title;
       this._width = value.width;
       this._yAxisLeftMax = value.yAxisLeftMax;
       this._yAxisLeftMin = value.yAxisLeftMin;
+      this._yAxisLeftScale = value.yAxisLeftScale;
       this._yAxisLeftZero = value.yAxisLeftZero;
       this._chartStyles.internalValue = value.chartStyles;
+      this._chartTypes.internalValue = value.chartTypes;
       this._colors.internalValue = value.colors;
       this._dataFormat.internalValue = value.dataFormat;
+      this._formulas.internalValue = value.formulas;
       this._initialSorting.internalValue = value.initialSorting;
       this._nrqlQuery.internalValue = value.nrqlQuery;
       this._nullValues.internalValue = value.nullValues;
       this._threshold.internalValue = value.threshold;
       this._tooltip.internalValue = value.tooltip;
       this._units.internalValue = value.units;
+      this._unstableChartTypes.internalValue = value.unstableChartTypes;
       this._yAxisRight.internalValue = value.yAxisRight;
     }
   }
@@ -1652,6 +4977,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -1737,6 +5078,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // refresh_rate - computed: false, optional: true, required: false
@@ -1829,6 +5186,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
     return this._yAxisLeftMin;
   }
 
+  // y_axis_left_scale - computed: false, optional: true, required: false
+  private _yAxisLeftScale?: string; 
+  public get yAxisLeftScale() {
+    return this.getStringAttribute('y_axis_left_scale');
+  }
+  public set yAxisLeftScale(value: string) {
+    this._yAxisLeftScale = value;
+  }
+  public resetYAxisLeftScale() {
+    this._yAxisLeftScale = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisLeftScaleInput() {
+    return this._yAxisLeftScale;
+  }
+
   // y_axis_left_zero - computed: false, optional: true, required: false
   private _yAxisLeftZero?: boolean | cdktn.IResolvable; 
   public get yAxisLeftZero() {
@@ -1861,6 +5234,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
     return this._chartStyles.internalValue;
   }
 
+  // chart_types - computed: false, optional: true, required: false
+  private _chartTypes = new OneDashboardPageWidgetLineChartTypesOutputReference(this, "chart_types");
+  public get chartTypes() {
+    return this._chartTypes;
+  }
+  public putChartTypes(value: OneDashboardPageWidgetLineChartTypes) {
+    this._chartTypes.internalValue = value;
+  }
+  public resetChartTypes() {
+    this._chartTypes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypesInput() {
+    return this._chartTypes.internalValue;
+  }
+
   // colors - computed: false, optional: true, required: false
   private _colors = new OneDashboardPageWidgetLineColorsList(this, "colors", false);
   public get colors() {
@@ -1891,6 +5280,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
   // Temporarily expose input value. Use with caution.
   public get dataFormatInput() {
     return this._dataFormat.internalValue;
+  }
+
+  // formulas - computed: false, optional: true, required: false
+  private _formulas = new OneDashboardPageWidgetLineFormulasList(this, "formulas", false);
+  public get formulas() {
+    return this._formulas;
+  }
+  public putFormulas(value: OneDashboardPageWidgetLineFormulas[] | cdktn.IResolvable) {
+    this._formulas.internalValue = value;
+  }
+  public resetFormulas() {
+    this._formulas.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get formulasInput() {
+    return this._formulas.internalValue;
   }
 
   // initial_sorting - computed: false, optional: true, required: false
@@ -1986,6 +5391,22 @@ export class OneDashboardPageWidgetLineOutputReference extends cdktn.ComplexObje
     return this._units.internalValue;
   }
 
+  // unstable_chart_types - computed: false, optional: true, required: false
+  private _unstableChartTypes = new OneDashboardPageWidgetLineUnstableChartTypesOutputReference(this, "unstable_chart_types");
+  public get unstableChartTypes() {
+    return this._unstableChartTypes;
+  }
+  public putUnstableChartTypes(value: OneDashboardPageWidgetLineUnstableChartTypes) {
+    this._unstableChartTypes.internalValue = value;
+  }
+  public resetUnstableChartTypes() {
+    this._unstableChartTypes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unstableChartTypesInput() {
+    return this._unstableChartTypes.internalValue;
+  }
+
   // y_axis_right - computed: false, optional: true, required: false
   private _yAxisRight = new OneDashboardPageWidgetLineYAxisRightOutputReference(this, "y_axis_right");
   public get yAxisRight() {
@@ -2026,7 +5447,7 @@ export interface OneDashboardPageWidgetLogTableChartStylesGradient {
   /**
   * Enable or disable gradient effect.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -2109,13 +5530,13 @@ export interface OneDashboardPageWidgetLogTableChartStyles {
   /**
   * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
   */
   readonly lineInterpolation?: string;
   /**
   * gradient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
   */
   readonly gradient?: OneDashboardPageWidgetLogTableChartStylesGradient;
 }
@@ -2230,13 +5651,13 @@ export interface OneDashboardPageWidgetLogTableColorsSeriesOverrides {
   /**
   * Color code
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -2381,13 +5802,19 @@ export class OneDashboardPageWidgetLogTableColorsSeriesOverridesList extends cdk
 }
 export interface OneDashboardPageWidgetLogTableColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetLogTableColorsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -2399,6 +5826,7 @@ export function oneDashboardPageWidgetLogTableColorsToTerraform(struct?: OneDash
   }
   return {
     color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
     series_overrides: cdktn.listMapper(oneDashboardPageWidgetLogTableColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
   }
 }
@@ -2412,6 +5840,12 @@ export function oneDashboardPageWidgetLogTableColorsToHclTerraform(struct?: OneD
   const attrs = {
     color: {
       value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -2452,6 +5886,10 @@ export class OneDashboardPageWidgetLogTableColorsOutputReference extends cdktn.C
       hasAnyValues = true;
       internalValueResult.color = this._color;
     }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
     if (this._seriesOverrides?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
@@ -2464,6 +5902,7 @@ export class OneDashboardPageWidgetLogTableColorsOutputReference extends cdktn.C
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._color = undefined;
+      this._colorPalette = undefined;
       this._seriesOverrides.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -2474,6 +5913,7 @@ export class OneDashboardPageWidgetLogTableColorsOutputReference extends cdktn.C
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._color = value.color;
+      this._colorPalette = value.colorPalette;
       this._seriesOverrides.internalValue = value.seriesOverrides;
     }
   }
@@ -2492,6 +5932,22 @@ export class OneDashboardPageWidgetLogTableColorsOutputReference extends cdktn.C
   // Temporarily expose input value. Use with caution.
   public get colorInput() {
     return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
   }
 
   // series_overrides - computed: false, optional: true, required: false
@@ -2534,25 +5990,25 @@ export interface OneDashboardPageWidgetLogTableDataFormat {
   /**
   * Defines the format of the mentioned type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#format OneDashboard#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
   */
   readonly format?: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * The precision of the type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#precision OneDashboard#precision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
   */
   readonly precision?: number;
   /**
   * Defines the type of the mentioned column
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
   */
   readonly type: string;
 }
@@ -2751,13 +6207,13 @@ export interface OneDashboardPageWidgetLogTableInitialSorting {
   /**
   * Defines the sort order. Either ascending or descending.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#direction OneDashboard#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
   */
   readonly direction: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
 }
@@ -2866,13 +6322,13 @@ export interface OneDashboardPageWidgetLogTableNrqlQuery {
   /**
   * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
   */
   readonly accountId?: string;
   /**
   * The NRQL query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#query OneDashboard#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
   */
   readonly query: string;
 }
@@ -3016,13 +6472,13 @@ export interface OneDashboardPageWidgetLogTableNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -3167,13 +6623,13 @@ export class OneDashboardPageWidgetLogTableNullValuesSeriesOverridesList extends
 }
 export interface OneDashboardPageWidgetLogTableNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetLogTableNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -3320,13 +6776,13 @@ export interface OneDashboardPageWidgetLogTableUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -3471,13 +6927,13 @@ export class OneDashboardPageWidgetLogTableUnitsSeriesOverridesList extends cdkt
 }
 export interface OneDashboardPageWidgetLogTableUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetLogTableUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -3622,91 +7078,103 @@ export class OneDashboardPageWidgetLogTableUnitsList extends cdktn.ComplexList {
 }
 export interface OneDashboardPageWidgetLogTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetLogTableChartStyles;
   /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetLogTableColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetLogTableDataFormat[] | cdktn.IResolvable;
   /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetLogTableInitialSorting;
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
   */
   readonly nrqlQuery: OneDashboardPageWidgetLogTableNrqlQuery[] | cdktn.IResolvable;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetLogTableNullValues[] | cdktn.IResolvable;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetLogTableUnits[] | cdktn.IResolvable;
 }
@@ -3718,10 +7186,12 @@ export function oneDashboardPageWidgetLogTableToTerraform(struct?: OneDashboardP
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
     title: cdktn.stringToTerraform(struct!.title),
@@ -3751,6 +7221,12 @@ export function oneDashboardPageWidgetLogTableToHclTerraform(struct?: OneDashboa
       type: "simple",
       storageClassType: "number",
     },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
       isBlock: false,
@@ -3774,6 +7250,12 @@ export function oneDashboardPageWidgetLogTableToHclTerraform(struct?: OneDashboa
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     refresh_rate: {
       value: cdktn.stringToHclTerraform(struct!.refreshRate),
@@ -3883,6 +7365,10 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -3898,6 +7384,10 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._refreshRate !== undefined) {
       hasAnyValues = true;
@@ -3959,10 +7449,12 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
       this._title = undefined;
@@ -3985,10 +7477,12 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
       this._title = value.title;
@@ -4016,6 +7510,22 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -4085,6 +7595,22 @@ export class OneDashboardPageWidgetLogTableOutputReference extends cdktn.Complex
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // refresh_rate - computed: false, optional: true, required: false
@@ -4310,7 +7836,7 @@ export interface OneDashboardPageWidgetMarkdownChartStylesGradient {
   /**
   * Enable or disable gradient effect.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -4393,13 +7919,13 @@ export interface OneDashboardPageWidgetMarkdownChartStyles {
   /**
   * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
   */
   readonly lineInterpolation?: string;
   /**
   * gradient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
   */
   readonly gradient?: OneDashboardPageWidgetMarkdownChartStylesGradient;
 }
@@ -4514,13 +8040,13 @@ export interface OneDashboardPageWidgetMarkdownColorsSeriesOverrides {
   /**
   * Color code
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -4665,13 +8191,19 @@ export class OneDashboardPageWidgetMarkdownColorsSeriesOverridesList extends cdk
 }
 export interface OneDashboardPageWidgetMarkdownColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetMarkdownColorsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -4683,6 +8215,7 @@ export function oneDashboardPageWidgetMarkdownColorsToTerraform(struct?: OneDash
   }
   return {
     color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
     series_overrides: cdktn.listMapper(oneDashboardPageWidgetMarkdownColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
   }
 }
@@ -4696,6 +8229,12 @@ export function oneDashboardPageWidgetMarkdownColorsToHclTerraform(struct?: OneD
   const attrs = {
     color: {
       value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -4736,6 +8275,10 @@ export class OneDashboardPageWidgetMarkdownColorsOutputReference extends cdktn.C
       hasAnyValues = true;
       internalValueResult.color = this._color;
     }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
     if (this._seriesOverrides?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
@@ -4748,6 +8291,7 @@ export class OneDashboardPageWidgetMarkdownColorsOutputReference extends cdktn.C
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._color = undefined;
+      this._colorPalette = undefined;
       this._seriesOverrides.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -4758,6 +8302,7 @@ export class OneDashboardPageWidgetMarkdownColorsOutputReference extends cdktn.C
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._color = value.color;
+      this._colorPalette = value.colorPalette;
       this._seriesOverrides.internalValue = value.seriesOverrides;
     }
   }
@@ -4776,6 +8321,22 @@ export class OneDashboardPageWidgetMarkdownColorsOutputReference extends cdktn.C
   // Temporarily expose input value. Use with caution.
   public get colorInput() {
     return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
   }
 
   // series_overrides - computed: false, optional: true, required: false
@@ -4818,25 +8379,25 @@ export interface OneDashboardPageWidgetMarkdownDataFormat {
   /**
   * Defines the format of the mentioned type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#format OneDashboard#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
   */
   readonly format?: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * The precision of the type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#precision OneDashboard#precision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
   */
   readonly precision?: number;
   /**
   * Defines the type of the mentioned column
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
   */
   readonly type: string;
 }
@@ -5035,13 +8596,13 @@ export interface OneDashboardPageWidgetMarkdownInitialSorting {
   /**
   * Defines the sort order. Either ascending or descending.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#direction OneDashboard#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
   */
   readonly direction: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
 }
@@ -5150,13 +8711,13 @@ export interface OneDashboardPageWidgetMarkdownNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -5301,13 +8862,13 @@ export class OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesList extends
 }
 export interface OneDashboardPageWidgetMarkdownNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetMarkdownNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -5454,13 +9015,13 @@ export interface OneDashboardPageWidgetMarkdownUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -5605,13 +9166,13 @@ export class OneDashboardPageWidgetMarkdownUnitsSeriesOverridesList extends cdkt
 }
 export interface OneDashboardPageWidgetMarkdownUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetMarkdownUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -5756,89 +9317,101 @@ export class OneDashboardPageWidgetMarkdownUnitsList extends cdktn.ComplexList {
 }
 export interface OneDashboardPageWidgetMarkdown {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#text OneDashboard#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#text OneDashboard#text}
   */
   readonly text: string;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetMarkdownChartStyles;
   /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetMarkdownColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetMarkdownDataFormat[] | cdktn.IResolvable;
   /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetMarkdownInitialSorting;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetMarkdownNullValues[] | cdktn.IResolvable;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetMarkdownUnits[] | cdktn.IResolvable;
 }
@@ -5850,10 +9423,12 @@ export function oneDashboardPageWidgetMarkdownToTerraform(struct?: OneDashboardP
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
     text: cdktn.stringToTerraform(struct!.text),
@@ -5883,6 +9458,12 @@ export function oneDashboardPageWidgetMarkdownToHclTerraform(struct?: OneDashboa
       type: "simple",
       storageClassType: "number",
     },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
       isBlock: false,
@@ -5906,6 +9487,12 @@ export function oneDashboardPageWidgetMarkdownToHclTerraform(struct?: OneDashboa
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     refresh_rate: {
       value: cdktn.stringToHclTerraform(struct!.refreshRate),
@@ -6015,6 +9602,10 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -6030,6 +9621,10 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._refreshRate !== undefined) {
       hasAnyValues = true;
@@ -6091,10 +9686,12 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
       this._text = undefined;
@@ -6117,10 +9714,12 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
       this._text = value.text;
@@ -6148,6 +9747,22 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -6217,6 +9832,22 @@ export class OneDashboardPageWidgetMarkdownOutputReference extends cdktn.Complex
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // refresh_rate - computed: false, optional: true, required: false
@@ -6442,7 +10073,7 @@ export interface OneDashboardPageWidgetPieChartStylesGradient {
   /**
   * Enable or disable gradient effect.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -6525,13 +10156,13 @@ export interface OneDashboardPageWidgetPieChartStyles {
   /**
   * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
   */
   readonly lineInterpolation?: string;
   /**
   * gradient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
   */
   readonly gradient?: OneDashboardPageWidgetPieChartStylesGradient;
 }
@@ -6646,13 +10277,13 @@ export interface OneDashboardPageWidgetPieColorsSeriesOverrides {
   /**
   * Color code
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -6797,13 +10428,19 @@ export class OneDashboardPageWidgetPieColorsSeriesOverridesList extends cdktn.Co
 }
 export interface OneDashboardPageWidgetPieColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetPieColorsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -6815,6 +10452,7 @@ export function oneDashboardPageWidgetPieColorsToTerraform(struct?: OneDashboard
   }
   return {
     color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
     series_overrides: cdktn.listMapper(oneDashboardPageWidgetPieColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
   }
 }
@@ -6828,6 +10466,12 @@ export function oneDashboardPageWidgetPieColorsToHclTerraform(struct?: OneDashbo
   const attrs = {
     color: {
       value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -6868,6 +10512,10 @@ export class OneDashboardPageWidgetPieColorsOutputReference extends cdktn.Comple
       hasAnyValues = true;
       internalValueResult.color = this._color;
     }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
     if (this._seriesOverrides?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
@@ -6880,6 +10528,7 @@ export class OneDashboardPageWidgetPieColorsOutputReference extends cdktn.Comple
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._color = undefined;
+      this._colorPalette = undefined;
       this._seriesOverrides.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -6890,6 +10539,7 @@ export class OneDashboardPageWidgetPieColorsOutputReference extends cdktn.Comple
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._color = value.color;
+      this._colorPalette = value.colorPalette;
       this._seriesOverrides.internalValue = value.seriesOverrides;
     }
   }
@@ -6908,6 +10558,22 @@ export class OneDashboardPageWidgetPieColorsOutputReference extends cdktn.Comple
   // Temporarily expose input value. Use with caution.
   public get colorInput() {
     return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
   }
 
   // series_overrides - computed: false, optional: true, required: false
@@ -6950,25 +10616,25 @@ export interface OneDashboardPageWidgetPieDataFormat {
   /**
   * Defines the format of the mentioned type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#format OneDashboard#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
   */
   readonly format?: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * The precision of the type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#precision OneDashboard#precision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
   */
   readonly precision?: number;
   /**
   * Defines the type of the mentioned column
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
   */
   readonly type: string;
 }
@@ -7163,17 +10829,167 @@ export class OneDashboardPageWidgetPieDataFormatList extends cdktn.ComplexList {
     return new OneDashboardPageWidgetPieDataFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetPieFormulas {
+  /**
+  * Display name for the computed series.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+  */
+  readonly alias?: string;
+  /**
+  * The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+  */
+  readonly expression: string;
+}
+
+export function oneDashboardPageWidgetPieFormulasToTerraform(struct?: OneDashboardPageWidgetPieFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    alias: cdktn.stringToTerraform(struct!.alias),
+    expression: cdktn.stringToTerraform(struct!.expression),
+  }
+}
+
+
+export function oneDashboardPageWidgetPieFormulasToHclTerraform(struct?: OneDashboardPageWidgetPieFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    alias: {
+      value: cdktn.stringToHclTerraform(struct!.alias),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    expression: {
+      value: cdktn.stringToHclTerraform(struct!.expression),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetPieFormulasOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetPieFormulas | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._alias !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.alias = this._alias;
+    }
+    if (this._expression !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.expression = this._expression;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetPieFormulas | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._alias = undefined;
+      this._expression = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._alias = value.alias;
+      this._expression = value.expression;
+    }
+  }
+
+  // alias - computed: false, optional: true, required: false
+  private _alias?: string; 
+  public get alias() {
+    return this.getStringAttribute('alias');
+  }
+  public set alias(value: string) {
+    this._alias = value;
+  }
+  public resetAlias() {
+    this._alias = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get aliasInput() {
+    return this._alias;
+  }
+
+  // expression - computed: false, optional: false, required: true
+  private _expression?: string; 
+  public get expression() {
+    return this.getStringAttribute('expression');
+  }
+  public set expression(value: string) {
+    this._expression = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get expressionInput() {
+    return this._expression;
+  }
+}
+
+export class OneDashboardPageWidgetPieFormulasList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetPieFormulas[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetPieFormulasOutputReference {
+    return new OneDashboardPageWidgetPieFormulasOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface OneDashboardPageWidgetPieInitialSorting {
   /**
   * Defines the sort order. Either ascending or descending.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#direction OneDashboard#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
   */
   readonly direction: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
 }
@@ -7282,13 +11098,13 @@ export interface OneDashboardPageWidgetPieNrqlQuery {
   /**
   * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
   */
   readonly accountId?: string;
   /**
   * The NRQL query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#query OneDashboard#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
   */
   readonly query: string;
 }
@@ -7432,13 +11248,13 @@ export interface OneDashboardPageWidgetPieNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -7583,13 +11399,13 @@ export class OneDashboardPageWidgetPieNullValuesSeriesOverridesList extends cdkt
 }
 export interface OneDashboardPageWidgetPieNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetPieNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -7736,13 +11552,13 @@ export interface OneDashboardPageWidgetPieUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -7887,13 +11703,13 @@ export class OneDashboardPageWidgetPieUnitsSeriesOverridesList extends cdktn.Com
 }
 export interface OneDashboardPageWidgetPieUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetPieUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -8038,103 +11854,121 @@ export class OneDashboardPageWidgetPieUnitsList extends cdktn.ComplexList {
 }
 export interface OneDashboardPageWidgetPie {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
   * Use this item to filter the current dashboard
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
   */
   readonly filterCurrentDashboard?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
   * Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
   */
   readonly linkedEntityGuids?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetPieChartStyles;
   /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetPieColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetPieDataFormat[] | cdktn.IResolvable;
   /**
+  * formulas block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+  */
+  readonly formulas?: OneDashboardPageWidgetPieFormulas[] | cdktn.IResolvable;
+  /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetPieInitialSorting;
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
   */
   readonly nrqlQuery: OneDashboardPageWidgetPieNrqlQuery[] | cdktn.IResolvable;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetPieNullValues[] | cdktn.IResolvable;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetPieUnits[] | cdktn.IResolvable;
 }
@@ -8146,11 +11980,13 @@ export function oneDashboardPageWidgetPieToTerraform(struct?: OneDashboardPageWi
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     filter_current_dashboard: cdktn.booleanToTerraform(struct!.filterCurrentDashboard),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     linked_entity_guids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.linkedEntityGuids),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
@@ -8161,6 +11997,7 @@ export function oneDashboardPageWidgetPieToTerraform(struct?: OneDashboardPageWi
     chart_styles: oneDashboardPageWidgetPieChartStylesToTerraform(struct!.chartStyles),
     colors: cdktn.listMapper(oneDashboardPageWidgetPieColorsToTerraform, true)(struct!.colors),
     data_format: cdktn.listMapper(oneDashboardPageWidgetPieDataFormatToTerraform, true)(struct!.dataFormat),
+    formulas: cdktn.listMapper(oneDashboardPageWidgetPieFormulasToTerraform, true)(struct!.formulas),
     initial_sorting: oneDashboardPageWidgetPieInitialSortingToTerraform(struct!.initialSorting),
     nrql_query: cdktn.listMapper(oneDashboardPageWidgetPieNrqlQueryToTerraform, true)(struct!.nrqlQuery),
     null_values: cdktn.listMapper(oneDashboardPageWidgetPieNullValuesToTerraform, true)(struct!.nullValues),
@@ -8180,6 +12017,12 @@ export function oneDashboardPageWidgetPieToHclTerraform(struct?: OneDashboardPag
       isBlock: false,
       type: "simple",
       storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
@@ -8210,6 +12053,12 @@ export function oneDashboardPageWidgetPieToHclTerraform(struct?: OneDashboardPag
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     linked_entity_guids: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.linkedEntityGuids),
@@ -8271,6 +12120,12 @@ export function oneDashboardPageWidgetPieToHclTerraform(struct?: OneDashboardPag
       type: "list",
       storageClassType: "OneDashboardPageWidgetPieDataFormatList",
     },
+    formulas: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetPieFormulasToHclTerraform, true)(struct!.formulas),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetPieFormulasList",
+    },
     initial_sorting: {
       value: oneDashboardPageWidgetPieInitialSortingToHclTerraform(struct!.initialSorting),
       isBlock: true,
@@ -8325,6 +12180,10 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -8344,6 +12203,10 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._linkedEntityGuids !== undefined) {
       hasAnyValues = true;
@@ -8385,6 +12248,10 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       hasAnyValues = true;
       internalValueResult.dataFormat = this._dataFormat?.internalValue;
     }
+    if (this._formulas?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.formulas = this._formulas?.internalValue;
+    }
     if (this._initialSorting?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.initialSorting = this._initialSorting?.internalValue;
@@ -8409,11 +12276,13 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._filterCurrentDashboard = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._linkedEntityGuids = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
@@ -8424,6 +12293,7 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       this._chartStyles.internalValue = undefined;
       this._colors.internalValue = undefined;
       this._dataFormat.internalValue = undefined;
+      this._formulas.internalValue = undefined;
       this._initialSorting.internalValue = undefined;
       this._nrqlQuery.internalValue = undefined;
       this._nullValues.internalValue = undefined;
@@ -8437,11 +12307,13 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._filterCurrentDashboard = value.filterCurrentDashboard;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._linkedEntityGuids = value.linkedEntityGuids;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
@@ -8452,6 +12324,7 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
       this._chartStyles.internalValue = value.chartStyles;
       this._colors.internalValue = value.colors;
       this._dataFormat.internalValue = value.dataFormat;
+      this._formulas.internalValue = value.formulas;
       this._initialSorting.internalValue = value.initialSorting;
       this._nrqlQuery.internalValue = value.nrqlQuery;
       this._nullValues.internalValue = value.nullValues;
@@ -8470,6 +12343,22 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -8555,6 +12444,22 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // linked_entity_guids - computed: true, optional: true, required: false
@@ -8711,6 +12616,22 @@ export class OneDashboardPageWidgetPieOutputReference extends cdktn.ComplexObjec
     return this._dataFormat.internalValue;
   }
 
+  // formulas - computed: false, optional: true, required: false
+  private _formulas = new OneDashboardPageWidgetPieFormulasList(this, "formulas", false);
+  public get formulas() {
+    return this._formulas;
+  }
+  public putFormulas(value: OneDashboardPageWidgetPieFormulas[] | cdktn.IResolvable) {
+    this._formulas.internalValue = value;
+  }
+  public resetFormulas() {
+    this._formulas.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get formulasInput() {
+    return this._formulas.internalValue;
+  }
+
   // initial_sorting - computed: false, optional: true, required: false
   private _initialSorting = new OneDashboardPageWidgetPieInitialSortingOutputReference(this, "initial_sorting");
   public get initialSorting() {
@@ -8796,7 +12717,7 @@ export interface OneDashboardPageWidgetStackedBarChartStylesGradient {
   /**
   * Enable or disable gradient effect.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -8877,15 +12798,9 @@ export class OneDashboardPageWidgetStackedBarChartStylesGradientOutputReference 
 }
 export interface OneDashboardPageWidgetStackedBarChartStyles {
   /**
-  * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
-  */
-  readonly lineInterpolation?: string;
-  /**
   * gradient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
   */
   readonly gradient?: OneDashboardPageWidgetStackedBarChartStylesGradient;
 }
@@ -8896,7 +12811,6 @@ export function oneDashboardPageWidgetStackedBarChartStylesToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    line_interpolation: cdktn.stringToTerraform(struct!.lineInterpolation),
     gradient: oneDashboardPageWidgetStackedBarChartStylesGradientToTerraform(struct!.gradient),
   }
 }
@@ -8908,12 +12822,6 @@ export function oneDashboardPageWidgetStackedBarChartStylesToHclTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
-    line_interpolation: {
-      value: cdktn.stringToHclTerraform(struct!.lineInterpolation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
     gradient: {
       value: oneDashboardPageWidgetStackedBarChartStylesGradientToHclTerraform(struct!.gradient),
       isBlock: true,
@@ -8940,10 +12848,6 @@ export class OneDashboardPageWidgetStackedBarChartStylesOutputReference extends 
   public get internalValue(): OneDashboardPageWidgetStackedBarChartStyles | undefined {
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
-    if (this._lineInterpolation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lineInterpolation = this._lineInterpolation;
-    }
     if (this._gradient?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.gradient = this._gradient?.internalValue;
@@ -8954,30 +12858,12 @@ export class OneDashboardPageWidgetStackedBarChartStylesOutputReference extends 
   public set internalValue(value: OneDashboardPageWidgetStackedBarChartStyles | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
-      this._lineInterpolation = undefined;
       this._gradient.internalValue = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
-      this._lineInterpolation = value.lineInterpolation;
       this._gradient.internalValue = value.gradient;
     }
-  }
-
-  // line_interpolation - computed: false, optional: true, required: false
-  private _lineInterpolation?: string; 
-  public get lineInterpolation() {
-    return this.getStringAttribute('line_interpolation');
-  }
-  public set lineInterpolation(value: string) {
-    this._lineInterpolation = value;
-  }
-  public resetLineInterpolation() {
-    this._lineInterpolation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lineInterpolationInput() {
-    return this._lineInterpolation;
   }
 
   // gradient - computed: false, optional: true, required: false
@@ -8996,17 +12882,256 @@ export class OneDashboardPageWidgetStackedBarChartStylesOutputReference extends 
     return this._gradient.internalValue;
   }
 }
+export interface OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides {
+  /**
+  * Chart type for this series. Valid values: 'line', 'area'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+  */
+  readonly chartType?: string;
+  /**
+  * Series name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetStackedBarChartTypesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    chart_type: cdktn.stringToTerraform(struct!.chartType),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetStackedBarChartTypesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    chart_type: {
+      value: cdktn.stringToHclTerraform(struct!.chartType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._chartType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartType = this._chartType;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._chartType = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._chartType = value.chartType;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // chart_type - computed: false, optional: true, required: false
+  private _chartType?: string; 
+  public get chartType() {
+    return this.getStringAttribute('chart_type');
+  }
+  public set chartType(value: string) {
+    this._chartType = value;
+  }
+  public resetChartType() {
+    this._chartType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypeInput() {
+    return this._chartType;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetStackedBarChartTypes {
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetStackedBarChartTypesToTerraform(struct?: OneDashboardPageWidgetStackedBarChartTypesOutputReference | OneDashboardPageWidgetStackedBarChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetStackedBarChartTypesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetStackedBarChartTypesToHclTerraform(struct?: OneDashboardPageWidgetStackedBarChartTypesOutputReference | OneDashboardPageWidgetStackedBarChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetStackedBarChartTypesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetStackedBarChartTypesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetStackedBarChartTypes | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetStackedBarChartTypes | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
 export interface OneDashboardPageWidgetStackedBarColorsSeriesOverrides {
   /**
   * Color code
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -9151,13 +13276,19 @@ export class OneDashboardPageWidgetStackedBarColorsSeriesOverridesList extends c
 }
 export interface OneDashboardPageWidgetStackedBarColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetStackedBarColorsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -9169,6 +13300,7 @@ export function oneDashboardPageWidgetStackedBarColorsToTerraform(struct?: OneDa
   }
   return {
     color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
     series_overrides: cdktn.listMapper(oneDashboardPageWidgetStackedBarColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
   }
 }
@@ -9182,6 +13314,12 @@ export function oneDashboardPageWidgetStackedBarColorsToHclTerraform(struct?: On
   const attrs = {
     color: {
       value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -9222,6 +13360,10 @@ export class OneDashboardPageWidgetStackedBarColorsOutputReference extends cdktn
       hasAnyValues = true;
       internalValueResult.color = this._color;
     }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
     if (this._seriesOverrides?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
@@ -9234,6 +13376,7 @@ export class OneDashboardPageWidgetStackedBarColorsOutputReference extends cdktn
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._color = undefined;
+      this._colorPalette = undefined;
       this._seriesOverrides.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -9244,6 +13387,7 @@ export class OneDashboardPageWidgetStackedBarColorsOutputReference extends cdktn
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._color = value.color;
+      this._colorPalette = value.colorPalette;
       this._seriesOverrides.internalValue = value.seriesOverrides;
     }
   }
@@ -9262,6 +13406,22 @@ export class OneDashboardPageWidgetStackedBarColorsOutputReference extends cdktn
   // Temporarily expose input value. Use with caution.
   public get colorInput() {
     return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
   }
 
   // series_overrides - computed: false, optional: true, required: false
@@ -9304,25 +13464,25 @@ export interface OneDashboardPageWidgetStackedBarDataFormat {
   /**
   * Defines the format of the mentioned type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#format OneDashboard#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
   */
   readonly format?: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * The precision of the type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#precision OneDashboard#precision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
   */
   readonly precision?: number;
   /**
   * Defines the type of the mentioned column
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
   */
   readonly type: string;
 }
@@ -9517,17 +13677,167 @@ export class OneDashboardPageWidgetStackedBarDataFormatList extends cdktn.Comple
     return new OneDashboardPageWidgetStackedBarDataFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetStackedBarFormulas {
+  /**
+  * Display name for the computed series.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+  */
+  readonly alias?: string;
+  /**
+  * The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+  */
+  readonly expression: string;
+}
+
+export function oneDashboardPageWidgetStackedBarFormulasToTerraform(struct?: OneDashboardPageWidgetStackedBarFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    alias: cdktn.stringToTerraform(struct!.alias),
+    expression: cdktn.stringToTerraform(struct!.expression),
+  }
+}
+
+
+export function oneDashboardPageWidgetStackedBarFormulasToHclTerraform(struct?: OneDashboardPageWidgetStackedBarFormulas | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    alias: {
+      value: cdktn.stringToHclTerraform(struct!.alias),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    expression: {
+      value: cdktn.stringToHclTerraform(struct!.expression),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetStackedBarFormulasOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetStackedBarFormulas | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._alias !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.alias = this._alias;
+    }
+    if (this._expression !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.expression = this._expression;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetStackedBarFormulas | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._alias = undefined;
+      this._expression = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._alias = value.alias;
+      this._expression = value.expression;
+    }
+  }
+
+  // alias - computed: false, optional: true, required: false
+  private _alias?: string; 
+  public get alias() {
+    return this.getStringAttribute('alias');
+  }
+  public set alias(value: string) {
+    this._alias = value;
+  }
+  public resetAlias() {
+    this._alias = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get aliasInput() {
+    return this._alias;
+  }
+
+  // expression - computed: false, optional: false, required: true
+  private _expression?: string; 
+  public get expression() {
+    return this.getStringAttribute('expression');
+  }
+  public set expression(value: string) {
+    this._expression = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get expressionInput() {
+    return this._expression;
+  }
+}
+
+export class OneDashboardPageWidgetStackedBarFormulasList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetStackedBarFormulas[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetStackedBarFormulasOutputReference {
+    return new OneDashboardPageWidgetStackedBarFormulasOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface OneDashboardPageWidgetStackedBarInitialSorting {
   /**
   * Defines the sort order. Either ascending or descending.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#direction OneDashboard#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
   */
   readonly direction: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
 }
@@ -9636,13 +13946,13 @@ export interface OneDashboardPageWidgetStackedBarNrqlQuery {
   /**
   * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
   */
   readonly accountId?: string;
   /**
   * The NRQL query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#query OneDashboard#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
   */
   readonly query: string;
 }
@@ -9786,13 +14096,13 @@ export interface OneDashboardPageWidgetStackedBarNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -9937,13 +14247,13 @@ export class OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesList exten
 }
 export interface OneDashboardPageWidgetStackedBarNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetStackedBarNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -10090,7 +14400,7 @@ export interface OneDashboardPageWidgetStackedBarTooltip {
   /**
   * Tooltip display mode.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#mode OneDashboard#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#mode OneDashboard#mode}
   */
   readonly mode: string;
 }
@@ -10173,13 +14483,13 @@ export interface OneDashboardPageWidgetStackedBarUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -10324,13 +14634,13 @@ export class OneDashboardPageWidgetStackedBarUnitsSeriesOverridesList extends cd
 }
 export interface OneDashboardPageWidgetStackedBarUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetStackedBarUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -10473,101 +14783,370 @@ export class OneDashboardPageWidgetStackedBarUnitsList extends cdktn.ComplexList
     return new OneDashboardPageWidgetStackedBarUnitsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides {
+  /**
+  * Chart type for this series. Valid values: 'line', 'area'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+  */
+  readonly chartType?: string;
+  /**
+  * Series name.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    chart_type: cdktn.stringToTerraform(struct!.chartType),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    chart_type: {
+      value: cdktn.stringToHclTerraform(struct!.chartType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._chartType !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartType = this._chartType;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._chartType = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._chartType = value.chartType;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // chart_type - computed: false, optional: true, required: false
+  private _chartType?: string; 
+  public get chartType() {
+    return this.getStringAttribute('chart_type');
+  }
+  public set chartType(value: string) {
+    this._chartType = value;
+  }
+  public resetChartType() {
+    this._chartType = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypeInput() {
+    return this._chartType;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetStackedBarUnstableChartTypes {
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetStackedBarUnstableChartTypesToTerraform(struct?: OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference | OneDashboardPageWidgetStackedBarUnstableChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetStackedBarUnstableChartTypesToHclTerraform(struct?: OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference | OneDashboardPageWidgetStackedBarUnstableChartTypes): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetStackedBarUnstableChartTypes | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetStackedBarUnstableChartTypes | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
 export interface OneDashboardPageWidgetStackedBar {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetStackedBarChartStyles;
   /**
+  * chart_types block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+  */
+  readonly chartTypes?: OneDashboardPageWidgetStackedBarChartTypes;
+  /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetStackedBarColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetStackedBarDataFormat[] | cdktn.IResolvable;
   /**
+  * formulas block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+  */
+  readonly formulas?: OneDashboardPageWidgetStackedBarFormulas[] | cdktn.IResolvable;
+  /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetStackedBarInitialSorting;
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
   */
   readonly nrqlQuery: OneDashboardPageWidgetStackedBarNrqlQuery[] | cdktn.IResolvable;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetStackedBarNullValues[] | cdktn.IResolvable;
   /**
   * tooltip block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
   */
   readonly tooltip?: OneDashboardPageWidgetStackedBarTooltip;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetStackedBarUnits[] | cdktn.IResolvable;
+  /**
+  * unstable_chart_types block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+  */
+  readonly unstableChartTypes?: OneDashboardPageWidgetStackedBarUnstableChartTypes;
 }
 
 export function oneDashboardPageWidgetStackedBarToTerraform(struct?: OneDashboardPageWidgetStackedBar | cdktn.IResolvable): any {
@@ -10577,10 +15156,12 @@ export function oneDashboardPageWidgetStackedBarToTerraform(struct?: OneDashboar
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
     title: cdktn.stringToTerraform(struct!.title),
@@ -10588,13 +15169,16 @@ export function oneDashboardPageWidgetStackedBarToTerraform(struct?: OneDashboar
     y_axis_left_max: cdktn.numberToTerraform(struct!.yAxisLeftMax),
     y_axis_left_min: cdktn.numberToTerraform(struct!.yAxisLeftMin),
     chart_styles: oneDashboardPageWidgetStackedBarChartStylesToTerraform(struct!.chartStyles),
+    chart_types: oneDashboardPageWidgetStackedBarChartTypesToTerraform(struct!.chartTypes),
     colors: cdktn.listMapper(oneDashboardPageWidgetStackedBarColorsToTerraform, true)(struct!.colors),
     data_format: cdktn.listMapper(oneDashboardPageWidgetStackedBarDataFormatToTerraform, true)(struct!.dataFormat),
+    formulas: cdktn.listMapper(oneDashboardPageWidgetStackedBarFormulasToTerraform, true)(struct!.formulas),
     initial_sorting: oneDashboardPageWidgetStackedBarInitialSortingToTerraform(struct!.initialSorting),
     nrql_query: cdktn.listMapper(oneDashboardPageWidgetStackedBarNrqlQueryToTerraform, true)(struct!.nrqlQuery),
     null_values: cdktn.listMapper(oneDashboardPageWidgetStackedBarNullValuesToTerraform, true)(struct!.nullValues),
     tooltip: oneDashboardPageWidgetStackedBarTooltipToTerraform(struct!.tooltip),
     units: cdktn.listMapper(oneDashboardPageWidgetStackedBarUnitsToTerraform, true)(struct!.units),
+    unstable_chart_types: oneDashboardPageWidgetStackedBarUnstableChartTypesToTerraform(struct!.unstableChartTypes),
   }
 }
 
@@ -10610,6 +15194,12 @@ export function oneDashboardPageWidgetStackedBarToHclTerraform(struct?: OneDashb
       isBlock: false,
       type: "simple",
       storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
@@ -10634,6 +15224,12 @@ export function oneDashboardPageWidgetStackedBarToHclTerraform(struct?: OneDashb
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     refresh_rate: {
       value: cdktn.stringToHclTerraform(struct!.refreshRate),
@@ -10677,6 +15273,12 @@ export function oneDashboardPageWidgetStackedBarToHclTerraform(struct?: OneDashb
       type: "list",
       storageClassType: "OneDashboardPageWidgetStackedBarChartStylesList",
     },
+    chart_types: {
+      value: oneDashboardPageWidgetStackedBarChartTypesToHclTerraform(struct!.chartTypes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetStackedBarChartTypesList",
+    },
     colors: {
       value: cdktn.listMapperHcl(oneDashboardPageWidgetStackedBarColorsToHclTerraform, true)(struct!.colors),
       isBlock: true,
@@ -10688,6 +15290,12 @@ export function oneDashboardPageWidgetStackedBarToHclTerraform(struct?: OneDashb
       isBlock: true,
       type: "list",
       storageClassType: "OneDashboardPageWidgetStackedBarDataFormatList",
+    },
+    formulas: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetStackedBarFormulasToHclTerraform, true)(struct!.formulas),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetStackedBarFormulasList",
     },
     initial_sorting: {
       value: oneDashboardPageWidgetStackedBarInitialSortingToHclTerraform(struct!.initialSorting),
@@ -10719,6 +15327,12 @@ export function oneDashboardPageWidgetStackedBarToHclTerraform(struct?: OneDashb
       type: "list",
       storageClassType: "OneDashboardPageWidgetStackedBarUnitsList",
     },
+    unstable_chart_types: {
+      value: oneDashboardPageWidgetStackedBarUnstableChartTypesToHclTerraform(struct!.unstableChartTypes),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetStackedBarUnstableChartTypesList",
+    },
   };
 
   // remove undefined attributes
@@ -10749,6 +15363,10 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -10764,6 +15382,10 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._refreshRate !== undefined) {
       hasAnyValues = true;
@@ -10793,6 +15415,10 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       hasAnyValues = true;
       internalValueResult.chartStyles = this._chartStyles?.internalValue;
     }
+    if (this._chartTypes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.chartTypes = this._chartTypes?.internalValue;
+    }
     if (this._colors?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.colors = this._colors?.internalValue;
@@ -10800,6 +15426,10 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
     if (this._dataFormat?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.dataFormat = this._dataFormat?.internalValue;
+    }
+    if (this._formulas?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.formulas = this._formulas?.internalValue;
     }
     if (this._initialSorting?.internalValue !== undefined) {
       hasAnyValues = true;
@@ -10821,6 +15451,10 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       hasAnyValues = true;
       internalValueResult.units = this._units?.internalValue;
     }
+    if (this._unstableChartTypes?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.unstableChartTypes = this._unstableChartTypes?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -10829,10 +15463,12 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
       this._title = undefined;
@@ -10840,13 +15476,16 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       this._yAxisLeftMax = undefined;
       this._yAxisLeftMin = undefined;
       this._chartStyles.internalValue = undefined;
+      this._chartTypes.internalValue = undefined;
       this._colors.internalValue = undefined;
       this._dataFormat.internalValue = undefined;
+      this._formulas.internalValue = undefined;
       this._initialSorting.internalValue = undefined;
       this._nrqlQuery.internalValue = undefined;
       this._nullValues.internalValue = undefined;
       this._tooltip.internalValue = undefined;
       this._units.internalValue = undefined;
+      this._unstableChartTypes.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -10856,10 +15495,12 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
       this._title = value.title;
@@ -10867,13 +15508,16 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
       this._yAxisLeftMax = value.yAxisLeftMax;
       this._yAxisLeftMin = value.yAxisLeftMin;
       this._chartStyles.internalValue = value.chartStyles;
+      this._chartTypes.internalValue = value.chartTypes;
       this._colors.internalValue = value.colors;
       this._dataFormat.internalValue = value.dataFormat;
+      this._formulas.internalValue = value.formulas;
       this._initialSorting.internalValue = value.initialSorting;
       this._nrqlQuery.internalValue = value.nrqlQuery;
       this._nullValues.internalValue = value.nullValues;
       this._tooltip.internalValue = value.tooltip;
       this._units.internalValue = value.units;
+      this._unstableChartTypes.internalValue = value.unstableChartTypes;
     }
   }
 
@@ -10888,6 +15532,22 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -10957,6 +15617,22 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // refresh_rate - computed: false, optional: true, required: false
@@ -11065,6 +15741,22 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
     return this._chartStyles.internalValue;
   }
 
+  // chart_types - computed: false, optional: true, required: false
+  private _chartTypes = new OneDashboardPageWidgetStackedBarChartTypesOutputReference(this, "chart_types");
+  public get chartTypes() {
+    return this._chartTypes;
+  }
+  public putChartTypes(value: OneDashboardPageWidgetStackedBarChartTypes) {
+    this._chartTypes.internalValue = value;
+  }
+  public resetChartTypes() {
+    this._chartTypes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get chartTypesInput() {
+    return this._chartTypes.internalValue;
+  }
+
   // colors - computed: false, optional: true, required: false
   private _colors = new OneDashboardPageWidgetStackedBarColorsList(this, "colors", false);
   public get colors() {
@@ -11095,6 +15787,22 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
   // Temporarily expose input value. Use with caution.
   public get dataFormatInput() {
     return this._dataFormat.internalValue;
+  }
+
+  // formulas - computed: false, optional: true, required: false
+  private _formulas = new OneDashboardPageWidgetStackedBarFormulasList(this, "formulas", false);
+  public get formulas() {
+    return this._formulas;
+  }
+  public putFormulas(value: OneDashboardPageWidgetStackedBarFormulas[] | cdktn.IResolvable) {
+    this._formulas.internalValue = value;
+  }
+  public resetFormulas() {
+    this._formulas.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get formulasInput() {
+    return this._formulas.internalValue;
   }
 
   // initial_sorting - computed: false, optional: true, required: false
@@ -11173,6 +15881,22 @@ export class OneDashboardPageWidgetStackedBarOutputReference extends cdktn.Compl
   public get unitsInput() {
     return this._units.internalValue;
   }
+
+  // unstable_chart_types - computed: false, optional: true, required: false
+  private _unstableChartTypes = new OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference(this, "unstable_chart_types");
+  public get unstableChartTypes() {
+    return this._unstableChartTypes;
+  }
+  public putUnstableChartTypes(value: OneDashboardPageWidgetStackedBarUnstableChartTypes) {
+    this._unstableChartTypes.internalValue = value;
+  }
+  public resetUnstableChartTypes() {
+    this._unstableChartTypes.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unstableChartTypesInput() {
+    return this._unstableChartTypes.internalValue;
+  }
 }
 
 export class OneDashboardPageWidgetStackedBarList extends cdktn.ComplexList {
@@ -11198,7 +15922,7 @@ export interface OneDashboardPageWidgetTableChartStylesGradient {
   /**
   * Enable or disable gradient effect.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -11281,13 +16005,13 @@ export interface OneDashboardPageWidgetTableChartStyles {
   /**
   * Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
   */
   readonly lineInterpolation?: string;
   /**
   * gradient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
   */
   readonly gradient?: OneDashboardPageWidgetTableChartStylesGradient;
 }
@@ -11402,13 +16126,13 @@ export interface OneDashboardPageWidgetTableColorsSeriesOverrides {
   /**
   * Color code
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -11553,13 +16277,19 @@ export class OneDashboardPageWidgetTableColorsSeriesOverridesList extends cdktn.
 }
 export interface OneDashboardPageWidgetTableColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#color OneDashboard#color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
   */
   readonly color?: string;
   /**
+  * Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetTableColorsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -11571,6 +16301,7 @@ export function oneDashboardPageWidgetTableColorsToTerraform(struct?: OneDashboa
   }
   return {
     color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
     series_overrides: cdktn.listMapper(oneDashboardPageWidgetTableColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
   }
 }
@@ -11584,6 +16315,12 @@ export function oneDashboardPageWidgetTableColorsToHclTerraform(struct?: OneDash
   const attrs = {
     color: {
       value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -11624,6 +16361,10 @@ export class OneDashboardPageWidgetTableColorsOutputReference extends cdktn.Comp
       hasAnyValues = true;
       internalValueResult.color = this._color;
     }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
     if (this._seriesOverrides?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
@@ -11636,6 +16377,7 @@ export class OneDashboardPageWidgetTableColorsOutputReference extends cdktn.Comp
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._color = undefined;
+      this._colorPalette = undefined;
       this._seriesOverrides.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -11646,6 +16388,7 @@ export class OneDashboardPageWidgetTableColorsOutputReference extends cdktn.Comp
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._color = value.color;
+      this._colorPalette = value.colorPalette;
       this._seriesOverrides.internalValue = value.seriesOverrides;
     }
   }
@@ -11664,6 +16407,22 @@ export class OneDashboardPageWidgetTableColorsOutputReference extends cdktn.Comp
   // Temporarily expose input value. Use with caution.
   public get colorInput() {
     return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
   }
 
   // series_overrides - computed: false, optional: true, required: false
@@ -11706,25 +16465,25 @@ export interface OneDashboardPageWidgetTableDataFormat {
   /**
   * Defines the format of the mentioned type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#format OneDashboard#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
   */
   readonly format?: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * The precision of the type
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#precision OneDashboard#precision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
   */
   readonly precision?: number;
   /**
   * Defines the type of the mentioned column
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
   */
   readonly type: string;
 }
@@ -11919,17 +16678,132 @@ export class OneDashboardPageWidgetTableDataFormatList extends cdktn.ComplexList
     return new OneDashboardPageWidgetTableDataFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetTableHiddenColumns {
+  /**
+  * The name of the column to hide.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+  */
+  readonly columnName: string;
+}
+
+export function oneDashboardPageWidgetTableHiddenColumnsToTerraform(struct?: OneDashboardPageWidgetTableHiddenColumns | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column_name: cdktn.stringToTerraform(struct!.columnName),
+  }
+}
+
+
+export function oneDashboardPageWidgetTableHiddenColumnsToHclTerraform(struct?: OneDashboardPageWidgetTableHiddenColumns | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column_name: {
+      value: cdktn.stringToHclTerraform(struct!.columnName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTableHiddenColumnsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTableHiddenColumns | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._columnName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.columnName = this._columnName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTableHiddenColumns | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._columnName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._columnName = value.columnName;
+    }
+  }
+
+  // column_name - computed: false, optional: false, required: true
+  private _columnName?: string; 
+  public get columnName() {
+    return this.getStringAttribute('column_name');
+  }
+  public set columnName(value: string) {
+    this._columnName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnNameInput() {
+    return this._columnName;
+  }
+}
+
+export class OneDashboardPageWidgetTableHiddenColumnsList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTableHiddenColumns[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTableHiddenColumnsOutputReference {
+    return new OneDashboardPageWidgetTableHiddenColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface OneDashboardPageWidgetTableInitialSorting {
   /**
   * Defines the sort order. Either ascending or descending.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#direction OneDashboard#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
   */
   readonly direction: string;
   /**
   * The column name to be sorted
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
 }
@@ -12038,13 +16912,13 @@ export interface OneDashboardPageWidgetTableNrqlQuery {
   /**
   * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
   */
   readonly accountId?: string;
   /**
   * The NRQL query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#query OneDashboard#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
   */
   readonly query: string;
 }
@@ -12188,13 +17062,13 @@ export interface OneDashboardPageWidgetTableNullValuesSeriesOverrides {
   /**
   * Null value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
 }
@@ -12339,13 +17213,13 @@ export class OneDashboardPageWidgetTableNullValuesSeriesOverridesList extends cd
 }
 export interface OneDashboardPageWidgetTableNullValues {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
   */
   readonly nullValue?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetTableNullValuesSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -12492,25 +17366,25 @@ export interface OneDashboardPageWidgetTableThreshold {
   /**
   * Name of the column in the table, to which the threshold would be applied.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column_name OneDashboard#column_name}
   */
   readonly columnName?: string;
   /**
   * The number from which the range starts in thresholds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#from OneDashboard#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#from OneDashboard#from}
   */
   readonly from?: string;
   /**
   * Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#severity OneDashboard#severity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#severity OneDashboard#severity}
   */
   readonly severity?: string;
   /**
   * The number at which the range ends in thresholds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#to OneDashboard#to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#to OneDashboard#to}
   */
   readonly to?: string;
 }
@@ -12715,13 +17589,13 @@ export interface OneDashboardPageWidgetTableUnitsSeriesOverrides {
   /**
   * Series name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
   */
   readonly seriesName?: string;
   /**
   * Unit name
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
 }
@@ -12866,13 +17740,13 @@ export class OneDashboardPageWidgetTableUnitsSeriesOverridesList extends cdktn.C
 }
 export interface OneDashboardPageWidgetTableUnits {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#unit OneDashboard#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
   */
   readonly unit?: string;
   /**
   * series_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
   */
   readonly seriesOverrides?: OneDashboardPageWidgetTableUnitsSeriesOverrides[] | cdktn.IResolvable;
 }
@@ -13017,109 +17891,127 @@ export class OneDashboardPageWidgetTableUnitsList extends cdktn.ComplexList {
 }
 export interface OneDashboardPageWidgetTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#column OneDashboard#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
   */
   readonly column: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
   */
   readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
   /**
   * Use this item to filter the current dashboard
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
   */
   readonly filterCurrentDashboard?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#height OneDashboard#height}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
   */
   readonly height?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
   */
   readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
   */
   readonly legendEnabled?: boolean | cdktn.IResolvable;
   /**
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
   * Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
   */
   readonly linkedEntityGuids?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
   */
   readonly refreshRate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#row OneDashboard#row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
   */
   readonly row: number;
   /**
   * A title for the widget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#width OneDashboard#width}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
   */
   readonly width?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
   */
   readonly yAxisLeftMax?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
   */
   readonly yAxisLeftMin?: number;
   /**
   * chart_styles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
   */
   readonly chartStyles?: OneDashboardPageWidgetTableChartStyles;
   /**
   * colors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#colors OneDashboard#colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
   */
   readonly colors?: OneDashboardPageWidgetTableColors[] | cdktn.IResolvable;
   /**
   * data_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
   */
   readonly dataFormat?: OneDashboardPageWidgetTableDataFormat[] | cdktn.IResolvable;
   /**
+  * hidden_columns block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#hidden_columns OneDashboard#hidden_columns}
+  */
+  readonly hiddenColumns?: OneDashboardPageWidgetTableHiddenColumns[] | cdktn.IResolvable;
+  /**
   * initial_sorting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
   */
   readonly initialSorting?: OneDashboardPageWidgetTableInitialSorting;
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
   */
   readonly nrqlQuery: OneDashboardPageWidgetTableNrqlQuery[] | cdktn.IResolvable;
   /**
   * null_values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
   */
   readonly nullValues?: OneDashboardPageWidgetTableNullValues[] | cdktn.IResolvable;
   /**
   * threshold block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#threshold OneDashboard#threshold}
   */
   readonly threshold?: OneDashboardPageWidgetTableThreshold[] | cdktn.IResolvable;
   /**
   * units block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#units OneDashboard#units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
   */
   readonly units?: OneDashboardPageWidgetTableUnits[] | cdktn.IResolvable;
 }
@@ -13131,11 +18023,13 @@ export function oneDashboardPageWidgetTableToTerraform(struct?: OneDashboardPage
   }
   return {
     column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
     facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
     filter_current_dashboard: cdktn.booleanToTerraform(struct!.filterCurrentDashboard),
     height: cdktn.numberToTerraform(struct!.height),
     ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
     legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
     linked_entity_guids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.linkedEntityGuids),
     refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
     row: cdktn.numberToTerraform(struct!.row),
@@ -13146,6 +18040,7 @@ export function oneDashboardPageWidgetTableToTerraform(struct?: OneDashboardPage
     chart_styles: oneDashboardPageWidgetTableChartStylesToTerraform(struct!.chartStyles),
     colors: cdktn.listMapper(oneDashboardPageWidgetTableColorsToTerraform, true)(struct!.colors),
     data_format: cdktn.listMapper(oneDashboardPageWidgetTableDataFormatToTerraform, true)(struct!.dataFormat),
+    hidden_columns: cdktn.listMapper(oneDashboardPageWidgetTableHiddenColumnsToTerraform, true)(struct!.hiddenColumns),
     initial_sorting: oneDashboardPageWidgetTableInitialSortingToTerraform(struct!.initialSorting),
     nrql_query: cdktn.listMapper(oneDashboardPageWidgetTableNrqlQueryToTerraform, true)(struct!.nrqlQuery),
     null_values: cdktn.listMapper(oneDashboardPageWidgetTableNullValuesToTerraform, true)(struct!.nullValues),
@@ -13166,6 +18061,12 @@ export function oneDashboardPageWidgetTableToHclTerraform(struct?: OneDashboardP
       isBlock: false,
       type: "simple",
       storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     facet_show_other_series: {
       value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
@@ -13196,6 +18097,12 @@ export function oneDashboardPageWidgetTableToHclTerraform(struct?: OneDashboardP
       isBlock: false,
       type: "simple",
       storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
     },
     linked_entity_guids: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.linkedEntityGuids),
@@ -13257,6 +18164,12 @@ export function oneDashboardPageWidgetTableToHclTerraform(struct?: OneDashboardP
       type: "list",
       storageClassType: "OneDashboardPageWidgetTableDataFormatList",
     },
+    hidden_columns: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTableHiddenColumnsToHclTerraform, true)(struct!.hiddenColumns),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTableHiddenColumnsList",
+    },
     initial_sorting: {
       value: oneDashboardPageWidgetTableInitialSortingToHclTerraform(struct!.initialSorting),
       isBlock: true,
@@ -13317,6 +18230,10 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       hasAnyValues = true;
       internalValueResult.column = this._column;
     }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
     if (this._facetShowOtherSeries !== undefined) {
       hasAnyValues = true;
       internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
@@ -13336,6 +18253,10 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
     if (this._legendEnabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
     }
     if (this._linkedEntityGuids !== undefined) {
       hasAnyValues = true;
@@ -13377,6 +18298,10 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       hasAnyValues = true;
       internalValueResult.dataFormat = this._dataFormat?.internalValue;
     }
+    if (this._hiddenColumns?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.hiddenColumns = this._hiddenColumns?.internalValue;
+    }
     if (this._initialSorting?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.initialSorting = this._initialSorting?.internalValue;
@@ -13405,11 +18330,13 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._column = undefined;
+      this._description = undefined;
       this._facetShowOtherSeries = undefined;
       this._filterCurrentDashboard = undefined;
       this._height = undefined;
       this._ignoreTimeRange = undefined;
       this._legendEnabled = undefined;
+      this._link = undefined;
       this._linkedEntityGuids = undefined;
       this._refreshRate = undefined;
       this._row = undefined;
@@ -13420,6 +18347,7 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       this._chartStyles.internalValue = undefined;
       this._colors.internalValue = undefined;
       this._dataFormat.internalValue = undefined;
+      this._hiddenColumns.internalValue = undefined;
       this._initialSorting.internalValue = undefined;
       this._nrqlQuery.internalValue = undefined;
       this._nullValues.internalValue = undefined;
@@ -13434,11 +18362,13 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._column = value.column;
+      this._description = value.description;
       this._facetShowOtherSeries = value.facetShowOtherSeries;
       this._filterCurrentDashboard = value.filterCurrentDashboard;
       this._height = value.height;
       this._ignoreTimeRange = value.ignoreTimeRange;
       this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
       this._linkedEntityGuids = value.linkedEntityGuids;
       this._refreshRate = value.refreshRate;
       this._row = value.row;
@@ -13449,6 +18379,7 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
       this._chartStyles.internalValue = value.chartStyles;
       this._colors.internalValue = value.colors;
       this._dataFormat.internalValue = value.dataFormat;
+      this._hiddenColumns.internalValue = value.hiddenColumns;
       this._initialSorting.internalValue = value.initialSorting;
       this._nrqlQuery.internalValue = value.nrqlQuery;
       this._nullValues.internalValue = value.nullValues;
@@ -13468,6 +18399,22 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
   // Temporarily expose input value. Use with caution.
   public get columnInput() {
     return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
   }
 
   // facet_show_other_series - computed: false, optional: true, required: false
@@ -13553,6 +18500,22 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
   // Temporarily expose input value. Use with caution.
   public get legendEnabledInput() {
     return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
   }
 
   // linked_entity_guids - computed: true, optional: true, required: false
@@ -13709,6 +18672,22 @@ export class OneDashboardPageWidgetTableOutputReference extends cdktn.ComplexObj
     return this._dataFormat.internalValue;
   }
 
+  // hidden_columns - computed: false, optional: true, required: false
+  private _hiddenColumns = new OneDashboardPageWidgetTableHiddenColumnsList(this, "hidden_columns", false);
+  public get hiddenColumns() {
+    return this._hiddenColumns;
+  }
+  public putHiddenColumns(value: OneDashboardPageWidgetTableHiddenColumns[] | cdktn.IResolvable) {
+    this._hiddenColumns.internalValue = value;
+  }
+  public resetHiddenColumns() {
+    this._hiddenColumns.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get hiddenColumnsInput() {
+    return this._hiddenColumns.internalValue;
+  }
+
   // initial_sorting - computed: false, optional: true, required: false
   private _initialSorting = new OneDashboardPageWidgetTableInitialSortingOutputReference(this, "initial_sorting");
   public get initialSorting() {
@@ -13806,103 +18785,2294 @@ export class OneDashboardPageWidgetTableList extends cdktn.ComplexList {
     return new OneDashboardPageWidgetTableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface OneDashboardPageWidgetTreemapColorsSeriesOverrides {
+  /**
+  * Color code
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+  */
+  readonly color?: string;
+  /**
+  * Series name
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetTreemapColorsSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetTreemapColorsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    color: cdktn.stringToTerraform(struct!.color),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapColorsSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetTreemapColorsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    color: {
+      value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapColorsSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._color !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.color = this._color;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapColorsSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._color = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._color = value.color;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // color - computed: false, optional: true, required: false
+  private _color?: string; 
+  public get color() {
+    return this.getStringAttribute('color');
+  }
+  public set color(value: string) {
+    this._color = value;
+  }
+  public resetColor() {
+    this._color = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorInput() {
+    return this._color;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapColorsSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapColorsSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapColors {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+  */
+  readonly color?: string;
+  /**
+  * Color palette. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+  */
+  readonly colorPalette?: string;
+  /**
+  * Group color mode for treemap. Valid values: 'categorical', 'sequential'. Defaults to 'categorical'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#group_color_mode OneDashboard#group_color_mode}
+  */
+  readonly groupColorMode?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetTreemapColorsSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetTreemapColorsToTerraform(struct?: OneDashboardPageWidgetTreemapColors | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    color: cdktn.stringToTerraform(struct!.color),
+    color_palette: cdktn.stringToTerraform(struct!.colorPalette),
+    group_color_mode: cdktn.stringToTerraform(struct!.groupColorMode),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetTreemapColorsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapColorsToHclTerraform(struct?: OneDashboardPageWidgetTreemapColors | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    color: {
+      value: cdktn.stringToHclTerraform(struct!.color),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    color_palette: {
+      value: cdktn.stringToHclTerraform(struct!.colorPalette),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    group_color_mode: {
+      value: cdktn.stringToHclTerraform(struct!.groupColorMode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapColorsSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapColorsSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapColorsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapColors | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._color !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.color = this._color;
+    }
+    if (this._colorPalette !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colorPalette = this._colorPalette;
+    }
+    if (this._groupColorMode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.groupColorMode = this._groupColorMode;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapColors | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._color = undefined;
+      this._colorPalette = undefined;
+      this._groupColorMode = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._color = value.color;
+      this._colorPalette = value.colorPalette;
+      this._groupColorMode = value.groupColorMode;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // color - computed: false, optional: true, required: false
+  private _color?: string; 
+  public get color() {
+    return this.getStringAttribute('color');
+  }
+  public set color(value: string) {
+    this._color = value;
+  }
+  public resetColor() {
+    this._color = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorInput() {
+    return this._color;
+  }
+
+  // color_palette - computed: false, optional: true, required: false
+  private _colorPalette?: string; 
+  public get colorPalette() {
+    return this.getStringAttribute('color_palette');
+  }
+  public set colorPalette(value: string) {
+    this._colorPalette = value;
+  }
+  public resetColorPalette() {
+    this._colorPalette = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorPaletteInput() {
+    return this._colorPalette;
+  }
+
+  // group_color_mode - computed: false, optional: true, required: false
+  private _groupColorMode?: string; 
+  public get groupColorMode() {
+    return this.getStringAttribute('group_color_mode');
+  }
+  public set groupColorMode(value: string) {
+    this._groupColorMode = value;
+  }
+  public resetGroupColorMode() {
+    this._groupColorMode = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get groupColorModeInput() {
+    return this._groupColorMode;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetTreemapColorsSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetTreemapColorsSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapColorsList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapColors[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapColorsOutputReference {
+    return new OneDashboardPageWidgetTreemapColorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapDataFormat {
+  /**
+  * Defines the format of the mentioned type
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+  */
+  readonly format?: string;
+  /**
+  * The column name to be sorted
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+  */
+  readonly name: string;
+  /**
+  * The precision of the type
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+  */
+  readonly precision?: number;
+  /**
+  * Defines the type of the mentioned column
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+  */
+  readonly type: string;
+}
+
+export function oneDashboardPageWidgetTreemapDataFormatToTerraform(struct?: OneDashboardPageWidgetTreemapDataFormat | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    format: cdktn.stringToTerraform(struct!.format),
+    name: cdktn.stringToTerraform(struct!.name),
+    precision: cdktn.numberToTerraform(struct!.precision),
+    type: cdktn.stringToTerraform(struct!.type),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapDataFormatToHclTerraform(struct?: OneDashboardPageWidgetTreemapDataFormat | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    format: {
+      value: cdktn.stringToHclTerraform(struct!.format),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    precision: {
+      value: cdktn.numberToHclTerraform(struct!.precision),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    type: {
+      value: cdktn.stringToHclTerraform(struct!.type),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapDataFormatOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapDataFormat | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._format !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.format = this._format;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._precision !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.precision = this._precision;
+    }
+    if (this._type !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.type = this._type;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapDataFormat | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._format = undefined;
+      this._name = undefined;
+      this._precision = undefined;
+      this._type = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._format = value.format;
+      this._name = value.name;
+      this._precision = value.precision;
+      this._type = value.type;
+    }
+  }
+
+  // format - computed: false, optional: true, required: false
+  private _format?: string; 
+  public get format() {
+    return this.getStringAttribute('format');
+  }
+  public set format(value: string) {
+    this._format = value;
+  }
+  public resetFormat() {
+    this._format = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get formatInput() {
+    return this._format;
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // precision - computed: false, optional: true, required: false
+  private _precision?: number; 
+  public get precision() {
+    return this.getNumberAttribute('precision');
+  }
+  public set precision(value: number) {
+    this._precision = value;
+  }
+  public resetPrecision() {
+    this._precision = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get precisionInput() {
+    return this._precision;
+  }
+
+  // type - computed: false, optional: false, required: true
+  private _type?: string; 
+  public get type() {
+    return this.getStringAttribute('type');
+  }
+  public set type(value: string) {
+    this._type = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get typeInput() {
+    return this._type;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapDataFormatList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapDataFormat[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapDataFormatOutputReference {
+    return new OneDashboardPageWidgetTreemapDataFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapInitialSorting {
+  /**
+  * Defines the sort order. Either ascending or descending.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+  */
+  readonly direction: string;
+  /**
+  * The column name to be sorted
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+  */
+  readonly name: string;
+}
+
+export function oneDashboardPageWidgetTreemapInitialSortingToTerraform(struct?: OneDashboardPageWidgetTreemapInitialSortingOutputReference | OneDashboardPageWidgetTreemapInitialSorting): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    direction: cdktn.stringToTerraform(struct!.direction),
+    name: cdktn.stringToTerraform(struct!.name),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapInitialSortingToHclTerraform(struct?: OneDashboardPageWidgetTreemapInitialSortingOutputReference | OneDashboardPageWidgetTreemapInitialSorting): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    direction: {
+      value: cdktn.stringToHclTerraform(struct!.direction),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapInitialSortingOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false, 0);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapInitialSorting | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._direction !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.direction = this._direction;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapInitialSorting | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this._direction = undefined;
+      this._name = undefined;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this._direction = value.direction;
+      this._name = value.name;
+    }
+  }
+
+  // direction - computed: false, optional: false, required: true
+  private _direction?: string; 
+  public get direction() {
+    return this.getStringAttribute('direction');
+  }
+  public set direction(value: string) {
+    this._direction = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get directionInput() {
+    return this._direction;
+  }
+
+  // name - computed: false, optional: false, required: true
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+}
+export interface OneDashboardPageWidgetTreemapNrqlQuery {
+  /**
+  * The account ID(s) used for the NRQL query. Can be a single account ID or multiple account IDs in a JSON-encoded array.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+  */
+  readonly accountId?: string;
+  /**
+  * The NRQL query.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+  */
+  readonly query: string;
+}
+
+export function oneDashboardPageWidgetTreemapNrqlQueryToTerraform(struct?: OneDashboardPageWidgetTreemapNrqlQuery | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    account_id: cdktn.stringToTerraform(struct!.accountId),
+    query: cdktn.stringToTerraform(struct!.query),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapNrqlQueryToHclTerraform(struct?: OneDashboardPageWidgetTreemapNrqlQuery | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    account_id: {
+      value: cdktn.stringToHclTerraform(struct!.accountId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    query: {
+      value: cdktn.stringToHclTerraform(struct!.query),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapNrqlQueryOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapNrqlQuery | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._accountId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accountId = this._accountId;
+    }
+    if (this._query !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.query = this._query;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapNrqlQuery | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._accountId = undefined;
+      this._query = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._accountId = value.accountId;
+      this._query = value.query;
+    }
+  }
+
+  // account_id - computed: true, optional: true, required: false
+  private _accountId?: string; 
+  public get accountId() {
+    return this.getStringAttribute('account_id');
+  }
+  public set accountId(value: string) {
+    this._accountId = value;
+  }
+  public resetAccountId() {
+    this._accountId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accountIdInput() {
+    return this._accountId;
+  }
+
+  // query - computed: false, optional: false, required: true
+  private _query?: string; 
+  public get query() {
+    return this.getStringAttribute('query');
+  }
+  public set query(value: string) {
+    this._query = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get queryInput() {
+    return this._query;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapNrqlQueryList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapNrqlQuery[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapNrqlQueryOutputReference {
+    return new OneDashboardPageWidgetTreemapNrqlQueryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapNullValuesSeriesOverrides {
+  /**
+  * Null value
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  */
+  readonly nullValue?: string;
+  /**
+  * Series name
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+}
+
+export function oneDashboardPageWidgetTreemapNullValuesSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetTreemapNullValuesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    null_value: cdktn.stringToTerraform(struct!.nullValue),
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapNullValuesSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetTreemapNullValuesSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    null_value: {
+      value: cdktn.stringToHclTerraform(struct!.nullValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapNullValuesSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._nullValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nullValue = this._nullValue;
+    }
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapNullValuesSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._nullValue = undefined;
+      this._seriesName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._nullValue = value.nullValue;
+      this._seriesName = value.seriesName;
+    }
+  }
+
+  // null_value - computed: false, optional: true, required: false
+  private _nullValue?: string; 
+  public get nullValue() {
+    return this.getStringAttribute('null_value');
+  }
+  public set nullValue(value: string) {
+    this._nullValue = value;
+  }
+  public resetNullValue() {
+    this._nullValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nullValueInput() {
+    return this._nullValue;
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapNullValuesSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapNullValues {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+  */
+  readonly nullValue?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetTreemapNullValuesSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetTreemapNullValuesToTerraform(struct?: OneDashboardPageWidgetTreemapNullValues | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    null_value: cdktn.stringToTerraform(struct!.nullValue),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetTreemapNullValuesSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapNullValuesToHclTerraform(struct?: OneDashboardPageWidgetTreemapNullValues | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    null_value: {
+      value: cdktn.stringToHclTerraform(struct!.nullValue),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapNullValuesSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapNullValuesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapNullValues | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._nullValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nullValue = this._nullValue;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapNullValues | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._nullValue = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._nullValue = value.nullValue;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // null_value - computed: false, optional: true, required: false
+  private _nullValue?: string; 
+  public get nullValue() {
+    return this.getStringAttribute('null_value');
+  }
+  public set nullValue(value: string) {
+    this._nullValue = value;
+  }
+  public resetNullValue() {
+    this._nullValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nullValueInput() {
+    return this._nullValue;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetTreemapNullValuesSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapNullValuesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapNullValues[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapNullValuesOutputReference {
+    return new OneDashboardPageWidgetTreemapNullValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapUnitsSeriesOverrides {
+  /**
+  * Series name
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+  */
+  readonly seriesName?: string;
+  /**
+  * Unit name
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+  */
+  readonly unit?: string;
+}
+
+export function oneDashboardPageWidgetTreemapUnitsSeriesOverridesToTerraform(struct?: OneDashboardPageWidgetTreemapUnitsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    series_name: cdktn.stringToTerraform(struct!.seriesName),
+    unit: cdktn.stringToTerraform(struct!.unit),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapUnitsSeriesOverridesToHclTerraform(struct?: OneDashboardPageWidgetTreemapUnitsSeriesOverrides | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    series_name: {
+      value: cdktn.stringToHclTerraform(struct!.seriesName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    unit: {
+      value: cdktn.stringToHclTerraform(struct!.unit),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapUnitsSeriesOverrides | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._seriesName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesName = this._seriesName;
+    }
+    if (this._unit !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.unit = this._unit;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapUnitsSeriesOverrides | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._seriesName = undefined;
+      this._unit = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._seriesName = value.seriesName;
+      this._unit = value.unit;
+    }
+  }
+
+  // series_name - computed: false, optional: true, required: false
+  private _seriesName?: string; 
+  public get seriesName() {
+    return this.getStringAttribute('series_name');
+  }
+  public set seriesName(value: string) {
+    this._seriesName = value;
+  }
+  public resetSeriesName() {
+    this._seriesName = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesNameInput() {
+    return this._seriesName;
+  }
+
+  // unit - computed: false, optional: true, required: false
+  private _unit?: string; 
+  public get unit() {
+    return this.getStringAttribute('unit');
+  }
+  public set unit(value: string) {
+    this._unit = value;
+  }
+  public resetUnit() {
+    this._unit = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unitInput() {
+    return this._unit;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapUnitsSeriesOverridesList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapUnitsSeriesOverrides[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference {
+    return new OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemapUnits {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+  */
+  readonly unit?: string;
+  /**
+  * series_overrides block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+  */
+  readonly seriesOverrides?: OneDashboardPageWidgetTreemapUnitsSeriesOverrides[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetTreemapUnitsToTerraform(struct?: OneDashboardPageWidgetTreemapUnits | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    unit: cdktn.stringToTerraform(struct!.unit),
+    series_overrides: cdktn.listMapper(oneDashboardPageWidgetTreemapUnitsSeriesOverridesToTerraform, true)(struct!.seriesOverrides),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapUnitsToHclTerraform(struct?: OneDashboardPageWidgetTreemapUnits | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    unit: {
+      value: cdktn.stringToHclTerraform(struct!.unit),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    series_overrides: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapUnitsSeriesOverridesToHclTerraform, true)(struct!.seriesOverrides),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapUnitsSeriesOverridesList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapUnitsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemapUnits | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._unit !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.unit = this._unit;
+    }
+    if (this._seriesOverrides?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.seriesOverrides = this._seriesOverrides?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemapUnits | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._unit = undefined;
+      this._seriesOverrides.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._unit = value.unit;
+      this._seriesOverrides.internalValue = value.seriesOverrides;
+    }
+  }
+
+  // unit - computed: false, optional: true, required: false
+  private _unit?: string; 
+  public get unit() {
+    return this.getStringAttribute('unit');
+  }
+  public set unit(value: string) {
+    this._unit = value;
+  }
+  public resetUnit() {
+    this._unit = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unitInput() {
+    return this._unit;
+  }
+
+  // series_overrides - computed: false, optional: true, required: false
+  private _seriesOverrides = new OneDashboardPageWidgetTreemapUnitsSeriesOverridesList(this, "series_overrides", false);
+  public get seriesOverrides() {
+    return this._seriesOverrides;
+  }
+  public putSeriesOverrides(value: OneDashboardPageWidgetTreemapUnitsSeriesOverrides[] | cdktn.IResolvable) {
+    this._seriesOverrides.internalValue = value;
+  }
+  public resetSeriesOverrides() {
+    this._seriesOverrides.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get seriesOverridesInput() {
+    return this._seriesOverrides.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapUnitsList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemapUnits[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapUnitsOutputReference {
+    return new OneDashboardPageWidgetTreemapUnitsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface OneDashboardPageWidgetTreemap {
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}
+  */
+  readonly column: number;
+  /**
+  * A brief description of the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+  */
+  readonly description?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}
+  */
+  readonly facetShowOtherSeries?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}
+  */
+  readonly height?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+  */
+  readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}
+  */
+  readonly legendEnabled?: boolean | cdktn.IResolvable;
+  /**
+  * A URL that the widget title links to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+  */
+  readonly link?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}
+  */
+  readonly refreshRate?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}
+  */
+  readonly row: number;
+  /**
+  * A title for the widget.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+  */
+  readonly title: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}
+  */
+  readonly width?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}
+  */
+  readonly yAxisLeftMax?: number;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}
+  */
+  readonly yAxisLeftMin?: number;
+  /**
+  * colors block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+  */
+  readonly colors?: OneDashboardPageWidgetTreemapColors[] | cdktn.IResolvable;
+  /**
+  * data_format block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+  */
+  readonly dataFormat?: OneDashboardPageWidgetTreemapDataFormat[] | cdktn.IResolvable;
+  /**
+  * initial_sorting block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+  */
+  readonly initialSorting?: OneDashboardPageWidgetTreemapInitialSorting;
+  /**
+  * nrql_query block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+  */
+  readonly nrqlQuery: OneDashboardPageWidgetTreemapNrqlQuery[] | cdktn.IResolvable;
+  /**
+  * null_values block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+  */
+  readonly nullValues?: OneDashboardPageWidgetTreemapNullValues[] | cdktn.IResolvable;
+  /**
+  * units block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+  */
+  readonly units?: OneDashboardPageWidgetTreemapUnits[] | cdktn.IResolvable;
+}
+
+export function oneDashboardPageWidgetTreemapToTerraform(struct?: OneDashboardPageWidgetTreemap | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    column: cdktn.numberToTerraform(struct!.column),
+    description: cdktn.stringToTerraform(struct!.description),
+    facet_show_other_series: cdktn.booleanToTerraform(struct!.facetShowOtherSeries),
+    height: cdktn.numberToTerraform(struct!.height),
+    ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
+    legend_enabled: cdktn.booleanToTerraform(struct!.legendEnabled),
+    link: cdktn.stringToTerraform(struct!.link),
+    refresh_rate: cdktn.stringToTerraform(struct!.refreshRate),
+    row: cdktn.numberToTerraform(struct!.row),
+    title: cdktn.stringToTerraform(struct!.title),
+    width: cdktn.numberToTerraform(struct!.width),
+    y_axis_left_max: cdktn.numberToTerraform(struct!.yAxisLeftMax),
+    y_axis_left_min: cdktn.numberToTerraform(struct!.yAxisLeftMin),
+    colors: cdktn.listMapper(oneDashboardPageWidgetTreemapColorsToTerraform, true)(struct!.colors),
+    data_format: cdktn.listMapper(oneDashboardPageWidgetTreemapDataFormatToTerraform, true)(struct!.dataFormat),
+    initial_sorting: oneDashboardPageWidgetTreemapInitialSortingToTerraform(struct!.initialSorting),
+    nrql_query: cdktn.listMapper(oneDashboardPageWidgetTreemapNrqlQueryToTerraform, true)(struct!.nrqlQuery),
+    null_values: cdktn.listMapper(oneDashboardPageWidgetTreemapNullValuesToTerraform, true)(struct!.nullValues),
+    units: cdktn.listMapper(oneDashboardPageWidgetTreemapUnitsToTerraform, true)(struct!.units),
+  }
+}
+
+
+export function oneDashboardPageWidgetTreemapToHclTerraform(struct?: OneDashboardPageWidgetTreemap | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    column: {
+      value: cdktn.numberToHclTerraform(struct!.column),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    description: {
+      value: cdktn.stringToHclTerraform(struct!.description),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    facet_show_other_series: {
+      value: cdktn.booleanToHclTerraform(struct!.facetShowOtherSeries),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    height: {
+      value: cdktn.numberToHclTerraform(struct!.height),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    ignore_time_range: {
+      value: cdktn.booleanToHclTerraform(struct!.ignoreTimeRange),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    legend_enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.legendEnabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    refresh_rate: {
+      value: cdktn.stringToHclTerraform(struct!.refreshRate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    row: {
+      value: cdktn.numberToHclTerraform(struct!.row),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    title: {
+      value: cdktn.stringToHclTerraform(struct!.title),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    width: {
+      value: cdktn.numberToHclTerraform(struct!.width),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    y_axis_left_max: {
+      value: cdktn.numberToHclTerraform(struct!.yAxisLeftMax),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    y_axis_left_min: {
+      value: cdktn.numberToHclTerraform(struct!.yAxisLeftMin),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    colors: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapColorsToHclTerraform, true)(struct!.colors),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapColorsList",
+    },
+    data_format: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapDataFormatToHclTerraform, true)(struct!.dataFormat),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapDataFormatList",
+    },
+    initial_sorting: {
+      value: oneDashboardPageWidgetTreemapInitialSortingToHclTerraform(struct!.initialSorting),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapInitialSortingList",
+    },
+    nrql_query: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapNrqlQueryToHclTerraform, true)(struct!.nrqlQuery),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapNrqlQueryList",
+    },
+    null_values: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapNullValuesToHclTerraform, true)(struct!.nullValues),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapNullValuesList",
+    },
+    units: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapUnitsToHclTerraform, true)(struct!.units),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapUnitsList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class OneDashboardPageWidgetTreemapOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): OneDashboardPageWidgetTreemap | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._column !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.column = this._column;
+    }
+    if (this._description !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.description = this._description;
+    }
+    if (this._facetShowOtherSeries !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.facetShowOtherSeries = this._facetShowOtherSeries;
+    }
+    if (this._height !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.height = this._height;
+    }
+    if (this._ignoreTimeRange !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.ignoreTimeRange = this._ignoreTimeRange;
+    }
+    if (this._legendEnabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.legendEnabled = this._legendEnabled;
+    }
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
+    }
+    if (this._refreshRate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.refreshRate = this._refreshRate;
+    }
+    if (this._row !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.row = this._row;
+    }
+    if (this._title !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.title = this._title;
+    }
+    if (this._width !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.width = this._width;
+    }
+    if (this._yAxisLeftMax !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisLeftMax = this._yAxisLeftMax;
+    }
+    if (this._yAxisLeftMin !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.yAxisLeftMin = this._yAxisLeftMin;
+    }
+    if (this._colors?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.colors = this._colors?.internalValue;
+    }
+    if (this._dataFormat?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.dataFormat = this._dataFormat?.internalValue;
+    }
+    if (this._initialSorting?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.initialSorting = this._initialSorting?.internalValue;
+    }
+    if (this._nrqlQuery?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nrqlQuery = this._nrqlQuery?.internalValue;
+    }
+    if (this._nullValues?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.nullValues = this._nullValues?.internalValue;
+    }
+    if (this._units?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.units = this._units?.internalValue;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: OneDashboardPageWidgetTreemap | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._column = undefined;
+      this._description = undefined;
+      this._facetShowOtherSeries = undefined;
+      this._height = undefined;
+      this._ignoreTimeRange = undefined;
+      this._legendEnabled = undefined;
+      this._link = undefined;
+      this._refreshRate = undefined;
+      this._row = undefined;
+      this._title = undefined;
+      this._width = undefined;
+      this._yAxisLeftMax = undefined;
+      this._yAxisLeftMin = undefined;
+      this._colors.internalValue = undefined;
+      this._dataFormat.internalValue = undefined;
+      this._initialSorting.internalValue = undefined;
+      this._nrqlQuery.internalValue = undefined;
+      this._nullValues.internalValue = undefined;
+      this._units.internalValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._column = value.column;
+      this._description = value.description;
+      this._facetShowOtherSeries = value.facetShowOtherSeries;
+      this._height = value.height;
+      this._ignoreTimeRange = value.ignoreTimeRange;
+      this._legendEnabled = value.legendEnabled;
+      this._link = value.link;
+      this._refreshRate = value.refreshRate;
+      this._row = value.row;
+      this._title = value.title;
+      this._width = value.width;
+      this._yAxisLeftMax = value.yAxisLeftMax;
+      this._yAxisLeftMin = value.yAxisLeftMin;
+      this._colors.internalValue = value.colors;
+      this._dataFormat.internalValue = value.dataFormat;
+      this._initialSorting.internalValue = value.initialSorting;
+      this._nrqlQuery.internalValue = value.nrqlQuery;
+      this._nullValues.internalValue = value.nullValues;
+      this._units.internalValue = value.units;
+    }
+  }
+
+  // column - computed: false, optional: false, required: true
+  private _column?: number; 
+  public get column() {
+    return this.getNumberAttribute('column');
+  }
+  public set column(value: number) {
+    this._column = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnInput() {
+    return this._column;
+  }
+
+  // description - computed: false, optional: true, required: false
+  private _description?: string; 
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+  public set description(value: string) {
+    this._description = value;
+  }
+  public resetDescription() {
+    this._description = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get descriptionInput() {
+    return this._description;
+  }
+
+  // facet_show_other_series - computed: false, optional: true, required: false
+  private _facetShowOtherSeries?: boolean | cdktn.IResolvable; 
+  public get facetShowOtherSeries() {
+    return this.getBooleanAttribute('facet_show_other_series');
+  }
+  public set facetShowOtherSeries(value: boolean | cdktn.IResolvable) {
+    this._facetShowOtherSeries = value;
+  }
+  public resetFacetShowOtherSeries() {
+    this._facetShowOtherSeries = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get facetShowOtherSeriesInput() {
+    return this._facetShowOtherSeries;
+  }
+
+  // height - computed: false, optional: true, required: false
+  private _height?: number; 
+  public get height() {
+    return this.getNumberAttribute('height');
+  }
+  public set height(value: number) {
+    this._height = value;
+  }
+  public resetHeight() {
+    this._height = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get heightInput() {
+    return this._height;
+  }
+
+  // id - computed: true, optional: false, required: false
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+
+  // ignore_time_range - computed: false, optional: true, required: false
+  private _ignoreTimeRange?: boolean | cdktn.IResolvable; 
+  public get ignoreTimeRange() {
+    return this.getBooleanAttribute('ignore_time_range');
+  }
+  public set ignoreTimeRange(value: boolean | cdktn.IResolvable) {
+    this._ignoreTimeRange = value;
+  }
+  public resetIgnoreTimeRange() {
+    this._ignoreTimeRange = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get ignoreTimeRangeInput() {
+    return this._ignoreTimeRange;
+  }
+
+  // legend_enabled - computed: false, optional: true, required: false
+  private _legendEnabled?: boolean | cdktn.IResolvable; 
+  public get legendEnabled() {
+    return this.getBooleanAttribute('legend_enabled');
+  }
+  public set legendEnabled(value: boolean | cdktn.IResolvable) {
+    this._legendEnabled = value;
+  }
+  public resetLegendEnabled() {
+    this._legendEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get legendEnabledInput() {
+    return this._legendEnabled;
+  }
+
+  // link - computed: false, optional: true, required: false
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  public resetLink() {
+    this._link = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
+  }
+
+  // refresh_rate - computed: false, optional: true, required: false
+  private _refreshRate?: string; 
+  public get refreshRate() {
+    return this.getStringAttribute('refresh_rate');
+  }
+  public set refreshRate(value: string) {
+    this._refreshRate = value;
+  }
+  public resetRefreshRate() {
+    this._refreshRate = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get refreshRateInput() {
+    return this._refreshRate;
+  }
+
+  // row - computed: false, optional: false, required: true
+  private _row?: number; 
+  public get row() {
+    return this.getNumberAttribute('row');
+  }
+  public set row(value: number) {
+    this._row = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get rowInput() {
+    return this._row;
+  }
+
+  // title - computed: false, optional: false, required: true
+  private _title?: string; 
+  public get title() {
+    return this.getStringAttribute('title');
+  }
+  public set title(value: string) {
+    this._title = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get titleInput() {
+    return this._title;
+  }
+
+  // width - computed: false, optional: true, required: false
+  private _width?: number; 
+  public get width() {
+    return this.getNumberAttribute('width');
+  }
+  public set width(value: number) {
+    this._width = value;
+  }
+  public resetWidth() {
+    this._width = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get widthInput() {
+    return this._width;
+  }
+
+  // y_axis_left_max - computed: false, optional: true, required: false
+  private _yAxisLeftMax?: number; 
+  public get yAxisLeftMax() {
+    return this.getNumberAttribute('y_axis_left_max');
+  }
+  public set yAxisLeftMax(value: number) {
+    this._yAxisLeftMax = value;
+  }
+  public resetYAxisLeftMax() {
+    this._yAxisLeftMax = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisLeftMaxInput() {
+    return this._yAxisLeftMax;
+  }
+
+  // y_axis_left_min - computed: false, optional: true, required: false
+  private _yAxisLeftMin?: number; 
+  public get yAxisLeftMin() {
+    return this.getNumberAttribute('y_axis_left_min');
+  }
+  public set yAxisLeftMin(value: number) {
+    this._yAxisLeftMin = value;
+  }
+  public resetYAxisLeftMin() {
+    this._yAxisLeftMin = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get yAxisLeftMinInput() {
+    return this._yAxisLeftMin;
+  }
+
+  // colors - computed: false, optional: true, required: false
+  private _colors = new OneDashboardPageWidgetTreemapColorsList(this, "colors", false);
+  public get colors() {
+    return this._colors;
+  }
+  public putColors(value: OneDashboardPageWidgetTreemapColors[] | cdktn.IResolvable) {
+    this._colors.internalValue = value;
+  }
+  public resetColors() {
+    this._colors.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get colorsInput() {
+    return this._colors.internalValue;
+  }
+
+  // data_format - computed: false, optional: true, required: false
+  private _dataFormat = new OneDashboardPageWidgetTreemapDataFormatList(this, "data_format", false);
+  public get dataFormat() {
+    return this._dataFormat;
+  }
+  public putDataFormat(value: OneDashboardPageWidgetTreemapDataFormat[] | cdktn.IResolvable) {
+    this._dataFormat.internalValue = value;
+  }
+  public resetDataFormat() {
+    this._dataFormat.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dataFormatInput() {
+    return this._dataFormat.internalValue;
+  }
+
+  // initial_sorting - computed: false, optional: true, required: false
+  private _initialSorting = new OneDashboardPageWidgetTreemapInitialSortingOutputReference(this, "initial_sorting");
+  public get initialSorting() {
+    return this._initialSorting;
+  }
+  public putInitialSorting(value: OneDashboardPageWidgetTreemapInitialSorting) {
+    this._initialSorting.internalValue = value;
+  }
+  public resetInitialSorting() {
+    this._initialSorting.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get initialSortingInput() {
+    return this._initialSorting.internalValue;
+  }
+
+  // nrql_query - computed: false, optional: false, required: true
+  private _nrqlQuery = new OneDashboardPageWidgetTreemapNrqlQueryList(this, "nrql_query", false);
+  public get nrqlQuery() {
+    return this._nrqlQuery;
+  }
+  public putNrqlQuery(value: OneDashboardPageWidgetTreemapNrqlQuery[] | cdktn.IResolvable) {
+    this._nrqlQuery.internalValue = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nrqlQueryInput() {
+    return this._nrqlQuery.internalValue;
+  }
+
+  // null_values - computed: false, optional: true, required: false
+  private _nullValues = new OneDashboardPageWidgetTreemapNullValuesList(this, "null_values", false);
+  public get nullValues() {
+    return this._nullValues;
+  }
+  public putNullValues(value: OneDashboardPageWidgetTreemapNullValues[] | cdktn.IResolvable) {
+    this._nullValues.internalValue = value;
+  }
+  public resetNullValues() {
+    this._nullValues.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nullValuesInput() {
+    return this._nullValues.internalValue;
+  }
+
+  // units - computed: false, optional: true, required: false
+  private _units = new OneDashboardPageWidgetTreemapUnitsList(this, "units", false);
+  public get units() {
+    return this._units;
+  }
+  public putUnits(value: OneDashboardPageWidgetTreemapUnits[] | cdktn.IResolvable) {
+    this._units.internalValue = value;
+  }
+  public resetUnits() {
+    this._units.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get unitsInput() {
+    return this._units.internalValue;
+  }
+}
+
+export class OneDashboardPageWidgetTreemapList extends cdktn.ComplexList {
+  public internalValue? : OneDashboardPageWidgetTreemap[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): OneDashboardPageWidgetTreemapOutputReference {
+    return new OneDashboardPageWidgetTreemapOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface OneDashboardPage {
   /**
   * The dashboard page's description.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#description OneDashboard#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
   */
   readonly description?: string;
   /**
   * The dashboard page's name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
   */
   readonly name: string;
   /**
   * widget_area block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_area OneDashboard#widget_area}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_area OneDashboard#widget_area}
   */
   readonly widgetArea?: OneDashboardPageWidgetArea[] | cdktn.IResolvable;
   /**
   * widget_bar block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_bar OneDashboard#widget_bar}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_bar OneDashboard#widget_bar}
   */
   readonly widgetBar?: OneDashboardPageWidgetBar[] | cdktn.IResolvable;
   /**
   * widget_billboard block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_billboard OneDashboard#widget_billboard}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_billboard OneDashboard#widget_billboard}
   */
   readonly widgetBillboard?: OneDashboardPageWidgetBillboard[] | cdktn.IResolvable;
   /**
   * widget_bullet block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_bullet OneDashboard#widget_bullet}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_bullet OneDashboard#widget_bullet}
   */
   readonly widgetBullet?: OneDashboardPageWidgetBullet[] | cdktn.IResolvable;
   /**
   * widget_funnel block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_funnel OneDashboard#widget_funnel}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_funnel OneDashboard#widget_funnel}
   */
   readonly widgetFunnel?: OneDashboardPageWidgetFunnel[] | cdktn.IResolvable;
   /**
   * widget_heatmap block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_heatmap OneDashboard#widget_heatmap}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_heatmap OneDashboard#widget_heatmap}
   */
   readonly widgetHeatmap?: OneDashboardPageWidgetHeatmap[] | cdktn.IResolvable;
   /**
   * widget_histogram block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_histogram OneDashboard#widget_histogram}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_histogram OneDashboard#widget_histogram}
   */
   readonly widgetHistogram?: OneDashboardPageWidgetHistogram[] | cdktn.IResolvable;
   /**
   * widget_json block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_json OneDashboard#widget_json}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_json OneDashboard#widget_json}
   */
   readonly widgetJson?: OneDashboardPageWidgetJson[] | cdktn.IResolvable;
   /**
   * widget_line block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_line OneDashboard#widget_line}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_line OneDashboard#widget_line}
   */
   readonly widgetLine?: OneDashboardPageWidgetLine[] | cdktn.IResolvable;
   /**
   * widget_log_table block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_log_table OneDashboard#widget_log_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_log_table OneDashboard#widget_log_table}
   */
   readonly widgetLogTable?: OneDashboardPageWidgetLogTable[] | cdktn.IResolvable;
   /**
   * widget_markdown block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_markdown OneDashboard#widget_markdown}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_markdown OneDashboard#widget_markdown}
   */
   readonly widgetMarkdown?: OneDashboardPageWidgetMarkdown[] | cdktn.IResolvable;
   /**
   * widget_pie block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_pie OneDashboard#widget_pie}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_pie OneDashboard#widget_pie}
   */
   readonly widgetPie?: OneDashboardPageWidgetPie[] | cdktn.IResolvable;
   /**
   * widget_stacked_bar block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_stacked_bar OneDashboard#widget_stacked_bar}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_stacked_bar OneDashboard#widget_stacked_bar}
   */
   readonly widgetStackedBar?: OneDashboardPageWidgetStackedBar[] | cdktn.IResolvable;
   /**
   * widget_table block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#widget_table OneDashboard#widget_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_table OneDashboard#widget_table}
   */
   readonly widgetTable?: OneDashboardPageWidgetTable[] | cdktn.IResolvable;
+  /**
+  * widget_treemap block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_treemap OneDashboard#widget_treemap}
+  */
+  readonly widgetTreemap?: OneDashboardPageWidgetTreemap[] | cdktn.IResolvable;
 }
 
 export function oneDashboardPageToTerraform(struct?: OneDashboardPage | cdktn.IResolvable): any {
@@ -13927,6 +21097,7 @@ export function oneDashboardPageToTerraform(struct?: OneDashboardPage | cdktn.IR
     widget_pie: cdktn.listMapper(oneDashboardPageWidgetPieToTerraform, true)(struct!.widgetPie),
     widget_stacked_bar: cdktn.listMapper(oneDashboardPageWidgetStackedBarToTerraform, true)(struct!.widgetStackedBar),
     widget_table: cdktn.listMapper(oneDashboardPageWidgetTableToTerraform, true)(struct!.widgetTable),
+    widget_treemap: cdktn.listMapper(oneDashboardPageWidgetTreemapToTerraform, true)(struct!.widgetTreemap),
   }
 }
 
@@ -14033,6 +21204,12 @@ export function oneDashboardPageToHclTerraform(struct?: OneDashboardPage | cdktn
       type: "list",
       storageClassType: "OneDashboardPageWidgetTableList",
     },
+    widget_treemap: {
+      value: cdktn.listMapperHcl(oneDashboardPageWidgetTreemapToHclTerraform, true)(struct!.widgetTreemap),
+      isBlock: true,
+      type: "list",
+      storageClassType: "OneDashboardPageWidgetTreemapList",
+    },
   };
 
   // remove undefined attributes
@@ -14123,6 +21300,10 @@ export class OneDashboardPageOutputReference extends cdktn.ComplexObject {
       hasAnyValues = true;
       internalValueResult.widgetTable = this._widgetTable?.internalValue;
     }
+    if (this._widgetTreemap?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.widgetTreemap = this._widgetTreemap?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -14146,6 +21327,7 @@ export class OneDashboardPageOutputReference extends cdktn.ComplexObject {
       this._widgetPie.internalValue = undefined;
       this._widgetStackedBar.internalValue = undefined;
       this._widgetTable.internalValue = undefined;
+      this._widgetTreemap.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -14170,6 +21352,7 @@ export class OneDashboardPageOutputReference extends cdktn.ComplexObject {
       this._widgetPie.internalValue = value.widgetPie;
       this._widgetStackedBar.internalValue = value.widgetStackedBar;
       this._widgetTable.internalValue = value.widgetTable;
+      this._widgetTreemap.internalValue = value.widgetTreemap;
     }
   }
 
@@ -14430,6 +21613,22 @@ export class OneDashboardPageOutputReference extends cdktn.ComplexObject {
   public get widgetTableInput() {
     return this._widgetTable.internalValue;
   }
+
+  // widget_treemap - computed: false, optional: true, required: false
+  private _widgetTreemap = new OneDashboardPageWidgetTreemapList(this, "widget_treemap", false);
+  public get widgetTreemap() {
+    return this._widgetTreemap;
+  }
+  public putWidgetTreemap(value: OneDashboardPageWidgetTreemap[] | cdktn.IResolvable) {
+    this._widgetTreemap.internalValue = value;
+  }
+  public resetWidgetTreemap() {
+    this._widgetTreemap.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get widgetTreemapInput() {
+    return this._widgetTreemap.internalValue;
+  }
 }
 
 export class OneDashboardPageList extends cdktn.ComplexList {
@@ -14455,13 +21654,13 @@ export interface OneDashboardVariableItem {
   /**
   * A human-friendly display string for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
   */
   readonly title?: string;
   /**
   * A possible variable value
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#value OneDashboard#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#value OneDashboard#value}
   */
   readonly value: string;
 }
@@ -14605,13 +21804,13 @@ export interface OneDashboardVariableNrqlQuery {
   /**
   * New Relic account ID(s) to issue the query against. Defaults to the account ID specified in the provider configuration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#account_ids OneDashboard#account_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_ids OneDashboard#account_ids}
   */
   readonly accountIds?: number[];
   /**
   * NRQL formatted query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#query OneDashboard#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
   */
   readonly query: string;
 }
@@ -14717,579 +21916,5 @@ export class OneDashboardVariableNrqlQueryOutputReference extends cdktn.ComplexO
   // Temporarily expose input value. Use with caution.
   public get queryInput() {
     return this._query;
-  }
-}
-export interface OneDashboardVariableOptions {
-  /**
-  * Only applies to variables of type NRQL. With this turned on, query condition defined with the variable will not be included in the query.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#excluded OneDashboard#excluded}
-  */
-  readonly excluded?: boolean | cdktn.IResolvable;
-  /**
-  * Only applies to variables of type NRQL. With this turned on, the time range for the NRQL query will override the time picker on dashboards and other pages. Turn this off to use the time picker as normal.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
-  */
-  readonly ignoreTimeRange?: boolean | cdktn.IResolvable;
-  /**
-  * Show apply button when multi-selecting
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#show_apply_action OneDashboard#show_apply_action}
-  */
-  readonly showApplyAction?: boolean | cdktn.IResolvable;
-}
-
-export function oneDashboardVariableOptionsToTerraform(struct?: OneDashboardVariableOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excluded: cdktn.booleanToTerraform(struct!.excluded),
-    ignore_time_range: cdktn.booleanToTerraform(struct!.ignoreTimeRange),
-    show_apply_action: cdktn.booleanToTerraform(struct!.showApplyAction),
-  }
-}
-
-
-export function oneDashboardVariableOptionsToHclTerraform(struct?: OneDashboardVariableOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excluded: {
-      value: cdktn.booleanToHclTerraform(struct!.excluded),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    ignore_time_range: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreTimeRange),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    show_apply_action: {
-      value: cdktn.booleanToHclTerraform(struct!.showApplyAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OneDashboardVariableOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): OneDashboardVariableOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excluded !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excluded = this._excluded;
-    }
-    if (this._ignoreTimeRange !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreTimeRange = this._ignoreTimeRange;
-    }
-    if (this._showApplyAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.showApplyAction = this._showApplyAction;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OneDashboardVariableOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._excluded = undefined;
-      this._ignoreTimeRange = undefined;
-      this._showApplyAction = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._excluded = value.excluded;
-      this._ignoreTimeRange = value.ignoreTimeRange;
-      this._showApplyAction = value.showApplyAction;
-    }
-  }
-
-  // excluded - computed: false, optional: true, required: false
-  private _excluded?: boolean | cdktn.IResolvable; 
-  public get excluded() {
-    return this.getBooleanAttribute('excluded');
-  }
-  public set excluded(value: boolean | cdktn.IResolvable) {
-    this._excluded = value;
-  }
-  public resetExcluded() {
-    this._excluded = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludedInput() {
-    return this._excluded;
-  }
-
-  // ignore_time_range - computed: false, optional: true, required: false
-  private _ignoreTimeRange?: boolean | cdktn.IResolvable; 
-  public get ignoreTimeRange() {
-    return this.getBooleanAttribute('ignore_time_range');
-  }
-  public set ignoreTimeRange(value: boolean | cdktn.IResolvable) {
-    this._ignoreTimeRange = value;
-  }
-  public resetIgnoreTimeRange() {
-    this._ignoreTimeRange = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreTimeRangeInput() {
-    return this._ignoreTimeRange;
-  }
-
-  // show_apply_action - computed: false, optional: true, required: false
-  private _showApplyAction?: boolean | cdktn.IResolvable; 
-  public get showApplyAction() {
-    return this.getBooleanAttribute('show_apply_action');
-  }
-  public set showApplyAction(value: boolean | cdktn.IResolvable) {
-    this._showApplyAction = value;
-  }
-  public resetShowApplyAction() {
-    this._showApplyAction = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get showApplyActionInput() {
-    return this._showApplyAction;
-  }
-}
-
-export class OneDashboardVariableOptionsList extends cdktn.ComplexList {
-  public internalValue? : OneDashboardVariableOptions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): OneDashboardVariableOptionsOutputReference {
-    return new OneDashboardVariableOptionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface OneDashboardVariable {
-  /**
-  * Default values for this variable.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#default_values OneDashboard#default_values}
-  */
-  readonly defaultValues?: string[];
-  /**
-  * Indicates whether this variable supports multiple selection or not. Only applies to variables of type NRQL or ENUM.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#is_multi_selection OneDashboard#is_multi_selection}
-  */
-  readonly isMultiSelection?: boolean | cdktn.IResolvable;
-  /**
-  * The variable identifier.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#name OneDashboard#name}
-  */
-  readonly name: string;
-  /**
-  * Indicates the strategy to apply when replacing a variable in a NRQL query.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#replacement_strategy OneDashboard#replacement_strategy}
-  */
-  readonly replacementStrategy: string;
-  /**
-  * Human-friendly display string for this variable.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#title OneDashboard#title}
-  */
-  readonly title: string;
-  /**
-  * Specifies the data type of the variable and where its possible values may come from.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#type OneDashboard#type}
-  */
-  readonly type: string;
-  /**
-  * item block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#item OneDashboard#item}
-  */
-  readonly item?: OneDashboardVariableItem[] | cdktn.IResolvable;
-  /**
-  * nrql_query block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
-  */
-  readonly nrqlQuery?: OneDashboardVariableNrqlQuery;
-  /**
-  * options block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.102.4/docs/resources/one_dashboard#options OneDashboard#options}
-  */
-  readonly options?: OneDashboardVariableOptions[] | cdktn.IResolvable;
-}
-
-export function oneDashboardVariableToTerraform(struct?: OneDashboardVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.defaultValues),
-    is_multi_selection: cdktn.booleanToTerraform(struct!.isMultiSelection),
-    name: cdktn.stringToTerraform(struct!.name),
-    replacement_strategy: cdktn.stringToTerraform(struct!.replacementStrategy),
-    title: cdktn.stringToTerraform(struct!.title),
-    type: cdktn.stringToTerraform(struct!.type),
-    item: cdktn.listMapper(oneDashboardVariableItemToTerraform, true)(struct!.item),
-    nrql_query: oneDashboardVariableNrqlQueryToTerraform(struct!.nrqlQuery),
-    options: cdktn.listMapper(oneDashboardVariableOptionsToTerraform, true)(struct!.options),
-  }
-}
-
-
-export function oneDashboardVariableToHclTerraform(struct?: OneDashboardVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.defaultValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    is_multi_selection: {
-      value: cdktn.booleanToHclTerraform(struct!.isMultiSelection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replacement_strategy: {
-      value: cdktn.stringToHclTerraform(struct!.replacementStrategy),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    title: {
-      value: cdktn.stringToHclTerraform(struct!.title),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    item: {
-      value: cdktn.listMapperHcl(oneDashboardVariableItemToHclTerraform, true)(struct!.item),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OneDashboardVariableItemList",
-    },
-    nrql_query: {
-      value: oneDashboardVariableNrqlQueryToHclTerraform(struct!.nrqlQuery),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OneDashboardVariableNrqlQueryList",
-    },
-    options: {
-      value: cdktn.listMapperHcl(oneDashboardVariableOptionsToHclTerraform, true)(struct!.options),
-      isBlock: true,
-      type: "list",
-      storageClassType: "OneDashboardVariableOptionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OneDashboardVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): OneDashboardVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValues = this._defaultValues;
-    }
-    if (this._isMultiSelection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isMultiSelection = this._isMultiSelection;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._replacementStrategy !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replacementStrategy = this._replacementStrategy;
-    }
-    if (this._title !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.title = this._title;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._item?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.item = this._item?.internalValue;
-    }
-    if (this._nrqlQuery?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nrqlQuery = this._nrqlQuery?.internalValue;
-    }
-    if (this._options?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.options = this._options?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OneDashboardVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValues = undefined;
-      this._isMultiSelection = undefined;
-      this._name = undefined;
-      this._replacementStrategy = undefined;
-      this._title = undefined;
-      this._type = undefined;
-      this._item.internalValue = undefined;
-      this._nrqlQuery.internalValue = undefined;
-      this._options.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValues = value.defaultValues;
-      this._isMultiSelection = value.isMultiSelection;
-      this._name = value.name;
-      this._replacementStrategy = value.replacementStrategy;
-      this._title = value.title;
-      this._type = value.type;
-      this._item.internalValue = value.item;
-      this._nrqlQuery.internalValue = value.nrqlQuery;
-      this._options.internalValue = value.options;
-    }
-  }
-
-  // default_values - computed: false, optional: true, required: false
-  private _defaultValues?: string[]; 
-  public get defaultValues() {
-    return this.getListAttribute('default_values');
-  }
-  public set defaultValues(value: string[]) {
-    this._defaultValues = value;
-  }
-  public resetDefaultValues() {
-    this._defaultValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValuesInput() {
-    return this._defaultValues;
-  }
-
-  // is_multi_selection - computed: false, optional: true, required: false
-  private _isMultiSelection?: boolean | cdktn.IResolvable; 
-  public get isMultiSelection() {
-    return this.getBooleanAttribute('is_multi_selection');
-  }
-  public set isMultiSelection(value: boolean | cdktn.IResolvable) {
-    this._isMultiSelection = value;
-  }
-  public resetIsMultiSelection() {
-    this._isMultiSelection = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isMultiSelectionInput() {
-    return this._isMultiSelection;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // replacement_strategy - computed: false, optional: false, required: true
-  private _replacementStrategy?: string; 
-  public get replacementStrategy() {
-    return this.getStringAttribute('replacement_strategy');
-  }
-  public set replacementStrategy(value: string) {
-    this._replacementStrategy = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replacementStrategyInput() {
-    return this._replacementStrategy;
-  }
-
-  // title - computed: false, optional: false, required: true
-  private _title?: string; 
-  public get title() {
-    return this.getStringAttribute('title');
-  }
-  public set title(value: string) {
-    this._title = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get titleInput() {
-    return this._title;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // item - computed: false, optional: true, required: false
-  private _item = new OneDashboardVariableItemList(this, "item", false);
-  public get item() {
-    return this._item;
-  }
-  public putItem(value: OneDashboardVariableItem[] | cdktn.IResolvable) {
-    this._item.internalValue = value;
-  }
-  public resetItem() {
-    this._item.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemInput() {
-    return this._item.internalValue;
-  }
-
-  // nrql_query - computed: false, optional: true, required: false
-  private _nrqlQuery = new OneDashboardVariableNrqlQueryOutputReference(this, "nrql_query");
-  public get nrqlQuery() {
-    return this._nrqlQuery;
-  }
-  public putNrqlQuery(value: OneDashboardVariableNrqlQuery) {
-    this._nrqlQuery.internalValue = value;
-  }
-  public resetNrqlQuery() {
-    this._nrqlQuery.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nrqlQueryInput() {
-    return this._nrqlQuery.internalValue;
-  }
-
-  // options - computed: false, optional: true, required: false
-  private _options = new OneDashboardVariableOptionsList(this, "options", false);
-  public get options() {
-    return this._options;
-  }
-  public putOptions(value: OneDashboardVariableOptions[] | cdktn.IResolvable) {
-    this._options.internalValue = value;
-  }
-  public resetOptions() {
-    this._options.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get optionsInput() {
-    return this._options.internalValue;
-  }
-}
-
-export class OneDashboardVariableList extends cdktn.ComplexList {
-  public internalValue? : OneDashboardVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): OneDashboardVariableOutputReference {
-    return new OneDashboardVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
