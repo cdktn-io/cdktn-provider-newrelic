@@ -42,6 +42,7 @@ The following submodules are available:
 - [dataNewrelicKeyTransaction](./dataNewrelicKeyTransaction.python.md)
 - [dataNewrelicNotebook](./dataNewrelicNotebook.python.md)
 - [dataNewrelicNotificationDestination](./dataNewrelicNotificationDestination.python.md)
+- [dataNewrelicNrqlAlertConditionTemplate](./dataNewrelicNrqlAlertConditionTemplate.python.md)
 - [dataNewrelicObfuscationExpression](./dataNewrelicObfuscationExpression.python.md)
 - [dataNewrelicServiceLevelAlertHelper](./dataNewrelicServiceLevelAlertHelper.python.md)
 - [dataNewrelicSyntheticsPrivateLocation](./dataNewrelicSyntheticsPrivateLocation.python.md)

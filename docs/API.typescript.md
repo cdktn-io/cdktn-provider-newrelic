@@ -42,6 +42,7 @@ The following submodules are available:
 - [dataNewrelicKeyTransaction](./dataNewrelicKeyTransaction.typescript.md)
 - [dataNewrelicNotebook](./dataNewrelicNotebook.typescript.md)
 - [dataNewrelicNotificationDestination](./dataNewrelicNotificationDestination.typescript.md)
+- [dataNewrelicNrqlAlertConditionTemplate](./dataNewrelicNrqlAlertConditionTemplate.typescript.md)
 - [dataNewrelicObfuscationExpression](./dataNewrelicObfuscationExpression.typescript.md)
 - [dataNewrelicServiceLevelAlertHelper](./dataNewrelicServiceLevelAlertHelper.typescript.md)
 - [dataNewrelicSyntheticsPrivateLocation](./dataNewrelicSyntheticsPrivateLocation.typescript.md)

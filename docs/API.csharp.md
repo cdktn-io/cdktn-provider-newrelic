@@ -42,6 +42,7 @@ The following submodules are available:
 - [dataNewrelicKeyTransaction](./dataNewrelicKeyTransaction.csharp.md)
 - [dataNewrelicNotebook](./dataNewrelicNotebook.csharp.md)
 - [dataNewrelicNotificationDestination](./dataNewrelicNotificationDestination.csharp.md)
+- [dataNewrelicNrqlAlertConditionTemplate](./dataNewrelicNrqlAlertConditionTemplate.csharp.md)
 - [dataNewrelicObfuscationExpression](./dataNewrelicObfuscationExpression.csharp.md)
 - [dataNewrelicServiceLevelAlertHelper](./dataNewrelicServiceLevelAlertHelper.csharp.md)
 - [dataNewrelicSyntheticsPrivateLocation](./dataNewrelicSyntheticsPrivateLocation.csharp.md)
