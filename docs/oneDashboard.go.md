@@ -4,7 +4,7 @@
 
 ### OneDashboard <a name="OneDashboard" id="@cdktn/provider-newrelic.oneDashboard.OneDashboard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard newrelic_one_dashboard}.
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard newrelic_one_dashboard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer"></a>
 
@@ -550,7 +550,7 @@ The construct id used in the generated config for the OneDashboard to import.
 
 The id of the existing OneDashboard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +961,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.page">Page</a></code> | <code>interface{}</code> | page block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.accountId">AccountId</a></code> | <code>*f64</code> | The New Relic account ID where you want to create the dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.description">Description</a></code> | <code>*string</code> | The dashboard's description. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#id OneDashboard#id}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.permissions">Permissions</a></code> | <code>*string</code> | Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.variable">Variable</a></code> | <code>interface{}</code> | variable block. |
 
@@ -1047,7 +1047,7 @@ Name *string
 
 The dashboard's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -1061,7 +1061,7 @@ Page interface{}
 
 page block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#page OneDashboard#page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#page OneDashboard#page}
 
 ---
 
@@ -1075,7 +1075,7 @@ AccountId *f64
 
 The New Relic account ID where you want to create the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -1089,7 +1089,7 @@ Description *string
 
 The dashboard's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -1101,7 +1101,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#id OneDashboard#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1118,7 +1118,7 @@ Permissions *string
 
 Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#permissions OneDashboard#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#permissions OneDashboard#permissions}
 
 ---
 
@@ -1132,7 +1132,7 @@ Variable interface{}
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#variable OneDashboard#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#variable OneDashboard#variable}
 
 ---
 
@@ -1198,7 +1198,7 @@ Name *string
 
 The dashboard page's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -1212,7 +1212,7 @@ Description *string
 
 The dashboard page's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -1226,7 +1226,7 @@ WidgetArea interface{}
 
 widget_area block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_area OneDashboard#widget_area}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_area OneDashboard#widget_area}
 
 ---
 
@@ -1240,7 +1240,7 @@ WidgetBar interface{}
 
 widget_bar block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_bar OneDashboard#widget_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bar OneDashboard#widget_bar}
 
 ---
 
@@ -1254,7 +1254,7 @@ WidgetBillboard interface{}
 
 widget_billboard block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_billboard OneDashboard#widget_billboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_billboard OneDashboard#widget_billboard}
 
 ---
 
@@ -1268,7 +1268,7 @@ WidgetBullet interface{}
 
 widget_bullet block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_bullet OneDashboard#widget_bullet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bullet OneDashboard#widget_bullet}
 
 ---
 
@@ -1282,7 +1282,7 @@ WidgetFunnel interface{}
 
 widget_funnel block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_funnel OneDashboard#widget_funnel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_funnel OneDashboard#widget_funnel}
 
 ---
 
@@ -1296,7 +1296,7 @@ WidgetHeatmap interface{}
 
 widget_heatmap block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_heatmap OneDashboard#widget_heatmap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_heatmap OneDashboard#widget_heatmap}
 
 ---
 
@@ -1310,7 +1310,7 @@ WidgetHistogram interface{}
 
 widget_histogram block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_histogram OneDashboard#widget_histogram}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_histogram OneDashboard#widget_histogram}
 
 ---
 
@@ -1324,7 +1324,7 @@ WidgetJson interface{}
 
 widget_json block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_json OneDashboard#widget_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_json OneDashboard#widget_json}
 
 ---
 
@@ -1338,7 +1338,7 @@ WidgetLine interface{}
 
 widget_line block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_line OneDashboard#widget_line}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_line OneDashboard#widget_line}
 
 ---
 
@@ -1352,7 +1352,7 @@ WidgetLogTable interface{}
 
 widget_log_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_log_table OneDashboard#widget_log_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_log_table OneDashboard#widget_log_table}
 
 ---
 
@@ -1366,7 +1366,7 @@ WidgetMarkdown interface{}
 
 widget_markdown block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_markdown OneDashboard#widget_markdown}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_markdown OneDashboard#widget_markdown}
 
 ---
 
@@ -1380,7 +1380,7 @@ WidgetPie interface{}
 
 widget_pie block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_pie OneDashboard#widget_pie}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_pie OneDashboard#widget_pie}
 
 ---
 
@@ -1394,7 +1394,7 @@ WidgetStackedBar interface{}
 
 widget_stacked_bar block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_stacked_bar OneDashboard#widget_stacked_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_stacked_bar OneDashboard#widget_stacked_bar}
 
 ---
 
@@ -1408,7 +1408,7 @@ WidgetTable interface{}
 
 widget_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_table OneDashboard#widget_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_table OneDashboard#widget_table}
 
 ---
 
@@ -1422,7 +1422,7 @@ WidgetTreemap interface{}
 
 widget_treemap block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#widget_treemap OneDashboard#widget_treemap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_treemap OneDashboard#widget_treemap}
 
 ---
 
@@ -1449,6 +1449,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetAreaInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -1465,30 +1466,31 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStyles">OneDashboardPageWidgetAreaChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.chartTypes">ChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypes">OneDashboardPageWidgetAreaChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaInitialSorting">OneDashboardPageWidgetAreaInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.tooltip">Tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaTooltip">OneDashboardPageWidgetAreaTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.units">Units</a></code> | <code>interface{}</code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.unstableChartTypes">UnstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypes">OneDashboardPageWidgetAreaUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -1500,7 +1502,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -1514,7 +1516,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -1526,7 +1528,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -1540,7 +1542,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -1554,7 +1556,7 @@ ChartStyles OneDashboardPageWidgetAreaChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -1568,7 +1570,7 @@ ChartTypes OneDashboardPageWidgetAreaChartTypes
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
 
 ---
 
@@ -1582,7 +1584,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -1596,7 +1598,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -1610,7 +1612,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -1622,7 +1624,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -1636,7 +1638,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -1648,7 +1650,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -1660,7 +1662,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -1674,7 +1676,7 @@ InitialSorting OneDashboardPageWidgetAreaInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -1686,7 +1688,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -1700,7 +1716,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -1714,7 +1730,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -1726,7 +1742,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -1740,7 +1756,7 @@ Tooltip OneDashboardPageWidgetAreaTooltip
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
 
 ---
 
@@ -1754,7 +1770,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -1768,7 +1784,7 @@ UnstableChartTypes OneDashboardPageWidgetAreaUnstableChartTypes
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
 
 ---
 
@@ -1780,7 +1796,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -1792,7 +1808,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -1804,7 +1820,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -1842,7 +1858,7 @@ Gradient OneDashboardPageWidgetAreaChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -1856,7 +1872,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -1870,7 +1886,7 @@ PointTypes OneDashboardPageWidgetAreaChartStylesPointTypes
 
 point_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_types OneDashboard#point_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types OneDashboard#point_types}
 
 ---
 
@@ -1904,7 +1920,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -1925,7 +1941,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypes.property.pointType">PointType</a></code> | <code>*string</code> | Global point type for all series. Accepted values are 'none', 'circle', 'square', 'diamond'. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypes.property.pointType">PointType</a></code> | <code>*string</code> | Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypes.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -1938,9 +1954,9 @@ PointType *string
 
 - *Type:* *string
 
-Global point type for all series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
 
 ---
 
@@ -1954,7 +1970,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -1976,7 +1992,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverrides.property.seriesName">SeriesName</a></code> | <code>*string</code> | Series name to override. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverrides.property.pointType">PointType</a></code> | <code>*string</code> | Point type for this series. Accepted values are 'none', 'circle', 'square', 'diamond'. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverrides.property.pointType">PointType</a></code> | <code>*string</code> | Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'. |
 
 ---
 
@@ -1990,7 +2006,7 @@ SeriesName *string
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2002,9 +2018,9 @@ PointType *string
 
 - *Type:* *string
 
-Point type for this series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
 
 ---
 
@@ -2038,7 +2054,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -2074,7 +2090,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -2088,7 +2104,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2110,7 +2126,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -2124,7 +2140,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -2138,7 +2154,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -2152,7 +2168,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -2188,7 +2204,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -2202,7 +2218,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2242,7 +2258,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -2256,7 +2272,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -2270,7 +2286,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -2284,7 +2300,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -2320,7 +2336,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -2334,7 +2350,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -2370,7 +2386,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -2384,7 +2400,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -2420,7 +2436,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -2436,7 +2452,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -2457,7 +2473,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -2470,7 +2486,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -2484,7 +2500,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -2520,7 +2536,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -2534,7 +2550,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2568,7 +2584,7 @@ Mode *string
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
 
 ---
 
@@ -2590,7 +2606,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -2604,7 +2620,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -2616,7 +2632,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -2652,7 +2668,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2666,7 +2682,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -2700,7 +2716,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -2736,7 +2752,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -2750,7 +2766,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -2777,6 +2793,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetBarInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	LinkedEntityGuids: *[]*string,
 	NullValues: interface{},
@@ -2792,29 +2809,30 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStyles">OneDashboardPageWidgetBarChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.filterCurrentDashboard">FilterCurrentDashboard</a></code> | <code>interface{}</code> | Use this item to filter the current dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarInitialSorting">OneDashboardPageWidgetBarInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -2826,7 +2844,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -2840,7 +2858,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -2852,7 +2870,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -2866,7 +2884,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -2880,7 +2898,7 @@ ChartStyles OneDashboardPageWidgetBarChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -2894,7 +2912,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -2908,7 +2926,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -2922,7 +2940,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -2934,7 +2952,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -2948,7 +2966,7 @@ FilterCurrentDashboard interface{}
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -2962,7 +2980,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -2974,7 +2992,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -2986,7 +3004,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -3000,7 +3018,7 @@ InitialSorting OneDashboardPageWidgetBarInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -3012,7 +3030,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -3026,7 +3058,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -3040,7 +3072,7 @@ LinkedEntityGuids *[]*string
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
 
 ---
 
@@ -3054,7 +3086,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -3066,7 +3098,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -3080,7 +3112,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -3092,7 +3124,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -3104,7 +3136,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -3116,7 +3148,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -3152,7 +3184,7 @@ Gradient OneDashboardPageWidgetBarChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -3166,7 +3198,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -3200,7 +3232,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -3222,7 +3254,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -3236,7 +3268,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -3250,7 +3282,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -3264,7 +3296,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -3300,7 +3332,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -3314,7 +3346,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -3354,7 +3386,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -3368,7 +3400,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -3382,7 +3414,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -3396,7 +3428,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -3432,7 +3464,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -3446,7 +3478,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -3482,7 +3514,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -3496,7 +3528,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -3532,7 +3564,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -3548,7 +3580,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -3569,7 +3601,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -3582,7 +3614,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -3596,7 +3628,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -3632,7 +3664,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -3646,7 +3678,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -3668,7 +3700,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -3682,7 +3714,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -3694,7 +3726,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -3730,7 +3762,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -3744,7 +3776,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -3772,6 +3804,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetBillboardInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -3787,9 +3820,9 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.billboardSettings">BillboardSettings</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettings">OneDashboardPageWidgetBillboardBillboardSettings</a></code> | billboard_settings block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStyles">OneDashboardPageWidgetBillboardChartStyles</a></code> | chart_styles block. |
@@ -3797,20 +3830,21 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.critical">Critical</a></code> | <code>*string</code> | The critical threshold value. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardInitialSorting">OneDashboardPageWidgetBillboardInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.units">Units</a></code> | <code>interface{}</code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.warning">Warning</a></code> | <code>*string</code> | The warning threshold value. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -3822,7 +3856,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -3836,7 +3870,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -3848,7 +3882,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -3862,7 +3896,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -3876,7 +3910,7 @@ BillboardSettings OneDashboardPageWidgetBillboardBillboardSettings
 
 billboard_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#billboard_settings OneDashboard#billboard_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#billboard_settings OneDashboard#billboard_settings}
 
 ---
 
@@ -3890,7 +3924,7 @@ ChartStyles OneDashboardPageWidgetBillboardChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -3904,7 +3938,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -3918,7 +3952,7 @@ Critical *string
 
 The critical threshold value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#critical OneDashboard#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#critical OneDashboard#critical}
 
 ---
 
@@ -3932,7 +3966,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -3946,7 +3980,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -3958,7 +3992,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -3972,7 +4006,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -3984,7 +4018,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -3996,7 +4030,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -4010,7 +4044,7 @@ InitialSorting OneDashboardPageWidgetBillboardInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -4022,7 +4056,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -4036,7 +4084,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -4050,7 +4098,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -4062,7 +4110,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -4076,7 +4124,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -4090,7 +4138,7 @@ Warning *string
 
 The warning threshold value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#warning OneDashboard#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#warning OneDashboard#warning}
 
 ---
 
@@ -4102,7 +4150,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -4114,7 +4162,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -4126,7 +4174,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -4164,7 +4212,7 @@ GridOptions OneDashboardPageWidgetBillboardBillboardSettingsGridOptions
 
 grid_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#grid_options OneDashboard#grid_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#grid_options OneDashboard#grid_options}
 
 ---
 
@@ -4178,7 +4226,7 @@ Link OneDashboardPageWidgetBillboardBillboardSettingsLink
 
 link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -4192,7 +4240,7 @@ Visual OneDashboardPageWidgetBillboardBillboardSettingsVisual
 
 visual block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#visual OneDashboard#visual}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#visual OneDashboard#visual}
 
 ---
 
@@ -4230,7 +4278,7 @@ Columns *f64
 
 Number of columns in the grid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#columns OneDashboard#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#columns OneDashboard#columns}
 
 ---
 
@@ -4244,7 +4292,7 @@ Label *f64
 
 Grid label setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#label OneDashboard#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#label OneDashboard#label}
 
 ---
 
@@ -4258,7 +4306,7 @@ Value *f64
 
 Grid value setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#value OneDashboard#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value OneDashboard#value}
 
 ---
 
@@ -4296,7 +4344,7 @@ NewTab interface{}
 
 Whether to open the link in a new tab.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#new_tab OneDashboard#new_tab}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#new_tab OneDashboard#new_tab}
 
 ---
 
@@ -4310,7 +4358,7 @@ Title *string
 
 The title for the link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -4324,7 +4372,7 @@ Url *string
 
 The URL for the link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#url OneDashboard#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#url OneDashboard#url}
 
 ---
 
@@ -4360,7 +4408,7 @@ Alignment *string
 
 Billboard alignment type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alignment OneDashboard#alignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alignment OneDashboard#alignment}
 
 ---
 
@@ -4374,7 +4422,7 @@ Display *string
 
 Billboard display type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#display OneDashboard#display}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#display OneDashboard#display}
 
 ---
 
@@ -4410,7 +4458,7 @@ Gradient OneDashboardPageWidgetBillboardChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -4424,7 +4472,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -4458,7 +4506,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -4480,7 +4528,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -4494,7 +4542,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -4508,7 +4556,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -4522,7 +4570,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -4558,7 +4606,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -4572,7 +4620,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -4612,7 +4660,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -4626,7 +4674,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -4640,7 +4688,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -4654,7 +4702,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -4690,7 +4738,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -4704,7 +4752,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -4740,7 +4788,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -4754,7 +4802,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -4790,7 +4838,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -4806,7 +4854,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -4827,7 +4875,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -4840,7 +4888,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -4854,7 +4902,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -4890,7 +4938,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -4904,7 +4952,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -4926,7 +4974,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -4940,7 +4988,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -4952,7 +5000,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -4988,7 +5036,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -5002,7 +5050,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -5028,6 +5076,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetBulletInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -5042,27 +5091,28 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.limit">Limit</a></code> | <code>*f64</code> | The maximum value for the visualization. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStyles">OneDashboardPageWidgetBulletChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletInitialSorting">OneDashboardPageWidgetBulletInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -5074,7 +5124,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -5088,7 +5138,7 @@ Limit *f64
 
 The maximum value for the visualization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#limit OneDashboard#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#limit OneDashboard#limit}
 
 ---
 
@@ -5102,7 +5152,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -5114,7 +5164,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -5128,7 +5178,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -5142,7 +5192,7 @@ ChartStyles OneDashboardPageWidgetBulletChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -5156,7 +5206,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -5170,7 +5220,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -5184,7 +5234,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -5196,7 +5246,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -5208,7 +5258,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -5220,7 +5270,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -5234,7 +5284,7 @@ InitialSorting OneDashboardPageWidgetBulletInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -5246,7 +5296,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -5260,7 +5324,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -5274,7 +5338,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -5286,7 +5350,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -5300,7 +5364,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -5312,7 +5376,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -5324,7 +5388,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -5336,7 +5400,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -5372,7 +5436,7 @@ Gradient OneDashboardPageWidgetBulletChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -5386,7 +5450,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -5420,7 +5484,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -5442,7 +5506,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -5456,7 +5520,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -5470,7 +5534,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -5484,7 +5548,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -5520,7 +5584,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -5534,7 +5598,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -5574,7 +5638,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -5588,7 +5652,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -5602,7 +5666,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -5616,7 +5680,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -5652,7 +5716,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -5666,7 +5730,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -5702,7 +5766,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -5718,7 +5782,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -5739,7 +5803,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -5752,7 +5816,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -5766,7 +5830,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -5802,7 +5866,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -5816,7 +5880,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -5838,7 +5902,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -5852,7 +5916,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -5864,7 +5928,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -5900,7 +5964,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -5914,7 +5978,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -5939,6 +6003,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetFunnelInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -5953,26 +6018,27 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStyles">OneDashboardPageWidgetFunnelChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelInitialSorting">OneDashboardPageWidgetFunnelInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -5984,7 +6050,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -5998,7 +6064,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -6010,7 +6076,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -6024,7 +6090,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -6038,7 +6104,7 @@ ChartStyles OneDashboardPageWidgetFunnelChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -6052,7 +6118,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -6066,7 +6132,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -6080,7 +6146,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -6092,7 +6158,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -6104,7 +6170,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -6116,7 +6182,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -6130,7 +6196,7 @@ InitialSorting OneDashboardPageWidgetFunnelInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -6142,7 +6208,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -6156,7 +6236,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -6170,7 +6250,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -6182,7 +6262,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -6196,7 +6276,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -6208,7 +6288,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -6220,7 +6300,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -6232,7 +6312,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -6268,7 +6348,7 @@ Gradient OneDashboardPageWidgetFunnelChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -6282,7 +6362,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -6316,7 +6396,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -6338,7 +6418,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -6352,7 +6432,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -6366,7 +6446,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -6380,7 +6460,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -6416,7 +6496,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -6430,7 +6510,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -6470,7 +6550,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -6484,7 +6564,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -6498,7 +6578,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -6512,7 +6592,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -6548,7 +6628,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -6562,7 +6642,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -6598,7 +6678,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -6614,7 +6694,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -6635,7 +6715,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -6648,7 +6728,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -6662,7 +6742,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -6698,7 +6778,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -6712,7 +6792,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -6734,7 +6814,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -6748,7 +6828,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -6760,7 +6840,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -6796,7 +6876,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -6810,7 +6890,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -6836,6 +6916,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetHeatmapInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	LinkedEntityGuids: *[]*string,
 	NullValues: interface{},
@@ -6851,28 +6932,29 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStyles">OneDashboardPageWidgetHeatmapChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.filterCurrentDashboard">FilterCurrentDashboard</a></code> | <code>interface{}</code> | Use this item to filter the current dashboard. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapInitialSorting">OneDashboardPageWidgetHeatmapInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -6884,7 +6966,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -6898,7 +6980,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -6910,7 +6992,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -6924,7 +7006,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -6938,7 +7020,7 @@ ChartStyles OneDashboardPageWidgetHeatmapChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -6952,7 +7034,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -6966,7 +7048,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -6980,7 +7062,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -6992,7 +7074,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -7006,7 +7088,7 @@ FilterCurrentDashboard interface{}
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -7018,7 +7100,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -7030,7 +7112,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -7044,7 +7126,7 @@ InitialSorting OneDashboardPageWidgetHeatmapInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -7056,7 +7138,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -7070,7 +7166,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -7084,7 +7180,7 @@ LinkedEntityGuids *[]*string
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
 
 ---
 
@@ -7098,7 +7194,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -7110,7 +7206,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -7124,7 +7220,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -7136,7 +7232,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -7148,7 +7244,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -7160,7 +7256,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -7196,7 +7292,7 @@ Gradient OneDashboardPageWidgetHeatmapChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -7210,7 +7306,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -7244,7 +7340,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -7266,7 +7362,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -7280,7 +7376,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -7294,7 +7390,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -7308,7 +7404,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -7344,7 +7440,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -7358,7 +7454,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -7398,7 +7494,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -7412,7 +7508,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -7426,7 +7522,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -7440,7 +7536,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -7476,7 +7572,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -7490,7 +7586,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -7526,7 +7622,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -7542,7 +7638,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -7563,7 +7659,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -7576,7 +7672,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -7590,7 +7686,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -7626,7 +7722,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -7640,7 +7736,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -7662,7 +7758,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -7676,7 +7772,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -7688,7 +7784,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -7724,7 +7820,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -7738,7 +7834,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -7763,6 +7859,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetHistogramInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -7777,26 +7874,27 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStyles">OneDashboardPageWidgetHistogramChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramInitialSorting">OneDashboardPageWidgetHistogramInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -7808,7 +7906,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -7822,7 +7920,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -7834,7 +7932,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -7848,7 +7946,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -7862,7 +7960,7 @@ ChartStyles OneDashboardPageWidgetHistogramChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -7876,7 +7974,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -7890,7 +7988,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -7904,7 +8002,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -7916,7 +8014,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -7928,7 +8026,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -7940,7 +8038,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -7954,7 +8052,7 @@ InitialSorting OneDashboardPageWidgetHistogramInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -7966,7 +8064,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -7980,7 +8092,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -7994,7 +8106,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -8006,7 +8118,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -8020,7 +8132,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -8032,7 +8144,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -8044,7 +8156,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -8056,7 +8168,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -8092,7 +8204,7 @@ Gradient OneDashboardPageWidgetHistogramChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -8106,7 +8218,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -8140,7 +8252,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -8162,7 +8274,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -8176,7 +8288,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -8190,7 +8302,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -8204,7 +8316,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -8240,7 +8352,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -8254,7 +8366,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -8294,7 +8406,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -8308,7 +8420,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -8322,7 +8434,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -8336,7 +8448,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -8372,7 +8484,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -8386,7 +8498,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -8422,7 +8534,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -8438,7 +8550,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -8459,7 +8571,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -8472,7 +8584,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -8486,7 +8598,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -8522,7 +8634,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -8536,7 +8648,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -8558,7 +8670,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -8572,7 +8684,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -8584,7 +8696,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -8620,7 +8732,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -8634,7 +8746,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -8659,6 +8771,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetJsonInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -8673,26 +8786,27 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStyles">OneDashboardPageWidgetJsonChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonInitialSorting">OneDashboardPageWidgetJsonInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -8704,7 +8818,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -8718,7 +8832,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -8730,7 +8844,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -8744,7 +8858,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -8758,7 +8872,7 @@ ChartStyles OneDashboardPageWidgetJsonChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -8772,7 +8886,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -8786,7 +8900,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -8800,7 +8914,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -8812,7 +8926,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -8824,7 +8938,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -8836,7 +8950,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -8850,7 +8964,7 @@ InitialSorting OneDashboardPageWidgetJsonInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -8862,7 +8976,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -8876,7 +9004,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -8890,7 +9018,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -8902,7 +9030,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -8916,7 +9044,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -8928,7 +9056,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -8940,7 +9068,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -8952,7 +9080,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -8988,7 +9116,7 @@ Gradient OneDashboardPageWidgetJsonChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -9002,7 +9130,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -9036,7 +9164,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -9058,7 +9186,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -9072,7 +9200,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -9086,7 +9214,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -9100,7 +9228,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -9136,7 +9264,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -9150,7 +9278,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -9190,7 +9318,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -9204,7 +9332,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -9218,7 +9346,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -9232,7 +9360,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -9268,7 +9396,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -9282,7 +9410,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -9318,7 +9446,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -9334,7 +9462,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -9355,7 +9483,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -9368,7 +9496,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -9382,7 +9510,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -9418,7 +9546,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -9432,7 +9560,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -9454,7 +9582,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -9468,7 +9596,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -9480,7 +9608,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -9516,7 +9644,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -9530,7 +9658,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -9558,6 +9686,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetLineInitialSorting,
 	IsLabelVisible: interface{},
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -9578,32 +9707,33 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStyles">OneDashboardPageWidgetLineChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.chartTypes">ChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypes">OneDashboardPageWidgetLineChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineInitialSorting">OneDashboardPageWidgetLineInitialSorting</a></code> | initial_sorting block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.isLabelVisible">IsLabelVisible</a></code> | <code>interface{}</code> | Specified if the label should be visible in the graph created when specified with thresholds. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.threshold">Threshold</a></code> | <code>interface{}</code> | threshold block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.tooltip">Tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineTooltip">OneDashboardPageWidgetLineTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.units">Units</a></code> | <code>interface{}</code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.unstableChartTypes">UnstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypes">OneDashboardPageWidgetLineUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftScale">YAxisLeftScale</a></code> | <code>*string</code> | Y-axis left scale type. Valid values: 'linear', 'logarithmic'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftZero">YAxisLeftZero</a></code> | <code>interface{}</code> | Specifies if the values on the graph to be rendered need to be fit to scale, or printed within the specified range. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisRight">YAxisRight</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineYAxisRight">OneDashboardPageWidgetLineYAxisRight</a></code> | y_axis_right block. |
@@ -9618,7 +9748,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -9632,7 +9762,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -9644,7 +9774,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -9658,7 +9788,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -9672,7 +9802,7 @@ ChartStyles OneDashboardPageWidgetLineChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -9686,7 +9816,7 @@ ChartTypes OneDashboardPageWidgetLineChartTypes
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
 
 ---
 
@@ -9700,7 +9830,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -9714,7 +9844,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -9728,7 +9858,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -9740,7 +9870,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -9754,7 +9884,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -9766,7 +9896,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -9778,7 +9908,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -9792,7 +9922,7 @@ InitialSorting OneDashboardPageWidgetLineInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -9806,7 +9936,7 @@ IsLabelVisible interface{}
 
 Specified if the label should be visible in the graph created when specified with thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#is_label_visible OneDashboard#is_label_visible}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_label_visible OneDashboard#is_label_visible}
 
 ---
 
@@ -9818,7 +9948,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -9832,7 +9976,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -9846,7 +9990,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -9858,7 +10002,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -9872,7 +10016,7 @@ Threshold interface{}
 
 threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold OneDashboard#threshold}
 
 ---
 
@@ -9886,7 +10030,7 @@ Tooltip OneDashboardPageWidgetLineTooltip
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
 
 ---
 
@@ -9900,7 +10044,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -9914,7 +10058,7 @@ UnstableChartTypes OneDashboardPageWidgetLineUnstableChartTypes
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
 
 ---
 
@@ -9926,7 +10070,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -9938,7 +10082,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -9950,7 +10094,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -9964,7 +10108,7 @@ YAxisLeftScale *string
 
 Y-axis left scale type. Valid values: 'linear', 'logarithmic'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_scale OneDashboard#y_axis_left_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_scale OneDashboard#y_axis_left_scale}
 
 ---
 
@@ -9978,7 +10122,7 @@ YAxisLeftZero interface{}
 
 Specifies if the values on the graph to be rendered need to be fit to scale, or printed within the specified range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_zero OneDashboard#y_axis_left_zero}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_zero OneDashboard#y_axis_left_zero}
 
 ---
 
@@ -9992,7 +10136,7 @@ YAxisRight OneDashboardPageWidgetLineYAxisRight
 
 y_axis_right block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right OneDashboard#y_axis_right}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right OneDashboard#y_axis_right}
 
 ---
 
@@ -10032,7 +10176,7 @@ Gradient OneDashboardPageWidgetLineChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -10046,7 +10190,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -10060,7 +10204,7 @@ LineWidths OneDashboardPageWidgetLineChartStylesLineWidths
 
 line_widths block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_widths OneDashboard#line_widths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_widths OneDashboard#line_widths}
 
 ---
 
@@ -10074,7 +10218,7 @@ PointTypes OneDashboardPageWidgetLineChartStylesPointTypes
 
 point_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_types OneDashboard#point_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types OneDashboard#point_types}
 
 ---
 
@@ -10108,7 +10252,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -10129,7 +10273,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidths.property.lineWidth">LineWidth</a></code> | <code>*f64</code> | Global line width for all series. Accepted values are 1, 2, 3, 4. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidths.property.lineWidth">LineWidth</a></code> | <code>*f64</code> | Global line width for all series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidths.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -10142,9 +10286,9 @@ LineWidth *f64
 
 - *Type:* *f64
 
-Global line width for all series. Accepted values are 1, 2, 3, 4.
+Global line width for all series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width OneDashboard#line_width}
 
 ---
 
@@ -10158,7 +10302,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -10180,7 +10324,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides.property.seriesName">SeriesName</a></code> | <code>*string</code> | Series name to override. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides.property.lineWidth">LineWidth</a></code> | <code>*f64</code> | Line width for this series. Accepted values are 1, 2, 3, 4. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverrides.property.lineWidth">LineWidth</a></code> | <code>*f64</code> | Line width for this series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25. |
 
 ---
 
@@ -10194,7 +10338,7 @@ SeriesName *string
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -10206,9 +10350,9 @@ LineWidth *f64
 
 - *Type:* *f64
 
-Line width for this series. Accepted values are 1, 2, 3, 4.
+Line width for this series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width OneDashboard#line_width}
 
 ---
 
@@ -10229,7 +10373,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypes.property.pointType">PointType</a></code> | <code>*string</code> | Global point type for all series. Accepted values are 'none', 'circle', 'square', 'diamond'. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypes.property.pointType">PointType</a></code> | <code>*string</code> | Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypes.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -10242,9 +10386,9 @@ PointType *string
 
 - *Type:* *string
 
-Global point type for all series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
 
 ---
 
@@ -10258,7 +10402,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -10280,7 +10424,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides.property.seriesName">SeriesName</a></code> | <code>*string</code> | Series name to override. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides.property.pointType">PointType</a></code> | <code>*string</code> | Point type for this series. Accepted values are 'none', 'circle', 'square', 'diamond'. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverrides.property.pointType">PointType</a></code> | <code>*string</code> | Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'. |
 
 ---
 
@@ -10294,7 +10438,7 @@ SeriesName *string
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -10306,9 +10450,9 @@ PointType *string
 
 - *Type:* *string
 
-Point type for this series. Accepted values are 'none', 'circle', 'square', 'diamond'.
+Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
 
 ---
 
@@ -10342,7 +10486,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -10378,7 +10522,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -10392,7 +10536,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -10414,7 +10558,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -10428,7 +10572,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -10442,7 +10586,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -10456,7 +10600,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -10492,7 +10636,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -10506,7 +10650,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -10546,7 +10690,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -10560,7 +10704,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -10574,7 +10718,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -10588,7 +10732,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -10624,7 +10768,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -10638,7 +10782,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -10674,7 +10818,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -10688,7 +10832,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -10724,7 +10868,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -10740,7 +10884,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -10761,7 +10905,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -10774,7 +10918,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -10788,7 +10932,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -10824,7 +10968,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -10838,7 +10982,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -10878,7 +11022,7 @@ From *string
 
 The number from which the range starts in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#from OneDashboard#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from OneDashboard#from}
 
 ---
 
@@ -10892,7 +11036,7 @@ Name *string
 
 Name of the threshold created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -10906,7 +11050,7 @@ Severity *string
 
 Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#severity OneDashboard#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity OneDashboard#severity}
 
 ---
 
@@ -10920,7 +11064,7 @@ To *string
 
 The number at which the range ends in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#to OneDashboard#to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to OneDashboard#to}
 
 ---
 
@@ -10954,7 +11098,7 @@ Mode *string
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
 
 ---
 
@@ -10976,7 +11120,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -10990,7 +11134,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -11002,7 +11146,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -11038,7 +11182,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -11052,7 +11196,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -11086,7 +11230,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -11122,7 +11266,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -11136,7 +11280,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -11178,7 +11322,7 @@ YAxisRightMax *f64
 
 Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_max OneDashboard#y_axis_right_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_max OneDashboard#y_axis_right_max}
 
 ---
 
@@ -11192,7 +11336,7 @@ YAxisRightMin *f64
 
 Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_min OneDashboard#y_axis_right_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_min OneDashboard#y_axis_right_min}
 
 ---
 
@@ -11206,7 +11350,7 @@ YAxisRightScale *string
 
 Y-axis right scale type. Valid values: 'linear', 'logarithmic'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_scale OneDashboard#y_axis_right_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_scale OneDashboard#y_axis_right_scale}
 
 ---
 
@@ -11220,7 +11364,7 @@ YAxisRightSeries *[]*string
 
 A set of series that helps specify the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_series OneDashboard#y_axis_right_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_series OneDashboard#y_axis_right_series}
 
 ---
 
@@ -11234,7 +11378,7 @@ YAxisRightZero interface{}
 
 An attribute that helps specify the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_right_zero OneDashboard#y_axis_right_zero}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_zero OneDashboard#y_axis_right_zero}
 
 ---
 
@@ -11259,6 +11403,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetLogTableInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -11273,26 +11418,27 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStyles">OneDashboardPageWidgetLogTableChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableInitialSorting">OneDashboardPageWidgetLogTableInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -11304,7 +11450,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -11318,7 +11464,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -11330,7 +11476,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -11344,7 +11490,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -11358,7 +11504,7 @@ ChartStyles OneDashboardPageWidgetLogTableChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -11372,7 +11518,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -11386,7 +11532,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -11400,7 +11546,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -11412,7 +11558,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -11424,7 +11570,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -11436,7 +11582,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -11450,7 +11596,7 @@ InitialSorting OneDashboardPageWidgetLogTableInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -11462,7 +11608,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -11476,7 +11636,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -11490,7 +11650,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -11502,7 +11662,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -11516,7 +11676,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -11528,7 +11688,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -11540,7 +11700,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -11552,7 +11712,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -11588,7 +11748,7 @@ Gradient OneDashboardPageWidgetLogTableChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -11602,7 +11762,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -11636,7 +11796,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -11658,7 +11818,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -11672,7 +11832,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -11686,7 +11846,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -11700,7 +11860,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -11736,7 +11896,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -11750,7 +11910,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -11790,7 +11950,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -11804,7 +11964,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -11818,7 +11978,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -11832,7 +11992,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -11868,7 +12028,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -11882,7 +12042,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -11918,7 +12078,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -11934,7 +12094,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -11955,7 +12115,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -11968,7 +12128,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -11982,7 +12142,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -12018,7 +12178,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -12032,7 +12192,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -12054,7 +12214,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -12068,7 +12228,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -12080,7 +12240,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -12116,7 +12276,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -12130,7 +12290,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -12155,6 +12315,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetMarkdownInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -12169,26 +12330,27 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.text">Text</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#text OneDashboard#text}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.text">Text</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text OneDashboard#text}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStyles">OneDashboardPageWidgetMarkdownChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownInitialSorting">OneDashboardPageWidgetMarkdownInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -12200,7 +12362,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -12212,7 +12374,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -12224,7 +12386,7 @@ Text *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#text OneDashboard#text}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text OneDashboard#text}.
 
 ---
 
@@ -12238,7 +12400,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -12252,7 +12414,7 @@ ChartStyles OneDashboardPageWidgetMarkdownChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -12266,7 +12428,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -12280,7 +12442,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -12294,7 +12456,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -12306,7 +12468,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -12318,7 +12480,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -12330,7 +12492,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -12344,7 +12506,7 @@ InitialSorting OneDashboardPageWidgetMarkdownInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -12356,7 +12518,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -12370,7 +12546,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -12384,7 +12560,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -12396,7 +12572,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -12410,7 +12586,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -12422,7 +12598,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -12434,7 +12610,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -12446,7 +12622,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -12482,7 +12658,7 @@ Gradient OneDashboardPageWidgetMarkdownChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -12496,7 +12672,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -12530,7 +12706,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -12552,7 +12728,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -12566,7 +12742,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -12580,7 +12756,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -12594,7 +12770,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -12630,7 +12806,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -12644,7 +12820,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -12684,7 +12860,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -12698,7 +12874,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -12712,7 +12888,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -12726,7 +12902,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -12762,7 +12938,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -12776,7 +12952,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -12797,7 +12973,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -12810,7 +12986,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -12824,7 +13000,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -12860,7 +13036,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -12874,7 +13050,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -12896,7 +13072,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -12910,7 +13086,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -12922,7 +13098,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -12958,7 +13134,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -12972,7 +13148,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -12999,6 +13175,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetPieInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	LinkedEntityGuids: *[]*string,
 	NullValues: interface{},
@@ -13014,29 +13191,30 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStyles">OneDashboardPageWidgetPieChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.filterCurrentDashboard">FilterCurrentDashboard</a></code> | <code>interface{}</code> | Use this item to filter the current dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieInitialSorting">OneDashboardPageWidgetPieInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -13048,7 +13226,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -13062,7 +13240,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -13074,7 +13252,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -13088,7 +13266,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -13102,7 +13280,7 @@ ChartStyles OneDashboardPageWidgetPieChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -13116,7 +13294,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -13130,7 +13308,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -13144,7 +13322,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -13156,7 +13334,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -13170,7 +13348,7 @@ FilterCurrentDashboard interface{}
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -13184,7 +13362,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -13196,7 +13374,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -13208,7 +13386,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -13222,7 +13400,7 @@ InitialSorting OneDashboardPageWidgetPieInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -13234,7 +13412,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -13248,7 +13440,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -13262,7 +13454,7 @@ LinkedEntityGuids *[]*string
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
 
 ---
 
@@ -13276,7 +13468,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -13288,7 +13480,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -13302,7 +13494,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -13314,7 +13506,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -13326,7 +13518,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -13338,7 +13530,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -13374,7 +13566,7 @@ Gradient OneDashboardPageWidgetPieChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -13388,7 +13580,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -13422,7 +13614,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -13444,7 +13636,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -13458,7 +13650,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -13472,7 +13664,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -13486,7 +13678,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -13522,7 +13714,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -13536,7 +13728,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -13576,7 +13768,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -13590,7 +13782,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -13604,7 +13796,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -13618,7 +13810,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -13654,7 +13846,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -13668,7 +13860,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -13704,7 +13896,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -13718,7 +13910,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -13754,7 +13946,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -13770,7 +13962,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -13791,7 +13983,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -13804,7 +13996,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -13818,7 +14010,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -13854,7 +14046,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -13868,7 +14060,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -13890,7 +14082,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -13904,7 +14096,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -13916,7 +14108,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -13952,7 +14144,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -13966,7 +14158,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -13993,6 +14185,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetStackedBarInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -14009,30 +14202,31 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStyles">OneDashboardPageWidgetStackedBarChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.chartTypes">ChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypes">OneDashboardPageWidgetStackedBarChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.formulas">Formulas</a></code> | <code>interface{}</code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarInitialSorting">OneDashboardPageWidgetStackedBarInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.tooltip">Tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarTooltip">OneDashboardPageWidgetStackedBarTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.units">Units</a></code> | <code>interface{}</code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.unstableChartTypes">UnstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypes">OneDashboardPageWidgetStackedBarUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -14044,7 +14238,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -14058,7 +14252,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -14070,7 +14264,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -14084,7 +14278,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -14098,7 +14292,7 @@ ChartStyles OneDashboardPageWidgetStackedBarChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -14112,7 +14306,7 @@ ChartTypes OneDashboardPageWidgetStackedBarChartTypes
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
 
 ---
 
@@ -14126,7 +14320,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -14140,7 +14334,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -14154,7 +14348,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -14166,7 +14360,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -14180,7 +14374,7 @@ Formulas interface{}
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
 
 ---
 
@@ -14192,7 +14386,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -14204,7 +14398,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -14218,7 +14412,7 @@ InitialSorting OneDashboardPageWidgetStackedBarInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -14230,7 +14424,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -14244,7 +14452,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -14258,7 +14466,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -14270,7 +14478,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -14284,7 +14492,7 @@ Tooltip OneDashboardPageWidgetStackedBarTooltip
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
 
 ---
 
@@ -14298,7 +14506,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -14312,7 +14520,7 @@ UnstableChartTypes OneDashboardPageWidgetStackedBarUnstableChartTypes
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
 
 ---
 
@@ -14324,7 +14532,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -14336,7 +14544,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -14348,7 +14556,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -14382,7 +14590,7 @@ Gradient OneDashboardPageWidgetStackedBarChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -14416,7 +14624,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -14450,7 +14658,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -14486,7 +14694,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -14500,7 +14708,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -14522,7 +14730,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -14536,7 +14744,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -14550,7 +14758,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -14564,7 +14772,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -14600,7 +14808,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -14614,7 +14822,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -14654,7 +14862,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -14668,7 +14876,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -14682,7 +14890,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -14696,7 +14904,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -14732,7 +14940,7 @@ Expression *string
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
 
 ---
 
@@ -14746,7 +14954,7 @@ Alias *string
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
 
 ---
 
@@ -14782,7 +14990,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -14796,7 +15004,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -14832,7 +15040,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -14848,7 +15056,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -14869,7 +15077,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -14882,7 +15090,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -14896,7 +15104,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -14932,7 +15140,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -14946,7 +15154,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -14980,7 +15188,7 @@ Mode *string
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
 
 ---
 
@@ -15002,7 +15210,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -15016,7 +15224,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -15028,7 +15236,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -15064,7 +15272,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -15078,7 +15286,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -15112,7 +15320,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -15148,7 +15356,7 @@ ChartType *string
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
 
 ---
 
@@ -15162,7 +15370,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -15189,6 +15397,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetTableInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	LinkedEntityGuids: *[]*string,
 	NullValues: interface{},
@@ -15205,30 +15414,31 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.chartStyles">ChartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStyles">OneDashboardPageWidgetTableChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.filterCurrentDashboard">FilterCurrentDashboard</a></code> | <code>interface{}</code> | Use this item to filter the current dashboard. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.hiddenColumns">HiddenColumns</a></code> | <code>interface{}</code> | hidden_columns block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableInitialSorting">OneDashboardPageWidgetTableInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.threshold">Threshold</a></code> | <code>interface{}</code> | threshold block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -15240,7 +15450,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -15254,7 +15464,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -15266,7 +15476,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -15280,7 +15490,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -15294,7 +15504,7 @@ ChartStyles OneDashboardPageWidgetTableChartStyles
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
 
 ---
 
@@ -15308,7 +15518,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -15322,7 +15532,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -15336,7 +15546,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -15348,7 +15558,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -15362,7 +15572,7 @@ FilterCurrentDashboard interface{}
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -15374,7 +15584,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -15388,7 +15598,7 @@ HiddenColumns interface{}
 
 hidden_columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#hidden_columns OneDashboard#hidden_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_columns OneDashboard#hidden_columns}
 
 ---
 
@@ -15400,7 +15610,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -15414,7 +15624,7 @@ InitialSorting OneDashboardPageWidgetTableInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -15426,7 +15636,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -15440,7 +15664,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -15454,7 +15678,7 @@ LinkedEntityGuids *[]*string
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
 
 ---
 
@@ -15468,7 +15692,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -15480,7 +15704,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -15494,7 +15718,7 @@ Threshold interface{}
 
 threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold OneDashboard#threshold}
 
 ---
 
@@ -15508,7 +15732,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -15520,7 +15744,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -15532,7 +15756,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -15544,7 +15768,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -15580,7 +15804,7 @@ Gradient OneDashboardPageWidgetTableChartStylesGradient
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
 
 ---
 
@@ -15594,7 +15818,7 @@ LineInterpolation *string
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
 
 ---
 
@@ -15628,7 +15852,7 @@ Enabled interface{}
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
 
 ---
 
@@ -15650,7 +15874,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
@@ -15664,7 +15888,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -15678,7 +15902,7 @@ ColorPalette *string
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -15692,7 +15916,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -15728,7 +15952,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -15742,7 +15966,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -15782,7 +16006,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -15796,7 +16020,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -15810,7 +16034,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -15824,7 +16048,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -15858,7 +16082,7 @@ ColumnName *string
 
 The name of the column to hide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name OneDashboard#column_name}
 
 ---
 
@@ -15894,7 +16118,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -15908,7 +16132,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -15944,7 +16168,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -15960,7 +16184,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -15981,7 +16205,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -15994,7 +16218,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -16008,7 +16232,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -16044,7 +16268,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -16058,7 +16282,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -16098,7 +16322,7 @@ ColumnName *string
 
 Name of the column in the table, to which the threshold would be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name OneDashboard#column_name}
 
 ---
 
@@ -16112,7 +16336,7 @@ From *string
 
 The number from which the range starts in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#from OneDashboard#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from OneDashboard#from}
 
 ---
 
@@ -16126,7 +16350,7 @@ Severity *string
 
 Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#severity OneDashboard#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity OneDashboard#severity}
 
 ---
 
@@ -16140,7 +16364,7 @@ To *string
 
 The number at which the range ends in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#to OneDashboard#to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to OneDashboard#to}
 
 ---
 
@@ -16162,7 +16386,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -16176,7 +16400,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -16188,7 +16412,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -16224,7 +16448,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -16238,7 +16462,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -16262,6 +16486,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 	IgnoreTimeRange: interface{},
 	InitialSorting: github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17.oneDashboard.OneDashboardPageWidgetTreemapInitialSorting,
 	LegendEnabled: interface{},
+	LegendPosition: *string,
 	Link: *string,
 	NullValues: interface{},
 	RefreshRate: *string,
@@ -16276,25 +16501,26 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.column">Column</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.nrqlQuery">NrqlQuery</a></code> | <code>interface{}</code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.row">Row</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.title">Title</a></code> | <code>*string</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.colors">Colors</a></code> | <code>interface{}</code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.dataFormat">DataFormat</a></code> | <code>interface{}</code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.description">Description</a></code> | <code>*string</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.facetShowOtherSeries">FacetShowOtherSeries</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.height">Height</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.initialSorting">InitialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapInitialSorting">OneDashboardPageWidgetTreemapInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.link">Link</a></code> | <code>*string</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.nullValues">NullValues</a></code> | <code>interface{}</code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.units">Units</a></code> | <code>interface{}</code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.width">Width</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMax">YAxisLeftMax</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMin">YAxisLeftMin</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -16306,7 +16532,7 @@ Column *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
 
 ---
 
@@ -16320,7 +16546,7 @@ NrqlQuery interface{}
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -16332,7 +16558,7 @@ Row *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
 
 ---
 
@@ -16346,7 +16572,7 @@ Title *string
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -16360,7 +16586,7 @@ Colors interface{}
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
 
 ---
 
@@ -16374,7 +16600,7 @@ DataFormat interface{}
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
 
 ---
 
@@ -16388,7 +16614,7 @@ Description *string
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
 
 ---
 
@@ -16400,7 +16626,7 @@ FacetShowOtherSeries interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -16412,7 +16638,7 @@ Height *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
 
 ---
 
@@ -16424,7 +16650,7 @@ IgnoreTimeRange interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
 
 ---
 
@@ -16438,7 +16664,7 @@ InitialSorting OneDashboardPageWidgetTreemapInitialSorting
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
 
 ---
 
@@ -16450,7 +16676,21 @@ LegendEnabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+
+---
+
+##### `LegendPosition`<sup>Optional</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendPosition"></a>
+
+```go
+LegendPosition *string
+```
+
+- *Type:* *string
+
+Position of the legend. Valid values: 'bottom', 'left', 'right'.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
 
 ---
 
@@ -16464,7 +16704,7 @@ Link *string
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
 
 ---
 
@@ -16478,7 +16718,7 @@ NullValues interface{}
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
 
 ---
 
@@ -16490,7 +16730,7 @@ RefreshRate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
 
 ---
 
@@ -16504,7 +16744,7 @@ Units interface{}
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
 
 ---
 
@@ -16516,7 +16756,7 @@ Width *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
 
 ---
 
@@ -16528,7 +16768,7 @@ YAxisLeftMax *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -16540,7 +16780,7 @@ YAxisLeftMin *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -16563,7 +16803,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.color">Color</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.colorPalette">ColorPalette</a></code> | <code>*string</code> | Color palette. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.groupColorMode">GroupColorMode</a></code> | <code>*string</code> | Group color mode for treemap. Valid values: 'categorical', 'sequential'. Defaults to 'categorical'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
@@ -16578,7 +16818,7 @@ Color *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
 
 ---
 
@@ -16592,7 +16832,7 @@ ColorPalette *string
 
 Color palette. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
 
 ---
 
@@ -16606,7 +16846,7 @@ GroupColorMode *string
 
 Group color mode for treemap. Valid values: 'categorical', 'sequential'. Defaults to 'categorical'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#group_color_mode OneDashboard#group_color_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#group_color_mode OneDashboard#group_color_mode}
 
 ---
 
@@ -16620,7 +16860,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -16656,7 +16896,7 @@ Color *string
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
 
 ---
 
@@ -16670,7 +16910,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -16710,7 +16950,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -16724,7 +16964,7 @@ Type *string
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -16738,7 +16978,7 @@ Format *string
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
 
 ---
 
@@ -16752,7 +16992,7 @@ Precision *f64
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
 
 ---
 
@@ -16788,7 +17028,7 @@ Direction *string
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
 
 ---
 
@@ -16802,7 +17042,7 @@ Name *string
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -16838,7 +17078,7 @@ Query *string
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -16854,7 +17094,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
 
 ---
 
@@ -16875,7 +17115,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.nullValue">NullValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
 
 ---
@@ -16888,7 +17128,7 @@ NullValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
 
 ---
 
@@ -16902,7 +17142,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -16938,7 +17178,7 @@ NullValue *string
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
 
 ---
 
@@ -16952,7 +17192,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -16974,7 +17214,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/onedashboard
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.seriesOverrides">SeriesOverrides</a></code> | <code>interface{}</code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.unit">Unit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
 
 ---
 
@@ -16988,7 +17228,7 @@ SeriesOverrides interface{}
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
 
 ---
 
@@ -17000,7 +17240,7 @@ Unit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
 
 ---
 
@@ -17036,7 +17276,7 @@ SeriesName *string
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
 
 ---
 
@@ -17050,7 +17290,7 @@ Unit *string
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
 
 ---
 
@@ -17100,7 +17340,7 @@ Name *string
 
 The variable identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
 
 ---
 
@@ -17114,7 +17354,7 @@ ReplacementStrategy *string
 
 Indicates the strategy to apply when replacing a variable in a NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#replacement_strategy OneDashboard#replacement_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#replacement_strategy OneDashboard#replacement_strategy}
 
 ---
 
@@ -17128,7 +17368,7 @@ Title *string
 
 Human-friendly display string for this variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -17142,7 +17382,7 @@ Type *string
 
 Specifies the data type of the variable and where its possible values may come from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
 
 ---
 
@@ -17156,7 +17396,7 @@ DefaultValues *[]*string
 
 Default values for this variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#default_values OneDashboard#default_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#default_values OneDashboard#default_values}
 
 ---
 
@@ -17170,7 +17410,7 @@ IsMultiSelection interface{}
 
 Indicates whether this variable supports multiple selection or not. Only applies to variables of type NRQL or ENUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#is_multi_selection OneDashboard#is_multi_selection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_multi_selection OneDashboard#is_multi_selection}
 
 ---
 
@@ -17184,7 +17424,7 @@ Item interface{}
 
 item block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#item OneDashboard#item}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#item OneDashboard#item}
 
 ---
 
@@ -17198,7 +17438,7 @@ NrqlQuery OneDashboardVariableNrqlQuery
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
 
 ---
 
@@ -17212,7 +17452,7 @@ Options interface{}
 
 options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#options OneDashboard#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#options OneDashboard#options}
 
 ---
 
@@ -17248,7 +17488,7 @@ Value *string
 
 A possible variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#value OneDashboard#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value OneDashboard#value}
 
 ---
 
@@ -17262,7 +17502,7 @@ Title *string
 
 A human-friendly display string for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
 
 ---
 
@@ -17298,7 +17538,7 @@ Query *string
 
 NRQL formatted query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
 
 ---
 
@@ -17312,7 +17552,7 @@ AccountIds *[]*f64
 
 New Relic account ID(s) to issue the query against. Defaults to the account ID specified in the provider configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#account_ids OneDashboard#account_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_ids OneDashboard#account_ids}
 
 ---
 
@@ -17354,7 +17594,7 @@ Only applies to variables of type NRQL.
 
 With this turned on, query condition defined with the variable will not be included in the query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#excluded OneDashboard#excluded}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#excluded OneDashboard#excluded}
 
 ---
 
@@ -17368,7 +17608,7 @@ HiddenOnVariablesBar interface{}
 
 When set to true, the variable will be hidden from the variables bar on the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#hidden_on_variables_bar OneDashboard#hidden_on_variables_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_on_variables_bar OneDashboard#hidden_on_variables_bar}
 
 ---
 
@@ -17384,7 +17624,7 @@ Only applies to variables of type NRQL.
 
 With this turned on, the time range for the NRQL query will override the time picker on dashboards and other pages. Turn this off to use the time picker as normal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
 
 ---
 
@@ -17398,7 +17638,7 @@ ShowApplyAction interface{}
 
 Show apply button when multi-selecting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/one_dashboard#show_apply_action OneDashboard#show_apply_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#show_apply_action OneDashboard#show_apply_action}
 
 ---
 
@@ -24753,6 +24993,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -25113,6 +25354,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.resetLink"></a>
 
 ```go
@@ -25198,6 +25445,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaInitialSorting">OneDashboardPageWidgetAreaInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -25216,6 +25464,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -25491,6 +25740,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.linkInput"></a>
 
 ```go
@@ -25668,6 +25927,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -32393,6 +32662,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLinkedEntityGuids">ResetLinkedEntityGuids</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
@@ -32716,6 +32986,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.resetLink"></a>
 
 ```go
@@ -32792,6 +33068,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarInitialSorting">OneDashboardPageWidgetBarInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.linkedEntityGuidsInput">LinkedEntityGuidsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -32810,6 +33087,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
@@ -33056,6 +33334,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkedEntityGuidsInput`<sup>Optional</sup> <a name="LinkedEntityGuidsInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.linkedEntityGuidsInput"></a>
 
 ```go
@@ -33233,6 +33521,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -40277,6 +40575,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -40618,6 +40917,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.resetLink"></a>
 
 ```go
@@ -40696,6 +41001,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardInitialSorting">OneDashboardPageWidgetBillboardInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -40714,6 +41020,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -40980,6 +41287,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.linkInput"></a>
 
 ```go
@@ -41157,6 +41474,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -46364,6 +46691,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -46662,6 +46990,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.resetLink"></a>
 
 ```go
@@ -46729,6 +47063,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletInitialSorting">OneDashboardPageWidgetBulletInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.limitInput">LimitInput</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -46746,6 +47081,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.limit">Limit</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
@@ -46962,6 +47298,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.limitInput"></a>
 
 ```go
@@ -47129,6 +47475,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -52336,6 +52692,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -52634,6 +52991,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.resetLink"></a>
 
 ```go
@@ -52701,6 +53064,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelInitialSorting">OneDashboardPageWidgetFunnelInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -52717,6 +53081,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -52932,6 +53297,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.linkInput"></a>
 
 ```go
@@ -53089,6 +53464,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -58287,6 +58672,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLinkedEntityGuids">ResetLinkedEntityGuids</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
@@ -58592,6 +58978,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.resetLink"></a>
 
 ```go
@@ -58666,6 +59058,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapInitialSorting">OneDashboardPageWidgetHeatmapInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.linkedEntityGuidsInput">LinkedEntityGuidsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -58684,6 +59077,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
@@ -58910,6 +59304,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkedEntityGuidsInput`<sup>Optional</sup> <a name="LinkedEntityGuidsInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.linkedEntityGuidsInput"></a>
 
 ```go
@@ -59087,6 +59491,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -64294,6 +64708,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -64592,6 +65007,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.resetLink"></a>
 
 ```go
@@ -64659,6 +65080,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramInitialSorting">OneDashboardPageWidgetHistogramInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -64675,6 +65097,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -64890,6 +65313,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.linkInput"></a>
 
 ```go
@@ -65047,6 +65480,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -70244,6 +70687,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -70542,6 +70986,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.resetLink"></a>
 
 ```go
@@ -70609,6 +71059,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonInitialSorting">OneDashboardPageWidgetJsonInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -70625,6 +71076,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -70840,6 +71292,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.linkInput"></a>
 
 ```go
@@ -70997,6 +71459,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -79137,6 +79609,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetIsLabelVisible">ResetIsLabelVisible</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -79531,6 +80004,12 @@ func ResetIsLabelVisible()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.resetLink"></a>
 
 ```go
@@ -79643,6 +80122,7 @@ func ResetYAxisRight()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineInitialSorting">OneDashboardPageWidgetLineInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.isLabelVisibleInput">IsLabelVisibleInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -79666,6 +80146,7 @@ func ResetYAxisRight()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.isLabelVisible">IsLabelVisible</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -79973,6 +80454,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.linkInput"></a>
 
 ```go
@@ -80200,6 +80691,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -87401,6 +87902,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -87699,6 +88201,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.resetLink"></a>
 
 ```go
@@ -87766,6 +88274,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableInitialSorting">OneDashboardPageWidgetLogTableInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -87782,6 +88291,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -87997,6 +88507,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.linkInput"></a>
 
 ```go
@@ -88154,6 +88674,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -92872,6 +93402,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -93158,6 +93689,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.resetLink"></a>
 
 ```go
@@ -93224,6 +93761,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownInitialSorting">OneDashboardPageWidgetMarkdownInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.refreshRateInput">RefreshRateInput</a></code> | <code>*string</code> | *No description.* |
@@ -93240,6 +93778,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -93446,6 +93985,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.linkInput"></a>
 
 ```go
@@ -93603,6 +94152,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -99291,6 +99850,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLinkedEntityGuids">ResetLinkedEntityGuids</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
@@ -99614,6 +100174,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.resetLink"></a>
 
 ```go
@@ -99690,6 +100256,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieInitialSorting">OneDashboardPageWidgetPieInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.linkedEntityGuidsInput">LinkedEntityGuidsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -99708,6 +100275,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
@@ -99954,6 +100522,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkedEntityGuidsInput`<sup>Optional</sup> <a name="LinkedEntityGuidsInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.linkedEntityGuidsInput"></a>
 
 ```go
@@ -100131,6 +100709,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -106569,6 +107157,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -106929,6 +107518,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.resetLink"></a>
 
 ```go
@@ -107014,6 +107609,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarInitialSorting">OneDashboardPageWidgetStackedBarInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -107032,6 +107628,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -107307,6 +107904,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.linkInput"></a>
 
 ```go
@@ -107484,6 +108091,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -114181,6 +114798,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLinkedEntityGuids">ResetLinkedEntityGuids</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
@@ -114517,6 +115135,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.resetLink"></a>
 
 ```go
@@ -114600,6 +115224,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableInitialSorting">OneDashboardPageWidgetTableInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.linkedEntityGuidsInput">LinkedEntityGuidsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -114619,6 +115244,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.linkedEntityGuids">LinkedEntityGuids</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
@@ -114875,6 +115501,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkedEntityGuidsInput`<sup>Optional</sup> <a name="LinkedEntityGuidsInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.linkedEntityGuidsInput"></a>
 
 ```go
@@ -115062,6 +115698,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -120248,6 +120894,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetIgnoreTimeRange">ResetIgnoreTimeRange</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetInitialSorting">ResetInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetLegendEnabled">ResetLegendEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetLegendPosition">ResetLegendPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetLink">ResetLink</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetNullValues">ResetNullValues</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetRefreshRate">ResetRefreshRate</a></code> | *No description.* |
@@ -120528,6 +121175,12 @@ func ResetInitialSorting()
 func ResetLegendEnabled()
 ```
 
+##### `ResetLegendPosition` <a name="ResetLegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetLegendPosition"></a>
+
+```go
+func ResetLegendPosition()
+```
+
 ##### `ResetLink` <a name="ResetLink" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.resetLink"></a>
 
 ```go
@@ -120593,6 +121246,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.ignoreTimeRangeInput">IgnoreTimeRangeInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.initialSortingInput">InitialSortingInput</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapInitialSorting">OneDashboardPageWidgetTreemapInitialSorting</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendEnabledInput">LegendEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendPositionInput">LegendPositionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.linkInput">LinkInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.nrqlQueryInput">NrqlQueryInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.nullValuesInput">NullValuesInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -120609,6 +121263,7 @@ func ResetYAxisLeftMin()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.height">Height</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.ignoreTimeRange">IgnoreTimeRange</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendEnabled">LegendEnabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendPosition">LegendPosition</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.link">Link</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.refreshRate">RefreshRate</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.row">Row</a></code> | <code>*f64</code> | *No description.* |
@@ -120804,6 +121459,16 @@ func LegendEnabledInput() interface{}
 
 ---
 
+##### `LegendPositionInput`<sup>Optional</sup> <a name="LegendPositionInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendPositionInput"></a>
+
+```go
+func LegendPositionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `LinkInput`<sup>Optional</sup> <a name="LinkInput" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.linkInput"></a>
 
 ```go
@@ -120961,6 +121626,16 @@ func LegendEnabled() interface{}
 ```
 
 - *Type:* interface{}
+
+---
+
+##### `LegendPosition`<sup>Required</sup> <a name="LegendPosition" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.property.legendPosition"></a>
+
+```go
+func LegendPosition() *string
+```
+
+- *Type:* *string
 
 ---
 

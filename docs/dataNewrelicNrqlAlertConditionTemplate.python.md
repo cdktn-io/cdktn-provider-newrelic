@@ -4,7 +4,7 @@
 
 ### DataNewrelicNrqlAlertConditionTemplate <a name="DataNewrelicNrqlAlertConditionTemplate" id="@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template}.
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer"></a>
 
@@ -46,7 +46,7 @@ dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate(
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer.parameter.key">key</a></code> | <code>str</code> | The template's key, unique within the standard, e.g. `infrastructure_agent`. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer.parameter.standardKey">standard_key</a></code> | <code>str</code> | The standard's key, unique within the entity type, e.g. `cpu_usage`. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer.parameter.accountId">account_id</a></code> | <code>typing.Union[int, float]</code> | The New Relic account ID to read the standard in. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplate.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}. |
 
 ---
 
@@ -116,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The domain of the entities the standard applies to, e.g. `INFRA`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
 
 ---
 
@@ -126,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The type of the entities the standard applies to, e.g. `HOST`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
 
 ---
 
@@ -136,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The template's key, unique within the standard, e.g. `infrastructure_agent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
 
 ---
 
@@ -146,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The standard's key, unique within the entity type, e.g. `cpu_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
 
 ---
 
@@ -156,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The New Relic account ID to read the standard in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
 
 ---
 
@@ -164,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -564,7 +564,7 @@ The construct id used in the generated config for the DataNewrelicNrqlAlertCondi
 
 The id of the existing DataNewrelicNrqlAlertConditionTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -931,7 +931,7 @@ dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateCon
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateConfig.property.key">key</a></code> | <code>str</code> | The template's key, unique within the standard, e.g. `infrastructure_agent`. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateConfig.property.standardKey">standard_key</a></code> | <code>str</code> | The standard's key, unique within the entity type, e.g. `cpu_usage`. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateConfig.property.accountId">account_id</a></code> | <code>typing.Union[int, float]</code> | The New Relic account ID to read the standard in. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicNrqlAlertConditionTemplate.DataNewrelicNrqlAlertConditionTemplateConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}. |
 
 ---
 
@@ -1015,7 +1015,7 @@ entity_domain: str
 
 The domain of the entities the standard applies to, e.g. `INFRA`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
 
 ---
 
@@ -1029,7 +1029,7 @@ entity_type: str
 
 The type of the entities the standard applies to, e.g. `HOST`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
 
 ---
 
@@ -1043,7 +1043,7 @@ key: str
 
 The template's key, unique within the standard, e.g. `infrastructure_agent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
 
 ---
 
@@ -1057,7 +1057,7 @@ standard_key: str
 
 The standard's key, unique within the entity type, e.g. `cpu_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
 
 ---
 
@@ -1071,7 +1071,7 @@ account_id: typing.Union[int, float]
 
 The New Relic account ID to read the standard in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
 
 ---
 
@@ -1083,7 +1083,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
