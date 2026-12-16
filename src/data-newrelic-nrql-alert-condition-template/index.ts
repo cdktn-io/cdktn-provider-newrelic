@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template
+// https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,23 +15,23 @@ export interface DataNewrelicNrqlAlertConditionTemplateConfig extends cdktn.Terr
   /**
   * The New Relic account ID to read the standard in.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#account_id DataNewrelicNrqlAlertConditionTemplate#account_id}
   */
   readonly accountId?: number;
   /**
   * The domain of the entities the standard applies to, e.g. `INFRA`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_domain DataNewrelicNrqlAlertConditionTemplate#entity_domain}
   */
   readonly entityDomain: string;
   /**
   * The type of the entities the standard applies to, e.g. `HOST`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#entity_type DataNewrelicNrqlAlertConditionTemplate#entity_type}
   */
   readonly entityType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#id DataNewrelicNrqlAlertConditionTemplate#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,19 +40,19 @@ export interface DataNewrelicNrqlAlertConditionTemplateConfig extends cdktn.Terr
   /**
   * The template's key, unique within the standard, e.g. `infrastructure_agent`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#key DataNewrelicNrqlAlertConditionTemplate#key}
   */
   readonly key: string;
   /**
   * The standard's key, unique within the entity type, e.g. `cpu_usage`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#standard_key DataNewrelicNrqlAlertConditionTemplate#standard_key}
   */
   readonly standardKey: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template}
+* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template}
 */
 export class DataNewrelicNrqlAlertConditionTemplate extends cdktn.TerraformDataSource {
 
@@ -68,7 +68,7 @@ export class DataNewrelicNrqlAlertConditionTemplate extends cdktn.TerraformDataS
   * Generates CDKTN code for importing a DataNewrelicNrqlAlertConditionTemplate resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataNewrelicNrqlAlertConditionTemplate to import
-  * @param importFromId The id of the existing DataNewrelicNrqlAlertConditionTemplate that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataNewrelicNrqlAlertConditionTemplate that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataNewrelicNrqlAlertConditionTemplate to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -80,7 +80,7 @@ export class DataNewrelicNrqlAlertConditionTemplate extends cdktn.TerraformDataS
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/nrql_alert_condition_template newrelic_nrql_alert_condition_template} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -91,7 +91,7 @@ export class DataNewrelicNrqlAlertConditionTemplate extends cdktn.TerraformDataS
       terraformResourceType: 'newrelic_nrql_alert_condition_template',
       terraformGeneratorMetadata: {
         providerName: 'newrelic',
-        providerVersion: '3.104.0',
+        providerVersion: '3.104.2',
         providerVersionConstraint: '~> 3.7'
       },
       provider: config.provider,

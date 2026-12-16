@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload
+// https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,23 +15,23 @@ export interface WorkloadConfig extends cdktn.TerraformMetaArguments {
   /**
   * The New Relic account ID where you want to create the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#account_id Workload#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#account_id Workload#account_id}
   */
   readonly accountId?: number;
   /**
   * Relevant information about the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#description Workload#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#description Workload#description}
   */
   readonly description?: string;
   /**
   * A list of entity GUIDs manually assigned to this workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#entity_guids Workload#entity_guids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#entity_guids Workload#entity_guids}
   */
   readonly entityGuids?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#id Workload#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#id Workload#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,43 +40,49 @@ export interface WorkloadConfig extends cdktn.TerraformMetaArguments {
   /**
   * The workload's name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#name Workload#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#name Workload#name}
   */
   readonly name: string;
   /**
   * A list of account IDs that will be used to get entities from.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#scope_account_ids Workload#scope_account_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#scope_account_ids Workload#scope_account_ids}
   */
   readonly scopeAccountIds?: number[];
   /**
   * dynamic_flows block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#dynamic_flows Workload#dynamic_flows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#dynamic_flows Workload#dynamic_flows}
   */
   readonly dynamicFlows?: WorkloadDynamicFlows[] | cdktn.IResolvable;
   /**
   * entity_search_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#entity_search_query Workload#entity_search_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#entity_search_query Workload#entity_search_query}
   */
   readonly entitySearchQuery?: WorkloadEntitySearchQuery[] | cdktn.IResolvable;
   /**
+  * resources block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#resources Workload#resources}
+  */
+  readonly resources?: WorkloadResources[] | cdktn.IResolvable;
+  /**
   * status_config_alert_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#status_config_alert_policy Workload#status_config_alert_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#status_config_alert_policy Workload#status_config_alert_policy}
   */
   readonly statusConfigAlertPolicy?: WorkloadStatusConfigAlertPolicy;
   /**
   * status_config_automatic block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#status_config_automatic Workload#status_config_automatic}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#status_config_automatic Workload#status_config_automatic}
   */
   readonly statusConfigAutomatic?: WorkloadStatusConfigAutomatic;
   /**
   * status_config_static block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#status_config_static Workload#status_config_static}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#status_config_static Workload#status_config_static}
   */
   readonly statusConfigStatic?: WorkloadStatusConfigStatic;
 }
@@ -84,13 +90,13 @@ export interface WorkloadDynamicFlows {
   /**
   * The unique entity identifier of the dynamic flow entry.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#entity_guid Workload#entity_guid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#entity_guid Workload#entity_guid}
   */
   readonly entityGuid: string;
   /**
   * The transaction name associated with the dynamic flow entry.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#transaction_name Workload#transaction_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#transaction_name Workload#transaction_name}
   */
   readonly transactionName: string;
 }
@@ -231,7 +237,7 @@ export interface WorkloadEntitySearchQuery {
   /**
   * A valid entity search query; empty, and null values are considered invalid.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#query Workload#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#query Workload#query}
   */
   readonly query: string;
 }
@@ -342,11 +348,201 @@ export class WorkloadEntitySearchQueryList extends cdktn.ComplexList {
     return new WorkloadEntitySearchQueryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface WorkloadResources {
+  /**
+  * The link that the resource points to
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#link Workload#link}
+  */
+  readonly link: string;
+  /**
+  * The text contains information about the resource.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#text Workload#text}
+  */
+  readonly text?: string;
+  /**
+  * The type of a resource represents the kind of information it holds
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#type Workload#type}
+  */
+  readonly type?: string;
+}
+
+export function workloadResourcesToTerraform(struct?: WorkloadResources | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    link: cdktn.stringToTerraform(struct!.link),
+    text: cdktn.stringToTerraform(struct!.text),
+    type: cdktn.stringToTerraform(struct!.type),
+  }
+}
+
+
+export function workloadResourcesToHclTerraform(struct?: WorkloadResources | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    link: {
+      value: cdktn.stringToHclTerraform(struct!.link),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    text: {
+      value: cdktn.stringToHclTerraform(struct!.text),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    type: {
+      value: cdktn.stringToHclTerraform(struct!.type),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class WorkloadResourcesOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): WorkloadResources | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._link !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.link = this._link;
+    }
+    if (this._text !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.text = this._text;
+    }
+    if (this._type !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.type = this._type;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: WorkloadResources | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._link = undefined;
+      this._text = undefined;
+      this._type = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._link = value.link;
+      this._text = value.text;
+      this._type = value.type;
+    }
+  }
+
+  // id - computed: true, optional: false, required: false
+  public get id() {
+    return this.getNumberAttribute('id');
+  }
+
+  // link - computed: false, optional: false, required: true
+  private _link?: string; 
+  public get link() {
+    return this.getStringAttribute('link');
+  }
+  public set link(value: string) {
+    this._link = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get linkInput() {
+    return this._link;
+  }
+
+  // text - computed: false, optional: true, required: false
+  private _text?: string; 
+  public get text() {
+    return this.getStringAttribute('text');
+  }
+  public set text(value: string) {
+    this._text = value;
+  }
+  public resetText() {
+    this._text = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get textInput() {
+    return this._text;
+  }
+
+  // type - computed: false, optional: true, required: false
+  private _type?: string; 
+  public get type() {
+    return this.getStringAttribute('type');
+  }
+  public set type(value: string) {
+    this._type = value;
+  }
+  public resetType() {
+    this._type = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get typeInput() {
+    return this._type;
+  }
+}
+
+export class WorkloadResourcesList extends cdktn.ComplexList {
+  public internalValue? : WorkloadResources[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): WorkloadResourcesOutputReference {
+    return new WorkloadResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface WorkloadStatusConfigAlertPolicy {
   /**
   * Whether the alert policy status configuration is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#enabled Workload#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#enabled Workload#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -429,25 +625,25 @@ export interface WorkloadStatusConfigAutomaticRemainingEntitiesRuleRemainingEnti
   /**
   * The grouping to be applied to the remaining entities.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#group_by Workload#group_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#group_by Workload#group_by}
   */
   readonly groupBy: string;
   /**
   * The rollup strategy that is applied to a group of entities.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#strategy Workload#strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#strategy Workload#strategy}
   */
   readonly strategy: string;
   /**
   * Type of threshold defined for the rule. This is an optional field that only applies when strategy is WORST_STATUS_WINS. Use a threshold to roll up the worst status only after a certain amount of entities are not operational.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#threshold_type Workload#threshold_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#threshold_type Workload#threshold_type}
   */
   readonly thresholdType?: string;
   /**
   * Threshold value defined for the rule. This optional field is used in combination with thresholdType. If the threshold type is null, the threshold value will be ignored.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#threshold_value Workload#threshold_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#threshold_value Workload#threshold_value}
   */
   readonly thresholdValue?: number;
 }
@@ -614,7 +810,7 @@ export interface WorkloadStatusConfigAutomaticRemainingEntitiesRule {
   /**
   * remaining_entities_rule_rollup block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#remaining_entities_rule_rollup Workload#remaining_entities_rule_rollup}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#remaining_entities_rule_rollup Workload#remaining_entities_rule_rollup}
   */
   readonly remainingEntitiesRuleRollup: WorkloadStatusConfigAutomaticRemainingEntitiesRuleRemainingEntitiesRuleRollup;
 }
@@ -697,7 +893,7 @@ export interface WorkloadStatusConfigAutomaticRuleNrqlQuery {
   /**
   * The entity search query that is used to perform the search of a group of entities.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#query Workload#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#query Workload#query}
   */
   readonly query: string;
 }
@@ -812,19 +1008,19 @@ export interface WorkloadStatusConfigAutomaticRuleRollup {
   /**
   * The rollup strategy that is applied to a group of entities.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#strategy Workload#strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#strategy Workload#strategy}
   */
   readonly strategy: string;
   /**
   * Type of threshold defined for the rule. This is an optional field that only applies when strategy is WORST_STATUS_WINS. Use a threshold to roll up the worst status only after a certain amount of entities are not operational.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#threshold_type Workload#threshold_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#threshold_type Workload#threshold_type}
   */
   readonly thresholdType?: string;
   /**
   * Threshold value defined for the rule. This optional field is used in combination with thresholdType. If the threshold type is null, the threshold value will be ignored.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#threshold_value Workload#threshold_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#threshold_value Workload#threshold_value}
   */
   readonly thresholdValue?: number;
 }
@@ -965,19 +1161,19 @@ export interface WorkloadStatusConfigAutomaticRule {
   /**
   * A list of entity GUIDs composing the rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#entity_guids Workload#entity_guids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#entity_guids Workload#entity_guids}
   */
   readonly entityGuids?: string[];
   /**
   * nrql_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#nrql_query Workload#nrql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#nrql_query Workload#nrql_query}
   */
   readonly nrqlQuery?: WorkloadStatusConfigAutomaticRuleNrqlQuery[] | cdktn.IResolvable;
   /**
   * rollup block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#rollup Workload#rollup}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#rollup Workload#rollup}
   */
   readonly rollup: WorkloadStatusConfigAutomaticRuleRollup;
 }
@@ -1150,19 +1346,19 @@ export interface WorkloadStatusConfigAutomatic {
   /**
   * Whether the automatic status configuration is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#enabled Workload#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#enabled Workload#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
   * remaining_entities_rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#remaining_entities_rule Workload#remaining_entities_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#remaining_entities_rule Workload#remaining_entities_rule}
   */
   readonly remainingEntitiesRule?: WorkloadStatusConfigAutomaticRemainingEntitiesRule;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#rule Workload#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#rule Workload#rule}
   */
   readonly rule?: WorkloadStatusConfigAutomaticRule[] | cdktn.IResolvable;
 }
@@ -1303,25 +1499,25 @@ export interface WorkloadStatusConfigStatic {
   /**
   * A description that provides additional details about the status of the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#description Workload#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#description Workload#description}
   */
   readonly description?: string;
   /**
   * Whether the static status configuration is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#enabled Workload#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#enabled Workload#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
   * The status of the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#status Workload#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#status Workload#status}
   */
   readonly status: string;
   /**
   * A short description of the status of the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#summary Workload#summary}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#summary Workload#summary}
   */
   readonly summary?: string;
 }
@@ -1486,7 +1682,7 @@ export class WorkloadStatusConfigStaticOutputReference extends cdktn.ComplexObje
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload newrelic_workload}
+* Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload newrelic_workload}
 */
 export class Workload extends cdktn.TerraformResource {
 
@@ -1502,7 +1698,7 @@ export class Workload extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Workload resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Workload to import
-  * @param importFromId The id of the existing Workload that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Workload that should be imported. Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Workload to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1514,7 +1710,7 @@ export class Workload extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.0/docs/resources/workload newrelic_workload} Resource
+  * Create a new {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workload newrelic_workload} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1525,7 +1721,7 @@ export class Workload extends cdktn.TerraformResource {
       terraformResourceType: 'newrelic_workload',
       terraformGeneratorMetadata: {
         providerName: 'newrelic',
-        providerVersion: '3.104.0',
+        providerVersion: '3.104.2',
         providerVersionConstraint: '~> 3.7'
       },
       provider: config.provider,
@@ -1544,6 +1740,7 @@ export class Workload extends cdktn.TerraformResource {
     this._scopeAccountIds = config.scopeAccountIds;
     this._dynamicFlows.internalValue = config.dynamicFlows;
     this._entitySearchQuery.internalValue = config.entitySearchQuery;
+    this._resources.internalValue = config.resources;
     this._statusConfigAlertPolicy.internalValue = config.statusConfigAlertPolicy;
     this._statusConfigAutomatic.internalValue = config.statusConfigAutomatic;
     this._statusConfigStatic.internalValue = config.statusConfigStatic;
@@ -1698,6 +1895,22 @@ export class Workload extends cdktn.TerraformResource {
     return this._entitySearchQuery.internalValue;
   }
 
+  // resources - computed: false, optional: true, required: false
+  private _resources = new WorkloadResourcesList(this, "resources", true);
+  public get resources() {
+    return this._resources;
+  }
+  public putResources(value: WorkloadResources[] | cdktn.IResolvable) {
+    this._resources.internalValue = value;
+  }
+  public resetResources() {
+    this._resources.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get resourcesInput() {
+    return this._resources.internalValue;
+  }
+
   // status_config_alert_policy - computed: false, optional: true, required: false
   private _statusConfigAlertPolicy = new WorkloadStatusConfigAlertPolicyOutputReference(this, "status_config_alert_policy");
   public get statusConfigAlertPolicy() {
@@ -1760,6 +1973,7 @@ export class Workload extends cdktn.TerraformResource {
       scope_account_ids: cdktn.listMapper(cdktn.numberToTerraform, false)(this._scopeAccountIds),
       dynamic_flows: cdktn.listMapper(workloadDynamicFlowsToTerraform, true)(this._dynamicFlows.internalValue),
       entity_search_query: cdktn.listMapper(workloadEntitySearchQueryToTerraform, true)(this._entitySearchQuery.internalValue),
+      resources: cdktn.listMapper(workloadResourcesToTerraform, true)(this._resources.internalValue),
       status_config_alert_policy: workloadStatusConfigAlertPolicyToTerraform(this._statusConfigAlertPolicy.internalValue),
       status_config_automatic: workloadStatusConfigAutomaticToTerraform(this._statusConfigAutomatic.internalValue),
       status_config_static: workloadStatusConfigStaticToTerraform(this._statusConfigStatic.internalValue),
@@ -1815,6 +2029,12 @@ export class Workload extends cdktn.TerraformResource {
         isBlock: true,
         type: "set",
         storageClassType: "WorkloadEntitySearchQueryList",
+      },
+      resources: {
+        value: cdktn.listMapperHcl(workloadResourcesToHclTerraform, true)(this._resources.internalValue),
+        isBlock: true,
+        type: "set",
+        storageClassType: "WorkloadResourcesList",
       },
       status_config_alert_policy: {
         value: workloadStatusConfigAlertPolicyToHclTerraform(this._statusConfigAlertPolicy.internalValue),
