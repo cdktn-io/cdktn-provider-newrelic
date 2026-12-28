@@ -4,7 +4,9 @@
 
 ### TeamsOrganizationSettings <a name="TeamsOrganizationSettings" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings newrelic_teams_organization_settings}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings | newrelic_teams_organization_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettings.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the TeamsOrganizationSettings 
 
 The id of the existing TeamsOrganizationSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -957,7 +959,7 @@ new TeamsOrganizationSettingsConfig {
 | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.discoveryEnabled">DiscoveryEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether tag-based entity discovery is enabled. When true, entities with a matching tag are automatically assigned to teams. |
 | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.discoveryTagKeys">DiscoveryTagKeys</a></code> | <code>string[]</code> | Tag keys used for entity discovery (e.g. ["team"]). Entities with these tags are auto-assigned to the team whose name or alias matches the tag value. Must contain at least one key when declared. |
 | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.hierarchyLevels">HierarchyLevels</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsHierarchyLevels">TeamsOrganizationSettingsHierarchyLevels</a>[]</code> | hierarchy_levels block. |
-| <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id TeamsOrganizationSettings#id}. |
+| <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id \| TeamsOrganizationSettings#id}. |
 | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.syncGroupRules">SyncGroupRules</a></code> | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRules">TeamsOrganizationSettingsSyncGroupRules</a></code> | sync_group_rules block. |
 | <code><a href="#@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsConfig.property.syncGroupsEnabled">SyncGroupsEnabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether automatic team creation from IdP groups is enabled. |
 
@@ -1043,7 +1045,7 @@ public bool|IResolvable DiscoveryEnabled { get; set; }
 
 Whether tag-based entity discovery is enabled. When true, entities with a matching tag are automatically assigned to teams.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#discovery_enabled TeamsOrganizationSettings#discovery_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#discovery_enabled | TeamsOrganizationSettings#discovery_enabled}
 
 ---
 
@@ -1057,7 +1059,7 @@ public string[] DiscoveryTagKeys { get; set; }
 
 Tag keys used for entity discovery (e.g. ["team"]). Entities with these tags are auto-assigned to the team whose name or alias matches the tag value. Must contain at least one key when declared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#discovery_tag_keys TeamsOrganizationSettings#discovery_tag_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#discovery_tag_keys | TeamsOrganizationSettings#discovery_tag_keys}
 
 ---
 
@@ -1071,7 +1073,7 @@ public IResolvable|TeamsOrganizationSettingsHierarchyLevels[] HierarchyLevels { 
 
 hierarchy_levels block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#hierarchy_levels TeamsOrganizationSettings#hierarchy_levels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#hierarchy_levels | TeamsOrganizationSettings#hierarchy_levels}
 
 ---
 
@@ -1083,7 +1085,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id TeamsOrganizationSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id | TeamsOrganizationSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1100,7 +1102,7 @@ public TeamsOrganizationSettingsSyncGroupRules SyncGroupRules { get; set; }
 
 sync_group_rules block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#sync_group_rules TeamsOrganizationSettings#sync_group_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#sync_group_rules | TeamsOrganizationSettings#sync_group_rules}
 
 ---
 
@@ -1114,7 +1116,7 @@ public bool|IResolvable SyncGroupsEnabled { get; set; }
 
 Whether automatic team creation from IdP groups is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#sync_groups_enabled TeamsOrganizationSettings#sync_groups_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#sync_groups_enabled | TeamsOrganizationSettings#sync_groups_enabled}
 
 ---
 
@@ -1150,7 +1152,7 @@ public string Id { get; set; }
 
 GUID of the hierarchy level entity. Obtain from the newrelic_teams_hierarchy_levels data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id TeamsOrganizationSettings#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#id | TeamsOrganizationSettings#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1167,7 +1169,7 @@ public string Name { get; set; }
 
 Display name of this hierarchy level (e.g. 'Division', 'Squad'). Renaming here updates the entity in the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#name TeamsOrganizationSettings#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#name | TeamsOrganizationSettings#name}
 
 ---
 
@@ -1201,7 +1203,7 @@ public IResolvable|TeamsOrganizationSettingsSyncGroupRulesConditions[] Condition
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#conditions TeamsOrganizationSettings#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#conditions | TeamsOrganizationSettings#conditions}
 
 ---
 
@@ -1237,7 +1239,7 @@ public string Type { get; set; }
 
 Match type: STARTS_WITH, ENDS_WITH, or CONTAINS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#type TeamsOrganizationSettings#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#type | TeamsOrganizationSettings#type}
 
 ---
 
@@ -1251,13 +1253,15 @@ public string Value { get; set; }
 
 The string to match against the group name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#value TeamsOrganizationSettings#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/teams_organization_settings#value | TeamsOrganizationSettings#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TeamsOrganizationSettingsHierarchyLevelsList <a name="TeamsOrganizationSettingsHierarchyLevelsList" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsHierarchyLevelsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsHierarchyLevelsList.Initializer"></a>
 
@@ -1418,6 +1422,8 @@ public IResolvable|TeamsOrganizationSettingsHierarchyLevels[] InternalValue { ge
 
 
 ### TeamsOrganizationSettingsHierarchyLevelsOutputReference <a name="TeamsOrganizationSettingsHierarchyLevelsOutputReference" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsHierarchyLevelsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsHierarchyLevelsOutputReference.Initializer"></a>
 
@@ -1730,6 +1736,8 @@ public IResolvable|TeamsOrganizationSettingsHierarchyLevels InternalValue { get;
 
 ### TeamsOrganizationSettingsSyncGroupRulesConditionsList <a name="TeamsOrganizationSettingsSyncGroupRulesConditionsList" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesConditionsList.Initializer"></a>
 
 ```csharp
@@ -1889,6 +1897,8 @@ public IResolvable|TeamsOrganizationSettingsSyncGroupRulesConditions[] InternalV
 
 
 ### TeamsOrganizationSettingsSyncGroupRulesConditionsOutputReference <a name="TeamsOrganizationSettingsSyncGroupRulesConditionsOutputReference" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesConditionsOutputReference.Initializer"></a>
 
@@ -2200,6 +2210,8 @@ public IResolvable|TeamsOrganizationSettingsSyncGroupRulesConditions InternalVal
 
 
 ### TeamsOrganizationSettingsSyncGroupRulesOutputReference <a name="TeamsOrganizationSettingsSyncGroupRulesOutputReference" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.teamsOrganizationSettings.TeamsOrganizationSettingsSyncGroupRulesOutputReference.Initializer"></a>
 

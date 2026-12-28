@@ -4,7 +4,9 @@
 
 ### AlertCondition <a name="AlertCondition" id="@cdktn/provider-newrelic.alertCondition.AlertCondition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition newrelic_alert_condition}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition | newrelic_alert_condition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.alertCondition.AlertCondition.Initializer"></a>
 
@@ -593,7 +595,7 @@ The construct id used in the generated config for the AlertCondition to import.
 
 The id of the existing AlertCondition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1159,7 +1161,7 @@ new AlertConditionConfig {
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.conditionScope">ConditionScope</a></code> | <code>string</code> | One of (application, instance). |
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether the condition is enabled. |
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.gcMetric">GcMetric</a></code> | <code>string</code> | A valid Garbage Collection metric e.g. GC/G1 Young Generation. This is required if you are using apm_jvm_metric with gc_cpu_time condition type. |
-| <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#id AlertCondition#id}. |
+| <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#id \| AlertCondition#id}. |
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.runbookUrl">RunbookUrl</a></code> | <code>string</code> | Runbook URL to display in notifications. |
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.userDefinedMetric">UserDefinedMetric</a></code> | <code>string</code> | A custom metric to be evaluated. |
 | <code><a href="#@cdktn/provider-newrelic.alertCondition.AlertConditionConfig.property.userDefinedValueFunction">UserDefinedValueFunction</a></code> | <code>string</code> | One of: (average, min, max, total, sample_size, percent, rate). |
@@ -1247,7 +1249,7 @@ public double[] Entities { get; set; }
 
 The instance IDs associated with this condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#entities AlertCondition#entities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#entities | AlertCondition#entities}
 
 ---
 
@@ -1261,7 +1263,7 @@ public string Metric { get; set; }
 
 The metric field accepts parameters based on the type set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#metric AlertCondition#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#metric | AlertCondition#metric}
 
 ---
 
@@ -1275,7 +1277,7 @@ public string Name { get; set; }
 
 The title of the condition. Must be between 1 and 128 characters, inclusive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#name AlertCondition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#name | AlertCondition#name}
 
 ---
 
@@ -1289,7 +1291,7 @@ public double PolicyId { get; set; }
 
 The ID of the policy where this condition should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#policy_id AlertCondition#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#policy_id | AlertCondition#policy_id}
 
 ---
 
@@ -1303,7 +1305,7 @@ public IResolvable|AlertConditionTerm[] Term { get; set; }
 
 term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#term AlertCondition#term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#term | AlertCondition#term}
 
 ---
 
@@ -1317,7 +1319,7 @@ public string Type { get; set; }
 
 The type of condition. One of: (servers_metric, apm_app_metric, apm_jvm_metric, apm_kt_metric, browser_metric, mobile_metric).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#type AlertCondition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#type | AlertCondition#type}
 
 ---
 
@@ -1333,7 +1335,7 @@ One of (application, instance).
 
 Choose application for most scenarios. If you are using the JVM plugin in New Relic, the instance setting allows your condition to trigger for specific app instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#condition_scope AlertCondition#condition_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#condition_scope | AlertCondition#condition_scope}
 
 ---
 
@@ -1347,7 +1349,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether the condition is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#enabled AlertCondition#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#enabled | AlertCondition#enabled}
 
 ---
 
@@ -1361,7 +1363,7 @@ public string GcMetric { get; set; }
 
 A valid Garbage Collection metric e.g. GC/G1 Young Generation. This is required if you are using apm_jvm_metric with gc_cpu_time condition type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#gc_metric AlertCondition#gc_metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#gc_metric | AlertCondition#gc_metric}
 
 ---
 
@@ -1373,7 +1375,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#id AlertCondition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#id | AlertCondition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1390,7 +1392,7 @@ public string RunbookUrl { get; set; }
 
 Runbook URL to display in notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#runbook_url AlertCondition#runbook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#runbook_url | AlertCondition#runbook_url}
 
 ---
 
@@ -1404,7 +1406,7 @@ public string UserDefinedMetric { get; set; }
 
 A custom metric to be evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#user_defined_metric AlertCondition#user_defined_metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#user_defined_metric | AlertCondition#user_defined_metric}
 
 ---
 
@@ -1418,7 +1420,7 @@ public string UserDefinedValueFunction { get; set; }
 
 One of: (average, min, max, total, sample_size, percent, rate).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#user_defined_value_function AlertCondition#user_defined_value_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#user_defined_value_function | AlertCondition#user_defined_value_function}
 
 ---
 
@@ -1434,7 +1436,7 @@ Automatically close instance-based incidents, including JVM health metric incide
 
 Must be between 1 and 720 hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#violation_close_timer AlertCondition#violation_close_timer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#violation_close_timer | AlertCondition#violation_close_timer}
 
 ---
 
@@ -1476,7 +1478,7 @@ public double Duration { get; set; }
 
 In minutes, must be in the range of 5 to 120, inclusive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#duration AlertCondition#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#duration | AlertCondition#duration}
 
 ---
 
@@ -1490,7 +1492,7 @@ public double Threshold { get; set; }
 
 Must be 0 or greater.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#threshold AlertCondition#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#threshold | AlertCondition#threshold}
 
 ---
 
@@ -1504,7 +1506,7 @@ public string TimeFunction { get; set; }
 
 One of (all, any).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#time_function AlertCondition#time_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#time_function | AlertCondition#time_function}
 
 ---
 
@@ -1518,7 +1520,7 @@ public string Operator { get; set; }
 
 One of (above, below, equal). Defaults to equal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#operator AlertCondition#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#operator | AlertCondition#operator}
 
 ---
 
@@ -1532,13 +1534,15 @@ public string Priority { get; set; }
 
 One of (critical, warning). Defaults to critical.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#priority AlertCondition#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_condition#priority | AlertCondition#priority}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AlertConditionTermList <a name="AlertConditionTermList" id="@cdktn/provider-newrelic.alertCondition.AlertConditionTermList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.alertCondition.AlertConditionTermList.Initializer"></a>
 
@@ -1699,6 +1703,8 @@ public IResolvable|AlertConditionTerm[] InternalValue { get; }
 
 
 ### AlertConditionTermOutputReference <a name="AlertConditionTermOutputReference" id="@cdktn/provider-newrelic.alertCondition.AlertConditionTermOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.alertCondition.AlertConditionTermOutputReference.Initializer"></a>
 

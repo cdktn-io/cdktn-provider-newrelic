@@ -4,7 +4,9 @@
 
 ### AlertPolicyChannel <a name="AlertPolicyChannel" id="@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel newrelic_alert_policy_channel}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel | newrelic_alert_policy_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannel.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the AlertPolicyChannel to impo
 
 The id of the existing AlertPolicyChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -900,7 +902,7 @@ new AlertPolicyChannelConfig {
 | <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.channelIds">ChannelIds</a></code> | <code>double[]</code> | Array of channel IDs to apply to the specified policy. |
 | <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.policyId">PolicyId</a></code> | <code>double</code> | The ID of the policy. |
 | <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.accountId">AccountId</a></code> | <code>double</code> | The New Relic account ID where you want to link the channel to. |
-| <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#id AlertPolicyChannel#id}. |
+| <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#id \| AlertPolicyChannel#id}. |
 | <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelTimeouts">AlertPolicyChannelTimeouts</a></code> | timeouts block. |
 
 ---
@@ -987,7 +989,7 @@ Array of channel IDs to apply to the specified policy.
 
 We recommended sorting channel IDs in ascending order to avoid drift your Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#channel_ids AlertPolicyChannel#channel_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#channel_ids | AlertPolicyChannel#channel_ids}
 
 ---
 
@@ -1001,7 +1003,7 @@ public double PolicyId { get; set; }
 
 The ID of the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#policy_id AlertPolicyChannel#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#policy_id | AlertPolicyChannel#policy_id}
 
 ---
 
@@ -1015,7 +1017,7 @@ public double AccountId { get; set; }
 
 The New Relic account ID where you want to link the channel to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#account_id AlertPolicyChannel#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#account_id | AlertPolicyChannel#account_id}
 
 ---
 
@@ -1027,7 +1029,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#id AlertPolicyChannel#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#id | AlertPolicyChannel#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1044,7 +1046,7 @@ public AlertPolicyChannelTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#timeouts AlertPolicyChannel#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#timeouts | AlertPolicyChannel#timeouts}
 
 ---
 
@@ -1064,7 +1066,7 @@ new AlertPolicyChannelTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#create AlertPolicyChannel#create}. |
+| <code><a href="#@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#create \| AlertPolicyChannel#create}. |
 
 ---
 
@@ -1076,13 +1078,15 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#create AlertPolicyChannel#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/alert_policy_channel#create | AlertPolicyChannel#create}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AlertPolicyChannelTimeoutsOutputReference <a name="AlertPolicyChannelTimeoutsOutputReference" id="@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.alertPolicyChannel.AlertPolicyChannelTimeoutsOutputReference.Initializer"></a>
 

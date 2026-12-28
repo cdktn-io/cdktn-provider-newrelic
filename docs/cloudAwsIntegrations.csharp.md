@@ -4,7 +4,9 @@
 
 ### CloudAwsIntegrations <a name="CloudAwsIntegrations" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations newrelic_cloud_aws_integrations}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations | newrelic_cloud_aws_integrations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrations.Initializer"></a>
 
@@ -1618,7 +1620,7 @@ The construct id used in the generated config for the CloudAwsIntegrations to im
 
 The id of the existing CloudAwsIntegrations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -3109,7 +3111,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3125,7 +3127,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -3141,7 +3143,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -3155,7 +3157,7 @@ public string[] LoadBalancerPrefixes { get; set; }
 
 Specify each name or prefix for the LBs that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#load_balancer_prefixes CloudAwsIntegrations#load_balancer_prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#load_balancer_prefixes | CloudAwsIntegrations#load_balancer_prefixes}
 
 ---
 
@@ -3169,7 +3171,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3183,7 +3185,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -3197,7 +3199,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -3239,7 +3241,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3253,7 +3255,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3269,7 +3271,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#stage_prefixes CloudAwsIntegrations#stage_prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#stage_prefixes | CloudAwsIntegrations#stage_prefixes}
 
 ---
 
@@ -3283,7 +3285,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -3297,7 +3299,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -3333,7 +3335,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3347,7 +3349,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3383,7 +3385,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3397,7 +3399,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3433,7 +3435,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3447,7 +3449,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3483,7 +3485,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3497,7 +3499,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds. Valid values are 28800 (8 hours), 43200 (12 hours) and 86400 (24 hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3533,7 +3535,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3547,7 +3549,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3583,7 +3585,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3597,7 +3599,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3633,7 +3635,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3647,7 +3649,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3683,7 +3685,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3697,7 +3699,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3733,7 +3735,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3747,7 +3749,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3783,7 +3785,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3797,7 +3799,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3833,7 +3835,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3847,7 +3849,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3883,7 +3885,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3897,7 +3899,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3933,7 +3935,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3947,7 +3949,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -3983,7 +3985,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -3997,7 +3999,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4033,7 +4035,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4047,7 +4049,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4083,7 +4085,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4097,7 +4099,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4133,7 +4135,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4147,7 +4149,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4183,7 +4185,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4197,7 +4199,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4233,7 +4235,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4247,7 +4249,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4283,7 +4285,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4297,7 +4299,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4333,7 +4335,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4347,7 +4349,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4381,7 +4383,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4425,7 +4427,7 @@ Specify if Lambdas@Edge should be monitored.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_lambdas_at_edge CloudAwsIntegrations#fetch_lambdas_at_edge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_lambdas_at_edge | CloudAwsIntegrations#fetch_lambdas_at_edge}
 
 ---
 
@@ -4441,7 +4443,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -4455,7 +4457,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4469,7 +4471,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -4483,7 +4485,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -4519,7 +4521,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -4533,7 +4535,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -4664,7 +4666,7 @@ new CloudAwsIntegrationsConfig {
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.emr">Emr</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEmr">CloudAwsIntegrationsEmr</a></code> | emr block. |
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.health">Health</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsHealth">CloudAwsIntegrationsHealth</a></code> | health block. |
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.iam">Iam</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIam">CloudAwsIntegrationsIam</a></code> | iam block. |
-| <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#id CloudAwsIntegrations#id}. |
+| <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#id \| CloudAwsIntegrations#id}. |
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.iot">Iot</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIot">CloudAwsIntegrationsIot</a></code> | iot block. |
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.kinesis">Kinesis</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesis">CloudAwsIntegrationsKinesis</a></code> | kinesis block. |
 | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsConfig.property.kinesisFirehose">KinesisFirehose</a></code> | <code><a href="#@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesisFirehose">CloudAwsIntegrationsKinesisFirehose</a></code> | kinesis_firehose block. |
@@ -4763,7 +4765,7 @@ public double LinkedAccountId { get; set; }
 
 The ID of the linked AWS account in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#linked_account_id CloudAwsIntegrations#linked_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#linked_account_id | CloudAwsIntegrations#linked_account_id}
 
 ---
 
@@ -4777,7 +4779,7 @@ public double AccountId { get; set; }
 
 The ID of the account in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#account_id CloudAwsIntegrations#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#account_id | CloudAwsIntegrations#account_id}
 
 ---
 
@@ -4791,7 +4793,7 @@ public CloudAwsIntegrationsAlb Alb { get; set; }
 
 alb block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#alb CloudAwsIntegrations#alb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#alb | CloudAwsIntegrations#alb}
 
 ---
 
@@ -4805,7 +4807,7 @@ public CloudAwsIntegrationsApiGateway ApiGateway { get; set; }
 
 api_gateway block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#api_gateway CloudAwsIntegrations#api_gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#api_gateway | CloudAwsIntegrations#api_gateway}
 
 ---
 
@@ -4819,7 +4821,7 @@ public CloudAwsIntegrationsAutoScaling AutoScaling { get; set; }
 
 auto_scaling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#auto_scaling CloudAwsIntegrations#auto_scaling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#auto_scaling | CloudAwsIntegrations#auto_scaling}
 
 ---
 
@@ -4833,7 +4835,7 @@ public CloudAwsIntegrationsAwsAppSync AwsAppSync { get; set; }
 
 aws_app_sync block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_app_sync CloudAwsIntegrations#aws_app_sync}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_app_sync | CloudAwsIntegrations#aws_app_sync}
 
 ---
 
@@ -4847,7 +4849,7 @@ public CloudAwsIntegrationsAwsAthena AwsAthena { get; set; }
 
 aws_athena block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_athena CloudAwsIntegrations#aws_athena}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_athena | CloudAwsIntegrations#aws_athena}
 
 ---
 
@@ -4861,7 +4863,7 @@ public CloudAwsIntegrationsAwsAutoDiscovery AwsAutoDiscovery { get; set; }
 
 aws_auto_discovery block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_auto_discovery CloudAwsIntegrations#aws_auto_discovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_auto_discovery | CloudAwsIntegrations#aws_auto_discovery}
 
 ---
 
@@ -4875,7 +4877,7 @@ public CloudAwsIntegrationsAwsCognito AwsCognito { get; set; }
 
 aws_cognito block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_cognito CloudAwsIntegrations#aws_cognito}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_cognito | CloudAwsIntegrations#aws_cognito}
 
 ---
 
@@ -4889,7 +4891,7 @@ public CloudAwsIntegrationsAwsConnect AwsConnect { get; set; }
 
 aws_connect block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_connect CloudAwsIntegrations#aws_connect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_connect | CloudAwsIntegrations#aws_connect}
 
 ---
 
@@ -4903,7 +4905,7 @@ public CloudAwsIntegrationsAwsDirectConnect AwsDirectConnect { get; set; }
 
 aws_direct_connect block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_direct_connect CloudAwsIntegrations#aws_direct_connect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_direct_connect | CloudAwsIntegrations#aws_direct_connect}
 
 ---
 
@@ -4917,7 +4919,7 @@ public CloudAwsIntegrationsAwsFsx AwsFsx { get; set; }
 
 aws_fsx block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_fsx CloudAwsIntegrations#aws_fsx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_fsx | CloudAwsIntegrations#aws_fsx}
 
 ---
 
@@ -4931,7 +4933,7 @@ public CloudAwsIntegrationsAwsGlue AwsGlue { get; set; }
 
 aws_glue block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_glue CloudAwsIntegrations#aws_glue}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_glue | CloudAwsIntegrations#aws_glue}
 
 ---
 
@@ -4945,7 +4947,7 @@ public CloudAwsIntegrationsAwsKinesisAnalytics AwsKinesisAnalytics { get; set; }
 
 aws_kinesis_analytics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_kinesis_analytics CloudAwsIntegrations#aws_kinesis_analytics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_kinesis_analytics | CloudAwsIntegrations#aws_kinesis_analytics}
 
 ---
 
@@ -4959,7 +4961,7 @@ public CloudAwsIntegrationsAwsMediaConvert AwsMediaConvert { get; set; }
 
 aws_media_convert block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_media_convert CloudAwsIntegrations#aws_media_convert}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_media_convert | CloudAwsIntegrations#aws_media_convert}
 
 ---
 
@@ -4973,7 +4975,7 @@ public CloudAwsIntegrationsAwsMediaPackageVod AwsMediaPackageVod { get; set; }
 
 aws_media_package_vod block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_media_package_vod CloudAwsIntegrations#aws_media_package_vod}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_media_package_vod | CloudAwsIntegrations#aws_media_package_vod}
 
 ---
 
@@ -4987,7 +4989,7 @@ public CloudAwsIntegrationsAwsMq AwsMq { get; set; }
 
 aws_mq block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_mq CloudAwsIntegrations#aws_mq}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_mq | CloudAwsIntegrations#aws_mq}
 
 ---
 
@@ -5001,7 +5003,7 @@ public CloudAwsIntegrationsAwsMsk AwsMsk { get; set; }
 
 aws_msk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_msk CloudAwsIntegrations#aws_msk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_msk | CloudAwsIntegrations#aws_msk}
 
 ---
 
@@ -5015,7 +5017,7 @@ public CloudAwsIntegrationsAwsNeptune AwsNeptune { get; set; }
 
 aws_neptune block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_neptune CloudAwsIntegrations#aws_neptune}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_neptune | CloudAwsIntegrations#aws_neptune}
 
 ---
 
@@ -5029,7 +5031,7 @@ public CloudAwsIntegrationsAwsQldb AwsQldb { get; set; }
 
 aws_qldb block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_qldb CloudAwsIntegrations#aws_qldb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_qldb | CloudAwsIntegrations#aws_qldb}
 
 ---
 
@@ -5043,7 +5045,7 @@ public CloudAwsIntegrationsAwsRoute53Resolver AwsRoute53Resolver { get; set; }
 
 aws_route53resolver block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_route53resolver CloudAwsIntegrations#aws_route53resolver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_route53resolver | CloudAwsIntegrations#aws_route53resolver}
 
 ---
 
@@ -5057,7 +5059,7 @@ public CloudAwsIntegrationsAwsStates AwsStates { get; set; }
 
 aws_states block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_states CloudAwsIntegrations#aws_states}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_states | CloudAwsIntegrations#aws_states}
 
 ---
 
@@ -5071,7 +5073,7 @@ public CloudAwsIntegrationsAwsTransitGateway AwsTransitGateway { get; set; }
 
 aws_transit_gateway block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_transit_gateway CloudAwsIntegrations#aws_transit_gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_transit_gateway | CloudAwsIntegrations#aws_transit_gateway}
 
 ---
 
@@ -5085,7 +5087,7 @@ public CloudAwsIntegrationsAwsWaf AwsWaf { get; set; }
 
 aws_waf block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_waf CloudAwsIntegrations#aws_waf}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_waf | CloudAwsIntegrations#aws_waf}
 
 ---
 
@@ -5099,7 +5101,7 @@ public CloudAwsIntegrationsAwsWafv2 AwsWafv2 { get; set; }
 
 aws_wafv2 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_wafv2 CloudAwsIntegrations#aws_wafv2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_wafv2 | CloudAwsIntegrations#aws_wafv2}
 
 ---
 
@@ -5113,7 +5115,7 @@ public CloudAwsIntegrationsBilling Billing { get; set; }
 
 billing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#billing CloudAwsIntegrations#billing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#billing | CloudAwsIntegrations#billing}
 
 ---
 
@@ -5127,7 +5129,7 @@ public CloudAwsIntegrationsCloudfront Cloudfront { get; set; }
 
 cloudfront block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#cloudfront CloudAwsIntegrations#cloudfront}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#cloudfront | CloudAwsIntegrations#cloudfront}
 
 ---
 
@@ -5141,7 +5143,7 @@ public CloudAwsIntegrationsCloudtrail Cloudtrail { get; set; }
 
 cloudtrail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#cloudtrail CloudAwsIntegrations#cloudtrail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#cloudtrail | CloudAwsIntegrations#cloudtrail}
 
 ---
 
@@ -5155,7 +5157,7 @@ public CloudAwsIntegrationsDocDb DocDb { get; set; }
 
 doc_db block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#doc_db CloudAwsIntegrations#doc_db}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#doc_db | CloudAwsIntegrations#doc_db}
 
 ---
 
@@ -5169,7 +5171,7 @@ public CloudAwsIntegrationsDynamodb Dynamodb { get; set; }
 
 dynamodb block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#dynamodb CloudAwsIntegrations#dynamodb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#dynamodb | CloudAwsIntegrations#dynamodb}
 
 ---
 
@@ -5183,7 +5185,7 @@ public CloudAwsIntegrationsEbs Ebs { get; set; }
 
 ebs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ebs CloudAwsIntegrations#ebs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ebs | CloudAwsIntegrations#ebs}
 
 ---
 
@@ -5197,7 +5199,7 @@ public CloudAwsIntegrationsEc2 Ec2 { get; set; }
 
 ec2 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ec2 CloudAwsIntegrations#ec2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ec2 | CloudAwsIntegrations#ec2}
 
 ---
 
@@ -5211,7 +5213,7 @@ public CloudAwsIntegrationsEcs Ecs { get; set; }
 
 ecs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ecs CloudAwsIntegrations#ecs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ecs | CloudAwsIntegrations#ecs}
 
 ---
 
@@ -5225,7 +5227,7 @@ public CloudAwsIntegrationsEfs Efs { get; set; }
 
 efs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#efs CloudAwsIntegrations#efs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#efs | CloudAwsIntegrations#efs}
 
 ---
 
@@ -5239,7 +5241,7 @@ public CloudAwsIntegrationsElasticache Elasticache { get; set; }
 
 elasticache block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticache CloudAwsIntegrations#elasticache}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticache | CloudAwsIntegrations#elasticache}
 
 ---
 
@@ -5253,7 +5255,7 @@ public CloudAwsIntegrationsElasticbeanstalk Elasticbeanstalk { get; set; }
 
 elasticbeanstalk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticbeanstalk CloudAwsIntegrations#elasticbeanstalk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticbeanstalk | CloudAwsIntegrations#elasticbeanstalk}
 
 ---
 
@@ -5267,7 +5269,7 @@ public CloudAwsIntegrationsElasticsearch Elasticsearch { get; set; }
 
 elasticsearch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticsearch CloudAwsIntegrations#elasticsearch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elasticsearch | CloudAwsIntegrations#elasticsearch}
 
 ---
 
@@ -5281,7 +5283,7 @@ public CloudAwsIntegrationsElb Elb { get; set; }
 
 elb block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elb CloudAwsIntegrations#elb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#elb | CloudAwsIntegrations#elb}
 
 ---
 
@@ -5295,7 +5297,7 @@ public CloudAwsIntegrationsEmr Emr { get; set; }
 
 emr block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#emr CloudAwsIntegrations#emr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#emr | CloudAwsIntegrations#emr}
 
 ---
 
@@ -5309,7 +5311,7 @@ public CloudAwsIntegrationsHealth Health { get; set; }
 
 health block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#health CloudAwsIntegrations#health}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#health | CloudAwsIntegrations#health}
 
 ---
 
@@ -5323,7 +5325,7 @@ public CloudAwsIntegrationsIam Iam { get; set; }
 
 iam block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#iam CloudAwsIntegrations#iam}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#iam | CloudAwsIntegrations#iam}
 
 ---
 
@@ -5335,7 +5337,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#id CloudAwsIntegrations#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#id | CloudAwsIntegrations#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -5352,7 +5354,7 @@ public CloudAwsIntegrationsIot Iot { get; set; }
 
 iot block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#iot CloudAwsIntegrations#iot}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#iot | CloudAwsIntegrations#iot}
 
 ---
 
@@ -5366,7 +5368,7 @@ public CloudAwsIntegrationsKinesis Kinesis { get; set; }
 
 kinesis block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#kinesis CloudAwsIntegrations#kinesis}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#kinesis | CloudAwsIntegrations#kinesis}
 
 ---
 
@@ -5380,7 +5382,7 @@ public CloudAwsIntegrationsKinesisFirehose KinesisFirehose { get; set; }
 
 kinesis_firehose block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#kinesis_firehose CloudAwsIntegrations#kinesis_firehose}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#kinesis_firehose | CloudAwsIntegrations#kinesis_firehose}
 
 ---
 
@@ -5394,7 +5396,7 @@ public CloudAwsIntegrationsLambda Lambda { get; set; }
 
 lambda block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#lambda CloudAwsIntegrations#lambda}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#lambda | CloudAwsIntegrations#lambda}
 
 ---
 
@@ -5408,7 +5410,7 @@ public CloudAwsIntegrationsRds Rds { get; set; }
 
 rds block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#rds CloudAwsIntegrations#rds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#rds | CloudAwsIntegrations#rds}
 
 ---
 
@@ -5422,7 +5424,7 @@ public CloudAwsIntegrationsRedshift Redshift { get; set; }
 
 redshift block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#redshift CloudAwsIntegrations#redshift}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#redshift | CloudAwsIntegrations#redshift}
 
 ---
 
@@ -5436,7 +5438,7 @@ public CloudAwsIntegrationsRoute53 Route53 { get; set; }
 
 route53 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#route53 CloudAwsIntegrations#route53}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#route53 | CloudAwsIntegrations#route53}
 
 ---
 
@@ -5450,7 +5452,7 @@ public CloudAwsIntegrationsS3 S3 { get; set; }
 
 s3 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#s3 CloudAwsIntegrations#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#s3 | CloudAwsIntegrations#s3}
 
 ---
 
@@ -5464,7 +5466,7 @@ public CloudAwsIntegrationsSecurityHub SecurityHub { get; set; }
 
 security_hub block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#security_hub CloudAwsIntegrations#security_hub}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#security_hub | CloudAwsIntegrations#security_hub}
 
 ---
 
@@ -5478,7 +5480,7 @@ public CloudAwsIntegrationsSes Ses { get; set; }
 
 ses block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ses CloudAwsIntegrations#ses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#ses | CloudAwsIntegrations#ses}
 
 ---
 
@@ -5492,7 +5494,7 @@ public CloudAwsIntegrationsSns Sns { get; set; }
 
 sns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#sns CloudAwsIntegrations#sns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#sns | CloudAwsIntegrations#sns}
 
 ---
 
@@ -5506,7 +5508,7 @@ public CloudAwsIntegrationsSqs Sqs { get; set; }
 
 sqs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#sqs CloudAwsIntegrations#sqs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#sqs | CloudAwsIntegrations#sqs}
 
 ---
 
@@ -5520,7 +5522,7 @@ public CloudAwsIntegrationsTrustedAdvisor TrustedAdvisor { get; set; }
 
 trusted_advisor block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#trusted_advisor CloudAwsIntegrations#trusted_advisor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#trusted_advisor | CloudAwsIntegrations#trusted_advisor}
 
 ---
 
@@ -5534,7 +5536,7 @@ public CloudAwsIntegrationsVpc Vpc { get; set; }
 
 vpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#vpc CloudAwsIntegrations#vpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#vpc | CloudAwsIntegrations#vpc}
 
 ---
 
@@ -5548,7 +5550,7 @@ public CloudAwsIntegrationsXRay XRay { get; set; }
 
 x_ray block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#x_ray CloudAwsIntegrations#x_ray}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#x_ray | CloudAwsIntegrations#x_ray}
 
 ---
 
@@ -5584,7 +5586,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -5598,7 +5600,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -5642,7 +5644,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -5658,7 +5660,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -5674,7 +5676,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -5688,7 +5690,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -5702,7 +5704,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -5716,7 +5718,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -5758,7 +5760,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -5774,7 +5776,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -5788,7 +5790,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -5802,7 +5804,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -5816,7 +5818,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -5860,7 +5862,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -5874,7 +5876,7 @@ public bool|IResolvable DuplicateEc2Tags { get; set; }
 
 Specify if the old legacy metadata and tag names have to be kept, it will consume more ingest data size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#duplicate_ec2_tags CloudAwsIntegrations#duplicate_ec2_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#duplicate_ec2_tags | CloudAwsIntegrations#duplicate_ec2_tags}
 
 ---
 
@@ -5888,7 +5890,7 @@ public bool|IResolvable FetchIpAddresses { get; set; }
 
 Specify if IP addresses of ec2 instance should be collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_ip_addresses CloudAwsIntegrations#fetch_ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_ip_addresses | CloudAwsIntegrations#fetch_ip_addresses}
 
 ---
 
@@ -5902,7 +5904,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -5916,7 +5918,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -5930,7 +5932,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -5972,7 +5974,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -5988,7 +5990,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6002,7 +6004,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6016,7 +6018,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6030,7 +6032,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6072,7 +6074,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6088,7 +6090,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6102,7 +6104,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6116,7 +6118,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6130,7 +6132,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6172,7 +6174,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6188,7 +6190,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6202,7 +6204,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6216,7 +6218,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6230,7 +6232,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6274,7 +6276,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6290,7 +6292,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -6306,7 +6308,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6320,7 +6322,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6334,7 +6336,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6348,7 +6350,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6390,7 +6392,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6406,7 +6408,7 @@ Specify if metrics should be collected for nodes.
 
 Turning it on will increase the number of API calls made to CloudWatch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_nodes CloudAwsIntegrations#fetch_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_nodes | CloudAwsIntegrations#fetch_nodes}
 
 ---
 
@@ -6420,7 +6422,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6434,7 +6436,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6448,7 +6450,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6488,7 +6490,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6504,7 +6506,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -6520,7 +6522,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6534,7 +6536,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6576,7 +6578,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6592,7 +6594,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6606,7 +6608,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6620,7 +6622,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6634,7 +6636,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6668,7 +6670,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6706,7 +6708,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6720,7 +6722,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6734,7 +6736,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6770,7 +6772,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6784,7 +6786,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6828,7 +6830,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6844,7 +6846,7 @@ Specify if Shards should be monitored.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_shards CloudAwsIntegrations#fetch_shards}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_shards | CloudAwsIntegrations#fetch_shards}
 
 ---
 
@@ -6860,7 +6862,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -6874,7 +6876,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6888,7 +6890,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -6902,7 +6904,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -6938,7 +6940,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -6952,7 +6954,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -6994,7 +6996,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7010,7 +7012,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -7024,7 +7026,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7038,7 +7040,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7052,7 +7054,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7094,7 +7096,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7110,7 +7112,7 @@ Specify if tags and the extended inventory should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -7124,7 +7126,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7138,7 +7140,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7152,7 +7154,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7192,7 +7194,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7206,7 +7208,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7220,7 +7222,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7234,7 +7236,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7272,7 +7274,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -7286,7 +7288,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7330,7 +7332,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -7346,7 +7348,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -7360,7 +7362,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7374,7 +7376,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7388,7 +7390,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7424,7 +7426,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7438,7 +7440,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7474,7 +7476,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7488,7 +7490,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7526,7 +7528,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7542,7 +7544,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -7556,7 +7558,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7602,7 +7604,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7618,7 +7620,7 @@ Determine if extra inventory data be collected or not.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory CloudAwsIntegrations#fetch_extended_inventory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_extended_inventory | CloudAwsIntegrations#fetch_extended_inventory}
 
 ---
 
@@ -7634,7 +7636,7 @@ Specify if tags should be collected.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags CloudAwsIntegrations#fetch_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_tags | CloudAwsIntegrations#fetch_tags}
 
 ---
 
@@ -7648,7 +7650,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7662,7 +7664,7 @@ public string[] QueuePrefixes { get; set; }
 
 Specify each name or prefix for the Queues that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#queue_prefixes CloudAwsIntegrations#queue_prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#queue_prefixes | CloudAwsIntegrations#queue_prefixes}
 
 ---
 
@@ -7676,7 +7678,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7690,7 +7692,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7724,7 +7726,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7768,7 +7770,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7784,7 +7786,7 @@ Specify if NAT gateway should be monitored.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_nat_gateway CloudAwsIntegrations#fetch_nat_gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_nat_gateway | CloudAwsIntegrations#fetch_nat_gateway}
 
 ---
 
@@ -7800,7 +7802,7 @@ Specify if VPN should be monitored.
 
 May affect total data collection time and contribute to the Cloud provider API rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_vpn CloudAwsIntegrations#fetch_vpn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#fetch_vpn | CloudAwsIntegrations#fetch_vpn}
 
 ---
 
@@ -7814,7 +7816,7 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
@@ -7828,7 +7830,7 @@ public string TagKey { get; set; }
 
 Specify a Tag key associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key CloudAwsIntegrations#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_key | CloudAwsIntegrations#tag_key}
 
 ---
 
@@ -7842,7 +7844,7 @@ public string TagValue { get; set; }
 
 Specify a Tag value associated with the resources that you want to monitor. Filter values are case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value CloudAwsIntegrations#tag_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#tag_value | CloudAwsIntegrations#tag_value}
 
 ---
 
@@ -7878,7 +7880,7 @@ public string[] AwsRegions { get; set; }
 
 Specify each AWS region that includes the resources that you want to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions CloudAwsIntegrations#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#aws_regions | CloudAwsIntegrations#aws_regions}
 
 ---
 
@@ -7892,13 +7894,15 @@ public double MetricsPollingInterval { get; set; }
 
 The data polling interval in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval CloudAwsIntegrations#metrics_polling_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/cloud_aws_integrations#metrics_polling_interval | CloudAwsIntegrations#metrics_polling_interval}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudAwsIntegrationsAlbOutputReference <a name="CloudAwsIntegrationsAlbOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAlbOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAlbOutputReference.Initializer"></a>
 
@@ -8352,6 +8356,8 @@ public CloudAwsIntegrationsAlb InternalValue { get; }
 
 ### CloudAwsIntegrationsApiGatewayOutputReference <a name="CloudAwsIntegrationsApiGatewayOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsApiGatewayOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsApiGatewayOutputReference.Initializer"></a>
 
 ```csharp
@@ -8746,6 +8752,8 @@ public CloudAwsIntegrationsApiGateway InternalValue { get; }
 
 ### CloudAwsIntegrationsAutoScalingOutputReference <a name="CloudAwsIntegrationsAutoScalingOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAutoScalingOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAutoScalingOutputReference.Initializer"></a>
 
 ```csharp
@@ -9052,6 +9060,8 @@ public CloudAwsIntegrationsAutoScaling InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsAppSyncOutputReference <a name="CloudAwsIntegrationsAwsAppSyncOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAppSyncOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAppSyncOutputReference.Initializer"></a>
 
@@ -9360,6 +9370,8 @@ public CloudAwsIntegrationsAwsAppSync InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsAthenaOutputReference <a name="CloudAwsIntegrationsAwsAthenaOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAthenaOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAthenaOutputReference.Initializer"></a>
 
 ```csharp
@@ -9666,6 +9678,8 @@ public CloudAwsIntegrationsAwsAthena InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsAutoDiscoveryOutputReference <a name="CloudAwsIntegrationsAwsAutoDiscoveryOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAutoDiscoveryOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsAutoDiscoveryOutputReference.Initializer"></a>
 
@@ -9974,6 +9988,8 @@ public CloudAwsIntegrationsAwsAutoDiscovery InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsCognitoOutputReference <a name="CloudAwsIntegrationsAwsCognitoOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsCognitoOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsCognitoOutputReference.Initializer"></a>
 
 ```csharp
@@ -10280,6 +10296,8 @@ public CloudAwsIntegrationsAwsCognito InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsConnectOutputReference <a name="CloudAwsIntegrationsAwsConnectOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsConnectOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsConnectOutputReference.Initializer"></a>
 
@@ -10588,6 +10606,8 @@ public CloudAwsIntegrationsAwsConnect InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsDirectConnectOutputReference <a name="CloudAwsIntegrationsAwsDirectConnectOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsDirectConnectOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsDirectConnectOutputReference.Initializer"></a>
 
 ```csharp
@@ -10894,6 +10914,8 @@ public CloudAwsIntegrationsAwsDirectConnect InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsFsxOutputReference <a name="CloudAwsIntegrationsAwsFsxOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsFsxOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsFsxOutputReference.Initializer"></a>
 
@@ -11202,6 +11224,8 @@ public CloudAwsIntegrationsAwsFsx InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsGlueOutputReference <a name="CloudAwsIntegrationsAwsGlueOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsGlueOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsGlueOutputReference.Initializer"></a>
 
 ```csharp
@@ -11508,6 +11532,8 @@ public CloudAwsIntegrationsAwsGlue InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsKinesisAnalyticsOutputReference <a name="CloudAwsIntegrationsAwsKinesisAnalyticsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsKinesisAnalyticsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsKinesisAnalyticsOutputReference.Initializer"></a>
 
@@ -11816,6 +11842,8 @@ public CloudAwsIntegrationsAwsKinesisAnalytics InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsMediaConvertOutputReference <a name="CloudAwsIntegrationsAwsMediaConvertOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMediaConvertOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMediaConvertOutputReference.Initializer"></a>
 
 ```csharp
@@ -12122,6 +12150,8 @@ public CloudAwsIntegrationsAwsMediaConvert InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsMediaPackageVodOutputReference <a name="CloudAwsIntegrationsAwsMediaPackageVodOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMediaPackageVodOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMediaPackageVodOutputReference.Initializer"></a>
 
@@ -12430,6 +12460,8 @@ public CloudAwsIntegrationsAwsMediaPackageVod InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsMqOutputReference <a name="CloudAwsIntegrationsAwsMqOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMqOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMqOutputReference.Initializer"></a>
 
 ```csharp
@@ -12736,6 +12768,8 @@ public CloudAwsIntegrationsAwsMq InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsMskOutputReference <a name="CloudAwsIntegrationsAwsMskOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMskOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsMskOutputReference.Initializer"></a>
 
@@ -13044,6 +13078,8 @@ public CloudAwsIntegrationsAwsMsk InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsNeptuneOutputReference <a name="CloudAwsIntegrationsAwsNeptuneOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsNeptuneOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsNeptuneOutputReference.Initializer"></a>
 
 ```csharp
@@ -13350,6 +13386,8 @@ public CloudAwsIntegrationsAwsNeptune InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsQldbOutputReference <a name="CloudAwsIntegrationsAwsQldbOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsQldbOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsQldbOutputReference.Initializer"></a>
 
@@ -13658,6 +13696,8 @@ public CloudAwsIntegrationsAwsQldb InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsRoute53ResolverOutputReference <a name="CloudAwsIntegrationsAwsRoute53ResolverOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsRoute53ResolverOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsRoute53ResolverOutputReference.Initializer"></a>
 
 ```csharp
@@ -13964,6 +14004,8 @@ public CloudAwsIntegrationsAwsRoute53Resolver InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsStatesOutputReference <a name="CloudAwsIntegrationsAwsStatesOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsStatesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsStatesOutputReference.Initializer"></a>
 
@@ -14272,6 +14314,8 @@ public CloudAwsIntegrationsAwsStates InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsTransitGatewayOutputReference <a name="CloudAwsIntegrationsAwsTransitGatewayOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsTransitGatewayOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsTransitGatewayOutputReference.Initializer"></a>
 
 ```csharp
@@ -14578,6 +14622,8 @@ public CloudAwsIntegrationsAwsTransitGateway InternalValue { get; }
 
 
 ### CloudAwsIntegrationsAwsWafOutputReference <a name="CloudAwsIntegrationsAwsWafOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsWafOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsWafOutputReference.Initializer"></a>
 
@@ -14886,6 +14932,8 @@ public CloudAwsIntegrationsAwsWaf InternalValue { get; }
 
 ### CloudAwsIntegrationsAwsWafv2OutputReference <a name="CloudAwsIntegrationsAwsWafv2OutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsWafv2OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsAwsWafv2OutputReference.Initializer"></a>
 
 ```csharp
@@ -15193,6 +15241,8 @@ public CloudAwsIntegrationsAwsWafv2 InternalValue { get; }
 
 ### CloudAwsIntegrationsBillingOutputReference <a name="CloudAwsIntegrationsBillingOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsBillingOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsBillingOutputReference.Initializer"></a>
 
 ```csharp
@@ -15470,6 +15520,8 @@ public CloudAwsIntegrationsBilling InternalValue { get; }
 
 
 ### CloudAwsIntegrationsCloudfrontOutputReference <a name="CloudAwsIntegrationsCloudfrontOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsCloudfrontOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsCloudfrontOutputReference.Initializer"></a>
 
@@ -15865,6 +15917,8 @@ public CloudAwsIntegrationsCloudfront InternalValue { get; }
 
 ### CloudAwsIntegrationsCloudtrailOutputReference <a name="CloudAwsIntegrationsCloudtrailOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsCloudtrailOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsCloudtrailOutputReference.Initializer"></a>
 
 ```csharp
@@ -16172,6 +16226,8 @@ public CloudAwsIntegrationsCloudtrail InternalValue { get; }
 
 ### CloudAwsIntegrationsDocDbOutputReference <a name="CloudAwsIntegrationsDocDbOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsDocDbOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsDocDbOutputReference.Initializer"></a>
 
 ```csharp
@@ -16478,6 +16534,8 @@ public CloudAwsIntegrationsDocDb InternalValue { get; }
 
 
 ### CloudAwsIntegrationsDynamodbOutputReference <a name="CloudAwsIntegrationsDynamodbOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsDynamodbOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsDynamodbOutputReference.Initializer"></a>
 
@@ -16902,6 +16960,8 @@ public CloudAwsIntegrationsDynamodb InternalValue { get; }
 
 ### CloudAwsIntegrationsEbsOutputReference <a name="CloudAwsIntegrationsEbsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEbsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEbsOutputReference.Initializer"></a>
 
 ```csharp
@@ -17295,6 +17355,8 @@ public CloudAwsIntegrationsEbs InternalValue { get; }
 
 
 ### CloudAwsIntegrationsEc2OutputReference <a name="CloudAwsIntegrationsEc2OutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEc2OutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEc2OutputReference.Initializer"></a>
 
@@ -17719,6 +17781,8 @@ public CloudAwsIntegrationsEc2 InternalValue { get; }
 
 ### CloudAwsIntegrationsEcsOutputReference <a name="CloudAwsIntegrationsEcsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEcsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEcsOutputReference.Initializer"></a>
 
 ```csharp
@@ -18112,6 +18176,8 @@ public CloudAwsIntegrationsEcs InternalValue { get; }
 
 
 ### CloudAwsIntegrationsEfsOutputReference <a name="CloudAwsIntegrationsEfsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEfsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEfsOutputReference.Initializer"></a>
 
@@ -18507,6 +18573,8 @@ public CloudAwsIntegrationsEfs InternalValue { get; }
 
 ### CloudAwsIntegrationsElasticacheOutputReference <a name="CloudAwsIntegrationsElasticacheOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticacheOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticacheOutputReference.Initializer"></a>
 
 ```csharp
@@ -18900,6 +18968,8 @@ public CloudAwsIntegrationsElasticache InternalValue { get; }
 
 
 ### CloudAwsIntegrationsElasticbeanstalkOutputReference <a name="CloudAwsIntegrationsElasticbeanstalkOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticbeanstalkOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticbeanstalkOutputReference.Initializer"></a>
 
@@ -19324,6 +19394,8 @@ public CloudAwsIntegrationsElasticbeanstalk InternalValue { get; }
 
 ### CloudAwsIntegrationsElasticsearchOutputReference <a name="CloudAwsIntegrationsElasticsearchOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticsearchOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElasticsearchOutputReference.Initializer"></a>
 
 ```csharp
@@ -19718,6 +19790,8 @@ public CloudAwsIntegrationsElasticsearch InternalValue { get; }
 
 ### CloudAwsIntegrationsElbOutputReference <a name="CloudAwsIntegrationsElbOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElbOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsElbOutputReference.Initializer"></a>
 
 ```csharp
@@ -20082,6 +20156,8 @@ public CloudAwsIntegrationsElb InternalValue { get; }
 
 
 ### CloudAwsIntegrationsEmrOutputReference <a name="CloudAwsIntegrationsEmrOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEmrOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsEmrOutputReference.Initializer"></a>
 
@@ -20477,6 +20553,8 @@ public CloudAwsIntegrationsEmr InternalValue { get; }
 
 ### CloudAwsIntegrationsHealthOutputReference <a name="CloudAwsIntegrationsHealthOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsHealthOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsHealthOutputReference.Initializer"></a>
 
 ```csharp
@@ -20754,6 +20832,8 @@ public CloudAwsIntegrationsHealth InternalValue { get; }
 
 
 ### CloudAwsIntegrationsIamOutputReference <a name="CloudAwsIntegrationsIamOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIamOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIamOutputReference.Initializer"></a>
 
@@ -21091,6 +21171,8 @@ public CloudAwsIntegrationsIam InternalValue { get; }
 
 ### CloudAwsIntegrationsIotOutputReference <a name="CloudAwsIntegrationsIotOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIotOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsIotOutputReference.Initializer"></a>
 
 ```csharp
@@ -21398,6 +21480,8 @@ public CloudAwsIntegrationsIot InternalValue { get; }
 
 ### CloudAwsIntegrationsKinesisFirehoseOutputReference <a name="CloudAwsIntegrationsKinesisFirehoseOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesisFirehoseOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesisFirehoseOutputReference.Initializer"></a>
 
 ```csharp
@@ -21704,6 +21788,8 @@ public CloudAwsIntegrationsKinesisFirehose InternalValue { get; }
 
 
 ### CloudAwsIntegrationsKinesisOutputReference <a name="CloudAwsIntegrationsKinesisOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesisOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsKinesisOutputReference.Initializer"></a>
 
@@ -22128,6 +22214,8 @@ public CloudAwsIntegrationsKinesis InternalValue { get; }
 
 ### CloudAwsIntegrationsLambdaOutputReference <a name="CloudAwsIntegrationsLambdaOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsLambdaOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsLambdaOutputReference.Initializer"></a>
 
 ```csharp
@@ -22521,6 +22609,8 @@ public CloudAwsIntegrationsLambda InternalValue { get; }
 
 
 ### CloudAwsIntegrationsRdsOutputReference <a name="CloudAwsIntegrationsRdsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRdsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRdsOutputReference.Initializer"></a>
 
@@ -22916,6 +23006,8 @@ public CloudAwsIntegrationsRds InternalValue { get; }
 
 ### CloudAwsIntegrationsRedshiftOutputReference <a name="CloudAwsIntegrationsRedshiftOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRedshiftOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRedshiftOutputReference.Initializer"></a>
 
 ```csharp
@@ -23281,6 +23373,8 @@ public CloudAwsIntegrationsRedshift InternalValue { get; }
 
 ### CloudAwsIntegrationsRoute53OutputReference <a name="CloudAwsIntegrationsRoute53OutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRoute53OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsRoute53OutputReference.Initializer"></a>
 
 ```csharp
@@ -23587,6 +23681,8 @@ public CloudAwsIntegrationsRoute53 InternalValue { get; }
 
 
 ### CloudAwsIntegrationsS3OutputReference <a name="CloudAwsIntegrationsS3OutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsS3OutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsS3OutputReference.Initializer"></a>
 
@@ -23982,6 +24078,8 @@ public CloudAwsIntegrationsS3 InternalValue { get; }
 
 ### CloudAwsIntegrationsSecurityHubOutputReference <a name="CloudAwsIntegrationsSecurityHubOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSecurityHubOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSecurityHubOutputReference.Initializer"></a>
 
 ```csharp
@@ -24289,6 +24387,8 @@ public CloudAwsIntegrationsSecurityHub InternalValue { get; }
 
 ### CloudAwsIntegrationsSesOutputReference <a name="CloudAwsIntegrationsSesOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSesOutputReference.Initializer"></a>
 
 ```csharp
@@ -24595,6 +24695,8 @@ public CloudAwsIntegrationsSes InternalValue { get; }
 
 
 ### CloudAwsIntegrationsSnsOutputReference <a name="CloudAwsIntegrationsSnsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSnsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSnsOutputReference.Initializer"></a>
 
@@ -24931,6 +25033,8 @@ public CloudAwsIntegrationsSns InternalValue { get; }
 
 
 ### CloudAwsIntegrationsSqsOutputReference <a name="CloudAwsIntegrationsSqsOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSqsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsSqsOutputReference.Initializer"></a>
 
@@ -25384,6 +25488,8 @@ public CloudAwsIntegrationsSqs InternalValue { get; }
 
 ### CloudAwsIntegrationsTrustedAdvisorOutputReference <a name="CloudAwsIntegrationsTrustedAdvisorOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsTrustedAdvisorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsTrustedAdvisorOutputReference.Initializer"></a>
 
 ```csharp
@@ -25661,6 +25767,8 @@ public CloudAwsIntegrationsTrustedAdvisor InternalValue { get; }
 
 
 ### CloudAwsIntegrationsVpcOutputReference <a name="CloudAwsIntegrationsVpcOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsVpcOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsVpcOutputReference.Initializer"></a>
 
@@ -26084,6 +26192,8 @@ public CloudAwsIntegrationsVpc InternalValue { get; }
 
 
 ### CloudAwsIntegrationsXRayOutputReference <a name="CloudAwsIntegrationsXRayOutputReference" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsXRayOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.cloudAwsIntegrations.CloudAwsIntegrationsXRayOutputReference.Initializer"></a>
 

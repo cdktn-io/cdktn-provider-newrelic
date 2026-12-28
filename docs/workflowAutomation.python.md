@@ -4,7 +4,9 @@
 
 ### WorkflowAutomation <a name="WorkflowAutomation" id="@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation newrelic_workflow_automation}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation | newrelic_workflow_automation}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer"></a>
 
@@ -44,7 +46,7 @@ workflowAutomation.WorkflowAutomation(
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the workflow automation. Must match the name in the YAML definition. |
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer.parameter.scopeId">scope_id</a></code> | <code>str</code> | The scope ID (account ID for ACCOUNT scope, organization ID for ORGANIZATION scope). |
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer.parameter.scopeType">scope_type</a></code> | <code>str</code> | The scope type. Supported values are: ACCOUNT, ORGANIZATION. |
-| <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id WorkflowAutomation#id}. |
+| <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomation.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id \| WorkflowAutomation#id}. |
 
 ---
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The YAML definition of the workflow automation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#definition WorkflowAutomation#definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#definition | WorkflowAutomation#definition}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The name of the workflow automation. Must match the name in the YAML definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#name WorkflowAutomation#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#name | WorkflowAutomation#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The scope ID (account ID for ACCOUNT scope, organization ID for ORGANIZATION scope).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_id WorkflowAutomation#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_id | WorkflowAutomation#scope_id}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The scope type. Supported values are: ACCOUNT, ORGANIZATION.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_type WorkflowAutomation#scope_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_type | WorkflowAutomation#scope_type}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id WorkflowAutomation#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id | WorkflowAutomation#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -698,7 +700,7 @@ The construct id used in the generated config for the WorkflowAutomation to impo
 
 The id of the existing WorkflowAutomation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1085,7 +1087,7 @@ workflowAutomation.WorkflowAutomationConfig(
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomationConfig.property.name">name</a></code> | <code>str</code> | The name of the workflow automation. Must match the name in the YAML definition. |
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomationConfig.property.scopeId">scope_id</a></code> | <code>str</code> | The scope ID (account ID for ACCOUNT scope, organization ID for ORGANIZATION scope). |
 | <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomationConfig.property.scopeType">scope_type</a></code> | <code>str</code> | The scope type. Supported values are: ACCOUNT, ORGANIZATION. |
-| <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomationConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id WorkflowAutomation#id}. |
+| <code><a href="#@cdktn/provider-newrelic.workflowAutomation.WorkflowAutomationConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id \| WorkflowAutomation#id}. |
 
 ---
 
@@ -1169,7 +1171,7 @@ definition: str
 
 The YAML definition of the workflow automation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#definition WorkflowAutomation#definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#definition | WorkflowAutomation#definition}
 
 ---
 
@@ -1183,7 +1185,7 @@ name: str
 
 The name of the workflow automation. Must match the name in the YAML definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#name WorkflowAutomation#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#name | WorkflowAutomation#name}
 
 ---
 
@@ -1197,7 +1199,7 @@ scope_id: str
 
 The scope ID (account ID for ACCOUNT scope, organization ID for ORGANIZATION scope).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_id WorkflowAutomation#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_id | WorkflowAutomation#scope_id}
 
 ---
 
@@ -1211,7 +1213,7 @@ scope_type: str
 
 The scope type. Supported values are: ACCOUNT, ORGANIZATION.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_type WorkflowAutomation#scope_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#scope_type | WorkflowAutomation#scope_type}
 
 ---
 
@@ -1223,7 +1225,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id WorkflowAutomation#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/workflow_automation#id | WorkflowAutomation#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

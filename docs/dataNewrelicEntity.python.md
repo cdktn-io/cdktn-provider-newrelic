@@ -4,7 +4,9 @@
 
 ### DataNewrelicEntity <a name="DataNewrelicEntity" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity newrelic_entity}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity | newrelic_entity}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer"></a>
 
@@ -47,8 +49,8 @@ dataNewrelicEntity.DataNewrelicEntity(
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the entity in New Relic One. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.accountId">account_id</a></code> | <code>typing.Union[int, float]</code> | The New Relic account ID; |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.domain">domain</a></code> | <code>str</code> | The entity's domain. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.entityTags">entity_tags</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags DataNewrelicEntity#entity_tags}. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id DataNewrelicEntity#id}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.entityTags">entity_tags</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags \| DataNewrelicEntity#entity_tags}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id \| DataNewrelicEntity#id}. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.ignoreCase">ignore_case</a></code> | <code>bool \| cdktn.IResolvable</code> | Ignore case when searching the entity name. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.ignoreNotFound">ignore_not_found</a></code> | <code>bool \| cdktn.IResolvable</code> | A boolean attribute which when set to true, does not throw an error if the queried entity is not found. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntity.Initializer.parameter.tag">tag</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTag">DataNewrelicEntityTag</a>]</code> | tag block. |
@@ -124,7 +126,7 @@ The name of the entity in New Relic One.
 
 The first entity matching this name for the given search parameters will be returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#name DataNewrelicEntity#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#name | DataNewrelicEntity#name}
 
 ---
 
@@ -136,7 +138,7 @@ The New Relic account ID;
 
 if specified, constrains the data source to return an entity belonging to the account with this ID, of all matching entities retrieved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#account_id DataNewrelicEntity#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#account_id | DataNewrelicEntity#account_id}
 
 ---
 
@@ -148,7 +150,7 @@ The entity's domain.
 
 Valid values are APM, BROWSER, INFRA, MOBILE, SYNTH, and EXT. If not specified, all domains are searched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#domain DataNewrelicEntity#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#domain | DataNewrelicEntity#domain}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags DataNewrelicEntity#entity_tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags | DataNewrelicEntity#entity_tags}.
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id DataNewrelicEntity#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id | DataNewrelicEntity#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -177,7 +179,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Ignore case when searching the entity name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_case DataNewrelicEntity#ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_case | DataNewrelicEntity#ignore_case}
 
 ---
 
@@ -187,7 +189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 A boolean attribute which when set to true, does not throw an error if the queried entity is not found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_not_found DataNewrelicEntity#ignore_not_found}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_not_found | DataNewrelicEntity#ignore_not_found}
 
 ---
 
@@ -197,7 +199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#tag DataNewrelicEntity#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#tag | DataNewrelicEntity#tag}
 
 ---
 
@@ -207,7 +209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The entity's type. Valid values are APPLICATION, DASHBOARD, HOST, MONITOR, SERVICE and WORKLOAD.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#type DataNewrelicEntity#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#type | DataNewrelicEntity#type}
 
 ---
 
@@ -700,7 +702,7 @@ The construct id used in the generated config for the DataNewrelicEntity to impo
 
 The id of the existing DataNewrelicEntity that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1145,8 +1147,8 @@ dataNewrelicEntity.DataNewrelicEntityConfig(
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.name">name</a></code> | <code>str</code> | The name of the entity in New Relic One. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.accountId">account_id</a></code> | <code>typing.Union[int, float]</code> | The New Relic account ID; |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.domain">domain</a></code> | <code>str</code> | The entity's domain. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.entityTags">entity_tags</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags DataNewrelicEntity#entity_tags}. |
-| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id DataNewrelicEntity#id}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.entityTags">entity_tags</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags \| DataNewrelicEntity#entity_tags}. |
+| <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id \| DataNewrelicEntity#id}. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.ignoreCase">ignore_case</a></code> | <code>bool \| cdktn.IResolvable</code> | Ignore case when searching the entity name. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.ignoreNotFound">ignore_not_found</a></code> | <code>bool \| cdktn.IResolvable</code> | A boolean attribute which when set to true, does not throw an error if the queried entity is not found. |
 | <code><a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityConfig.property.tag">tag</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTag">DataNewrelicEntityTag</a>]</code> | tag block. |
@@ -1236,7 +1238,7 @@ The name of the entity in New Relic One.
 
 The first entity matching this name for the given search parameters will be returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#name DataNewrelicEntity#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#name | DataNewrelicEntity#name}
 
 ---
 
@@ -1252,7 +1254,7 @@ The New Relic account ID;
 
 if specified, constrains the data source to return an entity belonging to the account with this ID, of all matching entities retrieved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#account_id DataNewrelicEntity#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#account_id | DataNewrelicEntity#account_id}
 
 ---
 
@@ -1268,7 +1270,7 @@ The entity's domain.
 
 Valid values are APM, BROWSER, INFRA, MOBILE, SYNTH, and EXT. If not specified, all domains are searched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#domain DataNewrelicEntity#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#domain | DataNewrelicEntity#domain}
 
 ---
 
@@ -1280,7 +1282,7 @@ entity_tags: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags DataNewrelicEntity#entity_tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#entity_tags | DataNewrelicEntity#entity_tags}.
 
 ---
 
@@ -1292,7 +1294,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id DataNewrelicEntity#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#id | DataNewrelicEntity#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1309,7 +1311,7 @@ ignore_case: bool | IResolvable
 
 Ignore case when searching the entity name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_case DataNewrelicEntity#ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_case | DataNewrelicEntity#ignore_case}
 
 ---
 
@@ -1323,7 +1325,7 @@ ignore_not_found: bool | IResolvable
 
 A boolean attribute which when set to true, does not throw an error if the queried entity is not found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_not_found DataNewrelicEntity#ignore_not_found}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#ignore_not_found | DataNewrelicEntity#ignore_not_found}
 
 ---
 
@@ -1337,7 +1339,7 @@ tag: IResolvable | typing.List[DataNewrelicEntityTag]
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#tag DataNewrelicEntity#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#tag | DataNewrelicEntity#tag}
 
 ---
 
@@ -1351,7 +1353,7 @@ type: str
 
 The entity's type. Valid values are APPLICATION, DASHBOARD, HOST, MONITOR, SERVICE and WORKLOAD.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#type DataNewrelicEntity#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#type | DataNewrelicEntity#type}
 
 ---
 
@@ -1387,7 +1389,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#key DataNewrelicEntity#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#key | DataNewrelicEntity#key}
 
 ---
 
@@ -1401,13 +1403,15 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#value DataNewrelicEntity#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/data-sources/entity#value | DataNewrelicEntity#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataNewrelicEntityTagList <a name="DataNewrelicEntityTagList" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTagList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTagList.Initializer"></a>
 
@@ -1578,6 +1582,8 @@ internal_value: IResolvable | typing.List[DataNewrelicEntityTag]
 
 
 ### DataNewrelicEntityTagOutputReference <a name="DataNewrelicEntityTagOutputReference" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.dataNewrelicEntity.DataNewrelicEntityTagOutputReference.Initializer"></a>
 

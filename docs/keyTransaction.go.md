@@ -4,7 +4,9 @@
 
 ### KeyTransaction <a name="KeyTransaction" id="@cdktn/provider-newrelic.keyTransaction.KeyTransaction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction newrelic_key_transaction}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction | newrelic_key_transaction}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.keyTransaction.KeyTransaction.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the KeyTransaction to import.
 
 The id of the existing KeyTransaction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -920,7 +922,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/keytransacti
 | <code><a href="#@cdktn/provider-newrelic.keyTransaction.KeyTransactionConfig.property.browserApdexTarget">BrowserApdexTarget</a></code> | <code>*f64</code> | The acceptable amount of time for rendering a page in a browser before customers get frustrated (browser Apdex target). |
 | <code><a href="#@cdktn/provider-newrelic.keyTransaction.KeyTransactionConfig.property.metricName">MetricName</a></code> | <code>*string</code> | The name of the metric underlying this key transaction. |
 | <code><a href="#@cdktn/provider-newrelic.keyTransaction.KeyTransactionConfig.property.name">Name</a></code> | <code>*string</code> | The name of the key transaction. |
-| <code><a href="#@cdktn/provider-newrelic.keyTransaction.KeyTransactionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#id KeyTransaction#id}. |
+| <code><a href="#@cdktn/provider-newrelic.keyTransaction.KeyTransactionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#id \| KeyTransaction#id}. |
 
 ---
 
@@ -1004,7 +1006,7 @@ ApdexIndex *f64
 
 The acceptable amount of the time spent in the backend before customers get frustrated (Apdex target).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#apdex_index KeyTransaction#apdex_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#apdex_index | KeyTransaction#apdex_index}
 
 ---
 
@@ -1018,7 +1020,7 @@ ApplicationGuid *string
 
 The GUID of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#application_guid KeyTransaction#application_guid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#application_guid | KeyTransaction#application_guid}
 
 ---
 
@@ -1032,7 +1034,7 @@ BrowserApdexTarget *f64
 
 The acceptable amount of time for rendering a page in a browser before customers get frustrated (browser Apdex target).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#browser_apdex_target KeyTransaction#browser_apdex_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#browser_apdex_target | KeyTransaction#browser_apdex_target}
 
 ---
 
@@ -1046,7 +1048,7 @@ MetricName *string
 
 The name of the metric underlying this key transaction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#metric_name KeyTransaction#metric_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#metric_name | KeyTransaction#metric_name}
 
 ---
 
@@ -1060,7 +1062,7 @@ Name *string
 
 The name of the key transaction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#name KeyTransaction#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#name | KeyTransaction#name}
 
 ---
 
@@ -1072,7 +1074,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#id KeyTransaction#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/key_transaction#id | KeyTransaction#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

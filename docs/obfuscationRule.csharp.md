@@ -4,7 +4,9 @@
 
 ### ObfuscationRule <a name="ObfuscationRule" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule newrelic_obfuscation_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule | newrelic_obfuscation_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRule.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ObfuscationRule to import.
 
 The id of the existing ObfuscationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -941,7 +943,7 @@ public string[] Attribute { get; set; }
 
 Attribute names for action. An empty list applies the action to all the attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#attribute ObfuscationRule#attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#attribute | ObfuscationRule#attribute}
 
 ---
 
@@ -955,7 +957,7 @@ public string ExpressionId { get; set; }
 
 Expression Id for action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#expression_id ObfuscationRule#expression_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#expression_id | ObfuscationRule#expression_id}
 
 ---
 
@@ -969,7 +971,7 @@ public string Method { get; set; }
 
 Obfuscation method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#method ObfuscationRule#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#method | ObfuscationRule#method}
 
 ---
 
@@ -1015,7 +1017,7 @@ new ObfuscationRuleConfig {
 | <code><a href="#@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleConfig.property.name">Name</a></code> | <code>string</code> | Name of rule. |
 | <code><a href="#@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleConfig.property.accountId">AccountId</a></code> | <code>double</code> | The account id associated with the obfuscation rule. |
 | <code><a href="#@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleConfig.property.description">Description</a></code> | <code>string</code> | Description of rule. |
-| <code><a href="#@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#id ObfuscationRule#id}. |
+| <code><a href="#@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#id \| ObfuscationRule#id}. |
 
 ---
 
@@ -1099,7 +1101,7 @@ public IResolvable|ObfuscationRuleAction[] Action { get; set; }
 
 action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#action ObfuscationRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#action | ObfuscationRule#action}
 
 ---
 
@@ -1113,7 +1115,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether the rule should be applied or not to incoming data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#enabled ObfuscationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#enabled | ObfuscationRule#enabled}
 
 ---
 
@@ -1127,7 +1129,7 @@ public string Filter { get; set; }
 
 NRQL for determining whether a given log record should have obfuscation actions applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#filter ObfuscationRule#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#filter | ObfuscationRule#filter}
 
 ---
 
@@ -1141,7 +1143,7 @@ public string Name { get; set; }
 
 Name of rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#name ObfuscationRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#name | ObfuscationRule#name}
 
 ---
 
@@ -1155,7 +1157,7 @@ public double AccountId { get; set; }
 
 The account id associated with the obfuscation rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#account_id ObfuscationRule#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#account_id | ObfuscationRule#account_id}
 
 ---
 
@@ -1169,7 +1171,7 @@ public string Description { get; set; }
 
 Description of rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#description ObfuscationRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#description | ObfuscationRule#description}
 
 ---
 
@@ -1181,7 +1183,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#id ObfuscationRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/obfuscation_rule#id | ObfuscationRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,6 +1193,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ObfuscationRuleActionList <a name="ObfuscationRuleActionList" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleActionList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleActionList.Initializer"></a>
 
@@ -1351,6 +1355,8 @@ public IResolvable|ObfuscationRuleAction[] InternalValue { get; }
 
 
 ### ObfuscationRuleActionOutputReference <a name="ObfuscationRuleActionOutputReference" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleActionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.obfuscationRule.ObfuscationRuleActionOutputReference.Initializer"></a>
 

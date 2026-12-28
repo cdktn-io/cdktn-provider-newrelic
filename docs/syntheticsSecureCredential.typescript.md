@@ -4,7 +4,9 @@
 
 ### SyntheticsSecureCredential <a name="SyntheticsSecureCredential" id="@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredential"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential newrelic_synthetics_secure_credential}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential | newrelic_synthetics_secure_credential}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredential.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the SyntheticsSecureCredential
 
 The id of the existing SyntheticsSecureCredential that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -946,7 +948,7 @@ const syntheticsSecureCredentialConfig: syntheticsSecureCredential.SyntheticsSec
 | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.value">value</a></code> | <code>string</code> | The secure credential's value. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.accountId">accountId</a></code> | <code>number</code> | The New Relic account ID where you want to create the secure credential. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.description">description</a></code> | <code>string</code> | The secure credential's description. |
-| <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#id SyntheticsSecureCredential#id}. |
+| <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#id \| SyntheticsSecureCredential#id}. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.lastUpdated">lastUpdated</a></code> | <code>string</code> | The time the secure credential was last updated. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialTimeouts">SyntheticsSecureCredentialTimeouts</a></code> | timeouts block. |
 
@@ -1034,7 +1036,7 @@ The secure credential's key name.
 
 Regardless of the case used in the configuration, the provider will provide an upcased key to the underlying API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#key SyntheticsSecureCredential#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#key | SyntheticsSecureCredential#key}
 
 ---
 
@@ -1048,7 +1050,7 @@ public readonly value: string;
 
 The secure credential's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#value SyntheticsSecureCredential#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#value | SyntheticsSecureCredential#value}
 
 ---
 
@@ -1062,7 +1064,7 @@ public readonly accountId: number;
 
 The New Relic account ID where you want to create the secure credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#account_id SyntheticsSecureCredential#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#account_id | SyntheticsSecureCredential#account_id}
 
 ---
 
@@ -1076,7 +1078,7 @@ public readonly description: string;
 
 The secure credential's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#description SyntheticsSecureCredential#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#description | SyntheticsSecureCredential#description}
 
 ---
 
@@ -1088,7 +1090,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#id SyntheticsSecureCredential#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#id | SyntheticsSecureCredential#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1105,7 +1107,7 @@ public readonly lastUpdated: string;
 
 The time the secure credential was last updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#last_updated SyntheticsSecureCredential#last_updated}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#last_updated | SyntheticsSecureCredential#last_updated}
 
 ---
 
@@ -1119,7 +1121,7 @@ public readonly timeouts: SyntheticsSecureCredentialTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#timeouts SyntheticsSecureCredential#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#timeouts | SyntheticsSecureCredential#timeouts}
 
 ---
 
@@ -1137,7 +1139,7 @@ const syntheticsSecureCredentialTimeouts: syntheticsSecureCredential.SyntheticsS
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#read SyntheticsSecureCredential#read}. |
+| <code><a href="#@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#read \| SyntheticsSecureCredential#read}. |
 
 ---
 
@@ -1149,13 +1151,15 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#read SyntheticsSecureCredential#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_secure_credential#read | SyntheticsSecureCredential#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SyntheticsSecureCredentialTimeoutsOutputReference <a name="SyntheticsSecureCredentialTimeoutsOutputReference" id="@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.syntheticsSecureCredential.SyntheticsSecureCredentialTimeoutsOutputReference.Initializer"></a>
 
