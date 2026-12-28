@@ -4,7 +4,9 @@
 
 ### MonitorDowntime <a name="MonitorDowntime" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntime"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime newrelic_monitor_downtime}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime | newrelic_monitor_downtime}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntime.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the MonitorDowntime to import.
 
 The id of the existing MonitorDowntime that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1077,7 +1079,7 @@ new MonitorDowntimeConfig {
 | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.accountId">AccountId</a></code> | <code>double</code> | The ID of the New Relic account in which the Monitor Downtime shall be created. |
 | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.endRepeat">EndRepeat</a></code> | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeEndRepeat">MonitorDowntimeEndRepeat</a></code> | end_repeat block. |
 | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.frequency">Frequency</a></code> | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeFrequency">MonitorDowntimeFrequency</a></code> | frequency block. |
-| <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#id MonitorDowntime#id}. |
+| <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#id \| MonitorDowntime#id}. |
 | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.maintenanceDays">MaintenanceDays</a></code> | <code>string[]</code> | A list of maintenance days to be included with the created weekly Monitor Downtime. |
 | <code><a href="#@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeConfig.property.monitorGuids">MonitorGuids</a></code> | <code>string[]</code> | A list of GUIDs of monitors, to which the created Monitor Downtime shall be applied. |
 
@@ -1163,7 +1165,7 @@ public string EndTime { get; set; }
 
 A datetime stamp signifying the end of the Monitor Downtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#end_time MonitorDowntime#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#end_time | MonitorDowntime#end_time}
 
 ---
 
@@ -1177,7 +1179,7 @@ public string Mode { get; set; }
 
 An identifier of the type of Monitor Downtime to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#mode MonitorDowntime#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#mode | MonitorDowntime#mode}
 
 ---
 
@@ -1191,7 +1193,7 @@ public string Name { get; set; }
 
 A name to identify the Monitor Downtime to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#name MonitorDowntime#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#name | MonitorDowntime#name}
 
 ---
 
@@ -1205,7 +1207,7 @@ public string StartTime { get; set; }
 
 A datetime stamp signifying the start of the Monitor Downtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#start_time MonitorDowntime#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#start_time | MonitorDowntime#start_time}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string TimeZone { get; set; }
 
 The timezone that applies to the Monitor Downtime schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#time_zone MonitorDowntime#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#time_zone | MonitorDowntime#time_zone}
 
 ---
 
@@ -1235,7 +1237,7 @@ The ID of the New Relic account in which the Monitor Downtime shall be created.
 
 Defaults to the `account_id` in the provider{} configuration if not specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#account_id MonitorDowntime#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#account_id | MonitorDowntime#account_id}
 
 ---
 
@@ -1249,7 +1251,7 @@ public MonitorDowntimeEndRepeat EndRepeat { get; set; }
 
 end_repeat block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#end_repeat MonitorDowntime#end_repeat}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#end_repeat | MonitorDowntime#end_repeat}
 
 ---
 
@@ -1263,7 +1265,7 @@ public MonitorDowntimeFrequency Frequency { get; set; }
 
 frequency block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#frequency MonitorDowntime#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#frequency | MonitorDowntime#frequency}
 
 ---
 
@@ -1275,7 +1277,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#id MonitorDowntime#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#id | MonitorDowntime#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1292,7 +1294,7 @@ public string[] MaintenanceDays { get; set; }
 
 A list of maintenance days to be included with the created weekly Monitor Downtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#maintenance_days MonitorDowntime#maintenance_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#maintenance_days | MonitorDowntime#maintenance_days}
 
 ---
 
@@ -1306,7 +1308,7 @@ public string[] MonitorGuids { get; set; }
 
 A list of GUIDs of monitors, to which the created Monitor Downtime shall be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#monitor_guids MonitorDowntime#monitor_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#monitor_guids | MonitorDowntime#monitor_guids}
 
 ---
 
@@ -1342,7 +1344,7 @@ public string OnDate { get; set; }
 
 A date, on which the Monitor Downtime's repeat cycle is expected to end.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#on_date MonitorDowntime#on_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#on_date | MonitorDowntime#on_date}
 
 ---
 
@@ -1356,7 +1358,7 @@ public double OnRepeat { get; set; }
 
 Number of repetitions after which the Monitor Downtime's repeat cycle is expected to end.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#on_repeat MonitorDowntime#on_repeat}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#on_repeat | MonitorDowntime#on_repeat}
 
 ---
 
@@ -1392,7 +1394,7 @@ public double[] DaysOfMonth { get; set; }
 
 A numerical list of days of a month on which the Monitor Downtime is scheduled to run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#days_of_month MonitorDowntime#days_of_month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#days_of_month | MonitorDowntime#days_of_month}
 
 ---
 
@@ -1406,7 +1408,7 @@ public MonitorDowntimeFrequencyDaysOfWeek DaysOfWeek { get; set; }
 
 days_of_week block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#days_of_week MonitorDowntime#days_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#days_of_week | MonitorDowntime#days_of_week}
 
 ---
 
@@ -1442,7 +1444,7 @@ public string OrdinalDayOfMonth { get; set; }
 
 An occurrence of the day selected within the month.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#ordinal_day_of_month MonitorDowntime#ordinal_day_of_month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#ordinal_day_of_month | MonitorDowntime#ordinal_day_of_month}
 
 ---
 
@@ -1456,13 +1458,15 @@ public string WeekDay { get; set; }
 
 The day of the week on which the Monitor Downtime would run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#week_day MonitorDowntime#week_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/monitor_downtime#week_day | MonitorDowntime#week_day}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MonitorDowntimeEndRepeatOutputReference <a name="MonitorDowntimeEndRepeatOutputReference" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeEndRepeatOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeEndRepeatOutputReference.Initializer"></a>
 
@@ -1771,6 +1775,8 @@ public MonitorDowntimeEndRepeat InternalValue { get; }
 
 ### MonitorDowntimeFrequencyDaysOfWeekOutputReference <a name="MonitorDowntimeFrequencyDaysOfWeekOutputReference" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeFrequencyDaysOfWeekOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeFrequencyDaysOfWeekOutputReference.Initializer"></a>
 
 ```csharp
@@ -2063,6 +2069,8 @@ public MonitorDowntimeFrequencyDaysOfWeek InternalValue { get; }
 
 
 ### MonitorDowntimeFrequencyOutputReference <a name="MonitorDowntimeFrequencyOutputReference" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeFrequencyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.monitorDowntime.MonitorDowntimeFrequencyOutputReference.Initializer"></a>
 

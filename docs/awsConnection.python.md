@@ -4,7 +4,9 @@
 
 ### AwsConnection <a name="AwsConnection" id="@cdktn/provider-newrelic.awsConnection.AwsConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection newrelic_aws_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection | newrelic_aws_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer"></a>
 
@@ -53,7 +55,7 @@ awsConnection.AwsConnection(
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.description">description</a></code> | <code>str</code> | The description of the AWS connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Flag to indicate if the connection is enabled. True by default. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.externalId">external_id</a></code> | <code>str</code> | Optional field representing an identifier managed by the consumer. |
-| <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id AwsConnection#id}. |
+| <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id \| AwsConnection#id}. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.region">region</a></code> | <code>str</code> | Default region for this connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.scopeId">scope_id</a></code> | <code>str</code> | The scope ID (account ID or organization ID) for the AWS connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnection.Initializer.parameter.scopeType">scope_type</a></code> | <code>str</code> | The scope type for the AWS connection. Valid values are ACCOUNT and ORGANIZATION. |
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 credential block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#credential AwsConnection#credential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#credential | AwsConnection#credential}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The name of the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#name AwsConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#name | AwsConnection#name}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The account ID where the AWS connection will be created. Used when scope_type is ACCOUNT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#account_id AwsConnection#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#account_id | AwsConnection#account_id}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The description of the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#description AwsConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#description | AwsConnection#description}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Flag to indicate if the connection is enabled. True by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#enabled AwsConnection#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#enabled | AwsConnection#enabled}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Optional field representing an identifier managed by the consumer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#external_id AwsConnection#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#external_id | AwsConnection#external_id}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id AwsConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id | AwsConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -199,7 +201,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Default region for this connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#region AwsConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#region | AwsConnection#region}
 
 ---
 
@@ -209,7 +211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The scope ID (account ID or organization ID) for the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_id AwsConnection#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_id | AwsConnection#scope_id}
 
 ---
 
@@ -219,7 +221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The scope type for the AWS connection. Valid values are ACCOUNT and ORGANIZATION.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_type AwsConnection#scope_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_type | AwsConnection#scope_type}
 
 ---
 
@@ -229,7 +231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#settings AwsConnection#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#settings | AwsConnection#settings}
 
 ---
 
@@ -239,7 +241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#tag AwsConnection#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#tag | AwsConnection#tag}
 
 ---
 
@@ -688,7 +690,7 @@ def put_credential(
 
 assume_role block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#assume_role AwsConnection#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#assume_role | AwsConnection#assume_role}
 
 ---
 
@@ -894,7 +896,7 @@ The construct id used in the generated config for the AwsConnection to import.
 
 The id of the existing AwsConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1400,7 +1402,7 @@ awsConnection.AwsConnectionConfig(
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.description">description</a></code> | <code>str</code> | The description of the AWS connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Flag to indicate if the connection is enabled. True by default. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.externalId">external_id</a></code> | <code>str</code> | Optional field representing an identifier managed by the consumer. |
-| <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id AwsConnection#id}. |
+| <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id \| AwsConnection#id}. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.region">region</a></code> | <code>str</code> | Default region for this connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.scopeId">scope_id</a></code> | <code>str</code> | The scope ID (account ID or organization ID) for the AWS connection. |
 | <code><a href="#@cdktn/provider-newrelic.awsConnection.AwsConnectionConfig.property.scopeType">scope_type</a></code> | <code>str</code> | The scope type for the AWS connection. Valid values are ACCOUNT and ORGANIZATION. |
@@ -1489,7 +1491,7 @@ credential: AwsConnectionCredential
 
 credential block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#credential AwsConnection#credential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#credential | AwsConnection#credential}
 
 ---
 
@@ -1503,7 +1505,7 @@ name: str
 
 The name of the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#name AwsConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#name | AwsConnection#name}
 
 ---
 
@@ -1517,7 +1519,7 @@ account_id: typing.Union[int, float]
 
 The account ID where the AWS connection will be created. Used when scope_type is ACCOUNT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#account_id AwsConnection#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#account_id | AwsConnection#account_id}
 
 ---
 
@@ -1531,7 +1533,7 @@ description: str
 
 The description of the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#description AwsConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#description | AwsConnection#description}
 
 ---
 
@@ -1545,7 +1547,7 @@ enabled: bool | IResolvable
 
 Flag to indicate if the connection is enabled. True by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#enabled AwsConnection#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#enabled | AwsConnection#enabled}
 
 ---
 
@@ -1559,7 +1561,7 @@ external_id: str
 
 Optional field representing an identifier managed by the consumer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#external_id AwsConnection#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#external_id | AwsConnection#external_id}
 
 ---
 
@@ -1571,7 +1573,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id AwsConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#id | AwsConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1588,7 +1590,7 @@ region: str
 
 Default region for this connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#region AwsConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#region | AwsConnection#region}
 
 ---
 
@@ -1602,7 +1604,7 @@ scope_id: str
 
 The scope ID (account ID or organization ID) for the AWS connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_id AwsConnection#scope_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_id | AwsConnection#scope_id}
 
 ---
 
@@ -1616,7 +1618,7 @@ scope_type: str
 
 The scope type for the AWS connection. Valid values are ACCOUNT and ORGANIZATION.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_type AwsConnection#scope_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#scope_type | AwsConnection#scope_type}
 
 ---
 
@@ -1630,7 +1632,7 @@ settings: IResolvable | typing.List[AwsConnectionSettings]
 
 settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#settings AwsConnection#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#settings | AwsConnection#settings}
 
 ---
 
@@ -1644,7 +1646,7 @@ tag: IResolvable | typing.List[AwsConnectionTag]
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#tag AwsConnection#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#tag | AwsConnection#tag}
 
 ---
 
@@ -1678,7 +1680,7 @@ assume_role: AwsConnectionCredentialAssumeRole
 
 assume_role block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#assume_role AwsConnection#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#assume_role | AwsConnection#assume_role}
 
 ---
 
@@ -1712,7 +1714,7 @@ role_arn: str
 
 ARN of the IAM role New Relic should assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#role_arn AwsConnection#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#role_arn | AwsConnection#role_arn}
 
 ---
 
@@ -1748,7 +1750,7 @@ key: str
 
 The key or name of the setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#key AwsConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#key | AwsConnection#key}
 
 ---
 
@@ -1762,7 +1764,7 @@ value: str
 
 The value of the setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#value AwsConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#value | AwsConnection#value}
 
 ---
 
@@ -1798,7 +1800,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#key AwsConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#key | AwsConnection#key}
 
 ---
 
@@ -1812,13 +1814,15 @@ values: typing.List[str]
 
 The tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#values AwsConnection#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#values | AwsConnection#values}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AwsConnectionCredentialAssumeRoleOutputReference <a name="AwsConnectionCredentialAssumeRoleOutputReference" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionCredentialAssumeRoleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionCredentialAssumeRoleOutputReference.Initializer"></a>
 
@@ -2127,6 +2131,8 @@ internal_value: AwsConnectionCredentialAssumeRole
 
 ### AwsConnectionCredentialOutputReference <a name="AwsConnectionCredentialOutputReference" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionCredentialOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionCredentialOutputReference.Initializer"></a>
 
 ```python
@@ -2368,7 +2374,7 @@ def put_assume_role(
 
 ARN of the IAM role New Relic should assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#role_arn AwsConnection#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/aws_connection#role_arn | AwsConnection#role_arn}
 
 ---
 
@@ -2441,6 +2447,8 @@ internal_value: AwsConnectionCredential
 
 
 ### AwsConnectionSettingsList <a name="AwsConnectionSettingsList" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionSettingsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionSettingsList.Initializer"></a>
 
@@ -2611,6 +2619,8 @@ internal_value: IResolvable | typing.List[AwsConnectionSettings]
 
 
 ### AwsConnectionSettingsOutputReference <a name="AwsConnectionSettingsOutputReference" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionSettingsOutputReference.Initializer"></a>
 
@@ -2950,6 +2960,8 @@ internal_value: IResolvable | AwsConnectionSettings
 
 ### AwsConnectionTagList <a name="AwsConnectionTagList" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionTagList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionTagList.Initializer"></a>
 
 ```python
@@ -3119,6 +3131,8 @@ internal_value: IResolvable | typing.List[AwsConnectionTag]
 
 
 ### AwsConnectionTagOutputReference <a name="AwsConnectionTagOutputReference" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.awsConnection.AwsConnectionTagOutputReference.Initializer"></a>
 

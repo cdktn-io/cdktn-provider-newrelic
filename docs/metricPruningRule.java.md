@@ -4,7 +4,9 @@
 
 ### MetricPruningRule <a name="MetricPruningRule" id="@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule newrelic_metric_pruning_rule}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule | newrelic_metric_pruning_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer"></a>
 
@@ -40,7 +42,7 @@ MetricPruningRule.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer.parameter.nrql">nrql</a></code> | <code>java.lang.String</code> | The NRQL query that identifies the metric attributes to prune. |
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer.parameter.accountId">accountId</a></code> | <code>java.lang.Number</code> | The account ID in which the pruning rule is created. |
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | A human-readable description of the pruning rule. |
-| <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id MetricPruningRule#id}. |
+| <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRule.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id \| MetricPruningRule#id}. |
 
 ---
 
@@ -112,7 +114,7 @@ The NRQL query that identifies the metric attributes to prune.
 
 Must select specific attributes from Metric (e.g. `SELECT collector.name FROM Metric WHERE metricName = 'my.metric'`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#nrql MetricPruningRule#nrql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#nrql | MetricPruningRule#nrql}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The account ID in which the pruning rule is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#account_id MetricPruningRule#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#account_id | MetricPruningRule#account_id}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 A human-readable description of the pruning rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#description MetricPruningRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#description | MetricPruningRule#description}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id MetricPruningRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id | MetricPruningRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -648,7 +650,7 @@ The construct id used in the generated config for the MetricPruningRule to impor
 
 The id of the existing MetricPruningRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -978,7 +980,7 @@ MetricPruningRuleConfig.builder()
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRuleConfig.property.nrql">nrql</a></code> | <code>java.lang.String</code> | The NRQL query that identifies the metric attributes to prune. |
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRuleConfig.property.accountId">accountId</a></code> | <code>java.lang.Number</code> | The account ID in which the pruning rule is created. |
 | <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRuleConfig.property.description">description</a></code> | <code>java.lang.String</code> | A human-readable description of the pruning rule. |
-| <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRuleConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id MetricPruningRule#id}. |
+| <code><a href="#@cdktn/provider-newrelic.metricPruningRule.MetricPruningRuleConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id \| MetricPruningRule#id}. |
 
 ---
 
@@ -1064,7 +1066,7 @@ The NRQL query that identifies the metric attributes to prune.
 
 Must select specific attributes from Metric (e.g. `SELECT collector.name FROM Metric WHERE metricName = 'my.metric'`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#nrql MetricPruningRule#nrql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#nrql | MetricPruningRule#nrql}
 
 ---
 
@@ -1078,7 +1080,7 @@ public java.lang.Number getAccountId();
 
 The account ID in which the pruning rule is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#account_id MetricPruningRule#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#account_id | MetricPruningRule#account_id}
 
 ---
 
@@ -1092,7 +1094,7 @@ public java.lang.String getDescription();
 
 A human-readable description of the pruning rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#description MetricPruningRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#description | MetricPruningRule#description}
 
 ---
 
@@ -1104,7 +1106,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id MetricPruningRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/metric_pruning_rule#id | MetricPruningRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

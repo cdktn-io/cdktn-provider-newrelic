@@ -4,7 +4,9 @@
 
 ### Fleet <a name="Fleet" id="@cdktn/provider-newrelic.fleet.Fleet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet newrelic_fleet}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet | newrelic_fleet}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.fleet.Fleet.Initializer"></a>
 
@@ -45,7 +47,7 @@ fleet.Fleet(
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.managedEntityType">managed_entity_type</a></code> | <code>str</code> | The type of entities this fleet will manage. Allowed values: HOST, KUBERNETESCLUSTER. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the fleet. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.description">description</a></code> | <code>str</code> | The description of the fleet. |
-| <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id Fleet#id}. |
+| <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id \| Fleet#id}. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.operatingSystem">operating_system</a></code> | <code>str</code> | The operating system type. Required for HOST fleets. Allowed values: LINUX, WINDOWS. Must not be set for KUBERNETESCLUSTER fleets. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.organizationId">organization_id</a></code> | <code>str</code> | The organization ID. If not provided, it will be auto-fetched from the account. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.Fleet.Initializer.parameter.tags">tags</a></code> | <code>typing.List[str]</code> | Tags for the fleet in format 'key:value1,value2'. Each tag can have multiple values. |
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The type of entities this fleet will manage. Allowed values: HOST, KUBERNETESCLUSTER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#managed_entity_type Fleet#managed_entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#managed_entity_type | Fleet#managed_entity_type}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The name of the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#name Fleet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#name | Fleet#name}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The description of the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#description Fleet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#description | Fleet#description}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id Fleet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id | Fleet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +161,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The operating system type. Required for HOST fleets. Allowed values: LINUX, WINDOWS. Must not be set for KUBERNETESCLUSTER fleets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#operating_system Fleet#operating_system}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#operating_system | Fleet#operating_system}
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The organization ID. If not provided, it will be auto-fetched from the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#organization_id Fleet#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#organization_id | Fleet#organization_id}
 
 ---
 
@@ -179,7 +181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Tags for the fleet in format 'key:value1,value2'. Each tag can have multiple values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#tags Fleet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#tags | Fleet#tags}
 
 ---
 
@@ -750,7 +752,7 @@ The construct id used in the generated config for the Fleet to import.
 
 The id of the existing Fleet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,7 +1140,7 @@ fleet.FleetConfig(
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.managedEntityType">managed_entity_type</a></code> | <code>str</code> | The type of entities this fleet will manage. Allowed values: HOST, KUBERNETESCLUSTER. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.name">name</a></code> | <code>str</code> | The name of the fleet. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.description">description</a></code> | <code>str</code> | The description of the fleet. |
-| <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id Fleet#id}. |
+| <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id \| Fleet#id}. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.operatingSystem">operating_system</a></code> | <code>str</code> | The operating system type. Required for HOST fleets. Allowed values: LINUX, WINDOWS. Must not be set for KUBERNETESCLUSTER fleets. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.organizationId">organization_id</a></code> | <code>str</code> | The organization ID. If not provided, it will be auto-fetched from the account. |
 | <code><a href="#@cdktn/provider-newrelic.fleet.FleetConfig.property.tags">tags</a></code> | <code>typing.List[str]</code> | Tags for the fleet in format 'key:value1,value2'. Each tag can have multiple values. |
@@ -1225,7 +1227,7 @@ managed_entity_type: str
 
 The type of entities this fleet will manage. Allowed values: HOST, KUBERNETESCLUSTER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#managed_entity_type Fleet#managed_entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#managed_entity_type | Fleet#managed_entity_type}
 
 ---
 
@@ -1239,7 +1241,7 @@ name: str
 
 The name of the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#name Fleet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#name | Fleet#name}
 
 ---
 
@@ -1253,7 +1255,7 @@ description: str
 
 The description of the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#description Fleet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#description | Fleet#description}
 
 ---
 
@@ -1265,7 +1267,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id Fleet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#id | Fleet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1282,7 +1284,7 @@ operating_system: str
 
 The operating system type. Required for HOST fleets. Allowed values: LINUX, WINDOWS. Must not be set for KUBERNETESCLUSTER fleets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#operating_system Fleet#operating_system}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#operating_system | Fleet#operating_system}
 
 ---
 
@@ -1296,7 +1298,7 @@ organization_id: str
 
 The organization ID. If not provided, it will be auto-fetched from the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#organization_id Fleet#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#organization_id | Fleet#organization_id}
 
 ---
 
@@ -1310,7 +1312,7 @@ tags: typing.List[str]
 
 Tags for the fleet in format 'key:value1,value2'. Each tag can have multiple values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#tags Fleet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/fleet#tags | Fleet#tags}
 
 ---
 

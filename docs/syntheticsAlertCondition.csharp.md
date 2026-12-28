@@ -4,7 +4,9 @@
 
 ### SyntheticsAlertCondition <a name="SyntheticsAlertCondition" id="@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertCondition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition newrelic_synthetics_alert_condition}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition | newrelic_synthetics_alert_condition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertCondition.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the SyntheticsAlertCondition t
 
 The id of the existing SyntheticsAlertCondition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -922,7 +924,7 @@ new SyntheticsAlertConditionConfig {
 | <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.name">Name</a></code> | <code>string</code> | The title of this condition. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.policyId">PolicyId</a></code> | <code>double</code> | The ID of the policy where this condition should be used. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Set whether to enable the alert condition. Defaults to true. |
-| <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#id SyntheticsAlertCondition#id}. |
+| <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#id \| SyntheticsAlertCondition#id}. |
 | <code><a href="#@cdktn/provider-newrelic.syntheticsAlertCondition.SyntheticsAlertConditionConfig.property.runbookUrl">RunbookUrl</a></code> | <code>string</code> | Runbook URL to display in notifications. |
 
 ---
@@ -1007,7 +1009,7 @@ public string MonitorId { get; set; }
 
 The ID of the Synthetics monitor to be referenced in the alert condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#monitor_id SyntheticsAlertCondition#monitor_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#monitor_id | SyntheticsAlertCondition#monitor_id}
 
 ---
 
@@ -1021,7 +1023,7 @@ public string Name { get; set; }
 
 The title of this condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#name SyntheticsAlertCondition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#name | SyntheticsAlertCondition#name}
 
 ---
 
@@ -1035,7 +1037,7 @@ public double PolicyId { get; set; }
 
 The ID of the policy where this condition should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#policy_id SyntheticsAlertCondition#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#policy_id | SyntheticsAlertCondition#policy_id}
 
 ---
 
@@ -1049,7 +1051,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Set whether to enable the alert condition. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#enabled SyntheticsAlertCondition#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#enabled | SyntheticsAlertCondition#enabled}
 
 ---
 
@@ -1061,7 +1063,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#id SyntheticsAlertCondition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#id | SyntheticsAlertCondition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1078,7 +1080,7 @@ public string RunbookUrl { get; set; }
 
 Runbook URL to display in notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#runbook_url SyntheticsAlertCondition#runbook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/synthetics_alert_condition#runbook_url | SyntheticsAlertCondition#runbook_url}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### ScorecardRule <a name="ScorecardRule" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule newrelic_scorecard_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule | newrelic_scorecard_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRule.Initializer"></a>
 
@@ -612,7 +614,7 @@ The construct id used in the generated config for the ScorecardRule to import.
 
 The id of the existing ScorecardRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1081,7 +1083,7 @@ new ScorecardRuleConfig {
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.name">Name</a></code> | <code>string</code> | The name of the scorecard rule. |
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.nrqlEngine">NrqlEngine</a></code> | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleNrqlEngine">ScorecardRuleNrqlEngine</a></code> | nrql_engine block. |
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.description">Description</a></code> | <code>string</code> | A description of the rule. |
-| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#id ScorecardRule#id}. |
+| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#id \| ScorecardRule#id}. |
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.impactWeight">ImpactWeight</a></code> | <code>double</code> | Relative weight of this rule's contribution to the overall scorecard score. |
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.progressLevel">ProgressLevel</a></code> | <code>string</code> | The progress level ID from the parent scorecard this rule maps to (e.g. 'red'). Must match a progress_levels.id defined on the scorecard. |
 | <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleConfig.property.runInterval">RunInterval</a></code> | <code>double</code> | Evaluation frequency in minutes. |
@@ -1170,7 +1172,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether this rule is active. Set to false to pause evaluation without deleting the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#enabled ScorecardRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#enabled | ScorecardRule#enabled}
 
 ---
 
@@ -1184,7 +1186,7 @@ public string Name { get; set; }
 
 The name of the scorecard rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#name ScorecardRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#name | ScorecardRule#name}
 
 ---
 
@@ -1198,7 +1200,7 @@ public ScorecardRuleNrqlEngine NrqlEngine { get; set; }
 
 nrql_engine block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#nrql_engine ScorecardRule#nrql_engine}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#nrql_engine | ScorecardRule#nrql_engine}
 
 ---
 
@@ -1212,7 +1214,7 @@ public string Description { get; set; }
 
 A description of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#description ScorecardRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#description | ScorecardRule#description}
 
 ---
 
@@ -1224,7 +1226,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#id ScorecardRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#id | ScorecardRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1243,7 +1245,7 @@ Relative weight of this rule's contribution to the overall scorecard score.
 
 Must be a non-negative integer. Omit for equal weighting across all rules.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#impact_weight ScorecardRule#impact_weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#impact_weight | ScorecardRule#impact_weight}
 
 ---
 
@@ -1257,7 +1259,7 @@ public string ProgressLevel { get; set; }
 
 The progress level ID from the parent scorecard this rule maps to (e.g. 'red'). Must match a progress_levels.id defined on the scorecard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#progress_level ScorecardRule#progress_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#progress_level | ScorecardRule#progress_level}
 
 ---
 
@@ -1273,7 +1275,7 @@ Evaluation frequency in minutes.
 
 Must be one of: 60 (hourly), 360 (6h), 720 (12h), 1440 (daily). Omit to use the API default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#run_interval ScorecardRule#run_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#run_interval | ScorecardRule#run_interval}
 
 ---
 
@@ -1287,7 +1289,7 @@ public IResolvable|ScorecardRuleTags[] Tags { get; set; }
 
 tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#tags ScorecardRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#tags | ScorecardRule#tags}
 
 ---
 
@@ -1301,7 +1303,7 @@ public ScorecardRuleTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#timeouts ScorecardRule#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#timeouts | ScorecardRule#timeouts}
 
 ---
 
@@ -1339,7 +1341,7 @@ public double[] Accounts { get; set; }
 
 Account IDs where this rule runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#accounts ScorecardRule#accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#accounts | ScorecardRule#accounts}
 
 ---
 
@@ -1353,7 +1355,7 @@ public string Query { get; set; }
 
 The NRQL query. Must be FACET-ed and alias the result as 'score'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#query ScorecardRule#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#query | ScorecardRule#query}
 
 ---
 
@@ -1367,7 +1369,7 @@ public double[] JoinAccounts { get; set; }
 
 Additional account IDs to join with the query accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#join_accounts ScorecardRule#join_accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#join_accounts | ScorecardRule#join_accounts}
 
 ---
 
@@ -1403,7 +1405,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#key ScorecardRule#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#key | ScorecardRule#key}
 
 ---
 
@@ -1417,7 +1419,7 @@ public string[] Values { get; set; }
 
 The tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#values ScorecardRule#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#values | ScorecardRule#values}
 
 ---
 
@@ -1438,8 +1440,8 @@ new ScorecardRuleTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#create ScorecardRule#create}. |
-| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#update ScorecardRule#update}. |
+| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#create \| ScorecardRule#create}. |
+| <code><a href="#@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#update \| ScorecardRule#update}. |
 
 ---
 
@@ -1451,7 +1453,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#create ScorecardRule#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#create | ScorecardRule#create}.
 
 ---
 
@@ -1463,13 +1465,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#update ScorecardRule#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/scorecard_rule#update | ScorecardRule#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ScorecardRuleNrqlEngineOutputReference <a name="ScorecardRuleNrqlEngineOutputReference" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleNrqlEngineOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleNrqlEngineOutputReference.Initializer"></a>
 
@@ -1793,6 +1797,8 @@ public ScorecardRuleNrqlEngine InternalValue { get; }
 
 ### ScorecardRuleTagsList <a name="ScorecardRuleTagsList" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTagsList.Initializer"></a>
 
 ```csharp
@@ -1952,6 +1958,8 @@ public IResolvable|ScorecardRuleTags[] InternalValue { get; }
 
 
 ### ScorecardRuleTagsOutputReference <a name="ScorecardRuleTagsOutputReference" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTagsOutputReference.Initializer"></a>
 
@@ -2263,6 +2271,8 @@ public IResolvable|ScorecardRuleTags InternalValue { get; }
 
 
 ### ScorecardRuleTimeoutsOutputReference <a name="ScorecardRuleTimeoutsOutputReference" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.scorecardRule.ScorecardRuleTimeoutsOutputReference.Initializer"></a>
 

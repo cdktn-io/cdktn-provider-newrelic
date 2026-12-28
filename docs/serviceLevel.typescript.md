@@ -4,7 +4,9 @@
 
 ### ServiceLevel <a name="ServiceLevel" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level newrelic_service_level}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level | newrelic_service_level}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevel.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the ServiceLevel to import.
 
 The id of the existing ServiceLevel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -935,11 +937,11 @@ const serviceLevelConfig: serviceLevel.ServiceLevelConfig = { ... }
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.events">events</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents">ServiceLevelEvents</a></code> | events block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.guid">guid</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#guid ServiceLevel#guid}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name ServiceLevel#name}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.guid">guid</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#guid \| ServiceLevel#guid}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name \| ServiceLevel#name}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.objective">objective</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective">ServiceLevelObjective</a></code> | objective block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description ServiceLevel#description}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#id ServiceLevel#id}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description \| ServiceLevel#description}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#id \| ServiceLevel#id}. |
 
 ---
 
@@ -1023,7 +1025,7 @@ public readonly events: ServiceLevelEvents;
 
 events block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#events ServiceLevel#events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#events | ServiceLevel#events}
 
 ---
 
@@ -1035,7 +1037,7 @@ public readonly guid: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#guid ServiceLevel#guid}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#guid | ServiceLevel#guid}.
 
 ---
 
@@ -1047,7 +1049,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name ServiceLevel#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name | ServiceLevel#name}.
 
 ---
 
@@ -1061,7 +1063,7 @@ public readonly objective: ServiceLevelObjective;
 
 objective block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#objective ServiceLevel#objective}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#objective | ServiceLevel#objective}
 
 ---
 
@@ -1073,7 +1075,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description ServiceLevel#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description | ServiceLevel#description}.
 
 ---
 
@@ -1085,7 +1087,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#id ServiceLevel#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#id | ServiceLevel#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1106,7 +1108,7 @@ const serviceLevelEvents: serviceLevel.ServiceLevelEvents = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents.property.accountId">accountId</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#account_id ServiceLevel#account_id}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents.property.accountId">accountId</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#account_id \| ServiceLevel#account_id}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents.property.validEvents">validEvents</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents">ServiceLevelEventsValidEvents</a></code> | valid_events block. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents.property.badEvents">badEvents</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents">ServiceLevelEventsBadEvents</a></code> | bad_events block. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEvents.property.facets">facets</a></code> | <code>string[]</code> | The list of NRQL FACET attributes to group results by. |
@@ -1122,7 +1124,7 @@ public readonly accountId: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#account_id ServiceLevel#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#account_id | ServiceLevel#account_id}.
 
 ---
 
@@ -1136,7 +1138,7 @@ public readonly validEvents: ServiceLevelEventsValidEvents;
 
 valid_events block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#valid_events ServiceLevel#valid_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#valid_events | ServiceLevel#valid_events}
 
 ---
 
@@ -1150,7 +1152,7 @@ public readonly badEvents: ServiceLevelEventsBadEvents;
 
 bad_events block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#bad_events ServiceLevel#bad_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#bad_events | ServiceLevel#bad_events}
 
 ---
 
@@ -1166,7 +1168,7 @@ The list of NRQL FACET attributes to group results by.
 
 These facets are applied to all event queries (valid, good or bad events). A maximum of 2 facets can be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#facets ServiceLevel#facets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#facets | ServiceLevel#facets}
 
 ---
 
@@ -1180,7 +1182,7 @@ public readonly goodEvents: ServiceLevelEventsGoodEvents;
 
 good_events block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#good_events ServiceLevel#good_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#good_events | ServiceLevel#good_events}
 
 ---
 
@@ -1198,9 +1200,9 @@ const serviceLevelEventsBadEvents: serviceLevel.ServiceLevelEventsBadEvents = { 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from \| ServiceLevel#from}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents.property.select">select</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect">ServiceLevelEventsBadEventsSelect</a></code> | select block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where \| ServiceLevel#where}. |
 
 ---
 
@@ -1212,7 +1214,7 @@ public readonly from: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from | ServiceLevel#from}.
 
 ---
 
@@ -1226,7 +1228,7 @@ public readonly select: ServiceLevelEventsBadEventsSelect;
 
 select block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select ServiceLevel#select}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select | ServiceLevel#select}
 
 ---
 
@@ -1238,7 +1240,7 @@ public readonly where: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where | ServiceLevel#where}.
 
 ---
 
@@ -1256,8 +1258,8 @@ const serviceLevelEventsBadEventsSelect: serviceLevel.ServiceLevelEventsBadEvent
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function \| ServiceLevel#function}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute \| ServiceLevel#attribute}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelect.property.threshold">threshold</a></code> | <code>number</code> | The event threshold to use in the SELECT clause. |
 
 ---
@@ -1270,7 +1272,7 @@ public readonly function: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function | ServiceLevel#function}.
 
 ---
 
@@ -1282,7 +1284,7 @@ public readonly attribute: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute | ServiceLevel#attribute}.
 
 ---
 
@@ -1296,7 +1298,7 @@ public readonly threshold: number;
 
 The event threshold to use in the SELECT clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold ServiceLevel#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold | ServiceLevel#threshold}
 
 ---
 
@@ -1314,9 +1316,9 @@ const serviceLevelEventsGoodEvents: serviceLevel.ServiceLevelEventsGoodEvents = 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from \| ServiceLevel#from}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEvents.property.select">select</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect">ServiceLevelEventsGoodEventsSelect</a></code> | select block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where \| ServiceLevel#where}. |
 
 ---
 
@@ -1328,7 +1330,7 @@ public readonly from: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from | ServiceLevel#from}.
 
 ---
 
@@ -1342,7 +1344,7 @@ public readonly select: ServiceLevelEventsGoodEventsSelect;
 
 select block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select ServiceLevel#select}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select | ServiceLevel#select}
 
 ---
 
@@ -1354,7 +1356,7 @@ public readonly where: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where | ServiceLevel#where}.
 
 ---
 
@@ -1372,8 +1374,8 @@ const serviceLevelEventsGoodEventsSelect: serviceLevel.ServiceLevelEventsGoodEve
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function \| ServiceLevel#function}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute \| ServiceLevel#attribute}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelect.property.threshold">threshold</a></code> | <code>number</code> | The event threshold to use in the SELECT clause. |
 
 ---
@@ -1386,7 +1388,7 @@ public readonly function: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function | ServiceLevel#function}.
 
 ---
 
@@ -1398,7 +1400,7 @@ public readonly attribute: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute | ServiceLevel#attribute}.
 
 ---
 
@@ -1412,7 +1414,7 @@ public readonly threshold: number;
 
 The event threshold to use in the SELECT clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold ServiceLevel#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold | ServiceLevel#threshold}
 
 ---
 
@@ -1430,9 +1432,9 @@ const serviceLevelEventsValidEvents: serviceLevel.ServiceLevelEventsValidEvents 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents.property.from">from</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from \| ServiceLevel#from}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents.property.select">select</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect">ServiceLevelEventsValidEventsSelect</a></code> | select block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEvents.property.where">where</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where \| ServiceLevel#where}. |
 
 ---
 
@@ -1444,7 +1446,7 @@ public readonly from: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from ServiceLevel#from}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#from | ServiceLevel#from}.
 
 ---
 
@@ -1458,7 +1460,7 @@ public readonly select: ServiceLevelEventsValidEventsSelect;
 
 select block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select ServiceLevel#select}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#select | ServiceLevel#select}
 
 ---
 
@@ -1470,7 +1472,7 @@ public readonly where: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where ServiceLevel#where}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#where | ServiceLevel#where}.
 
 ---
 
@@ -1488,8 +1490,8 @@ const serviceLevelEventsValidEventsSelect: serviceLevel.ServiceLevelEventsValidE
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect.property.function">function</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function \| ServiceLevel#function}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect.property.attribute">attribute</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute \| ServiceLevel#attribute}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelect.property.threshold">threshold</a></code> | <code>number</code> | The event threshold to use in the SELECT clause. |
 
 ---
@@ -1502,7 +1504,7 @@ public readonly function: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function ServiceLevel#function}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#function | ServiceLevel#function}.
 
 ---
 
@@ -1514,7 +1516,7 @@ public readonly attribute: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute ServiceLevel#attribute}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#attribute | ServiceLevel#attribute}.
 
 ---
 
@@ -1528,7 +1530,7 @@ public readonly threshold: number;
 
 The event threshold to use in the SELECT clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold ServiceLevel#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#threshold | ServiceLevel#threshold}
 
 ---
 
@@ -1546,10 +1548,10 @@ const serviceLevelObjective: serviceLevel.ServiceLevelObjective = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.target">target</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#target ServiceLevel#target}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.target">target</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#target \| ServiceLevel#target}. |
 | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.timeWindow">timeWindow</a></code> | <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindow">ServiceLevelObjectiveTimeWindow</a></code> | time_window block. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description ServiceLevel#description}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name ServiceLevel#name}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description \| ServiceLevel#description}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjective.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name \| ServiceLevel#name}. |
 
 ---
 
@@ -1561,7 +1563,7 @@ public readonly target: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#target ServiceLevel#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#target | ServiceLevel#target}.
 
 ---
 
@@ -1575,7 +1577,7 @@ public readonly timeWindow: ServiceLevelObjectiveTimeWindow;
 
 time_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#time_window ServiceLevel#time_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#time_window | ServiceLevel#time_window}
 
 ---
 
@@ -1587,7 +1589,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description ServiceLevel#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#description | ServiceLevel#description}.
 
 ---
 
@@ -1599,7 +1601,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name ServiceLevel#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#name | ServiceLevel#name}.
 
 ---
 
@@ -1631,7 +1633,7 @@ public readonly rolling: ServiceLevelObjectiveTimeWindowRolling;
 
 rolling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#rolling ServiceLevel#rolling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#rolling | ServiceLevel#rolling}
 
 ---
 
@@ -1649,8 +1651,8 @@ const serviceLevelObjectiveTimeWindowRolling: serviceLevel.ServiceLevelObjective
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRolling.property.count">count</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#count ServiceLevel#count}. |
-| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRolling.property.unit">unit</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#unit ServiceLevel#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRolling.property.count">count</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#count \| ServiceLevel#count}. |
+| <code><a href="#@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRolling.property.unit">unit</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#unit \| ServiceLevel#unit}. |
 
 ---
 
@@ -1662,7 +1664,7 @@ public readonly count: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#count ServiceLevel#count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#count | ServiceLevel#count}.
 
 ---
 
@@ -1674,13 +1676,15 @@ public readonly unit: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#unit ServiceLevel#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/service_level#unit | ServiceLevel#unit}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceLevelEventsBadEventsOutputReference <a name="ServiceLevelEventsBadEventsOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsOutputReference.Initializer"></a>
 
@@ -2024,6 +2028,8 @@ public readonly internalValue: ServiceLevelEventsBadEvents;
 
 ### ServiceLevelEventsBadEventsSelectOutputReference <a name="ServiceLevelEventsBadEventsSelectOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelectOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsBadEventsSelectOutputReference.Initializer"></a>
 
 ```typescript
@@ -2352,6 +2358,8 @@ public readonly internalValue: ServiceLevelEventsBadEventsSelect;
 
 
 ### ServiceLevelEventsGoodEventsOutputReference <a name="ServiceLevelEventsGoodEventsOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsOutputReference.Initializer"></a>
 
@@ -2695,6 +2703,8 @@ public readonly internalValue: ServiceLevelEventsGoodEvents;
 
 ### ServiceLevelEventsGoodEventsSelectOutputReference <a name="ServiceLevelEventsGoodEventsSelectOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelectOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsGoodEventsSelectOutputReference.Initializer"></a>
 
 ```typescript
@@ -3023,6 +3033,8 @@ public readonly internalValue: ServiceLevelEventsGoodEventsSelect;
 
 
 ### ServiceLevelEventsOutputReference <a name="ServiceLevelEventsOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsOutputReference.Initializer"></a>
 
@@ -3443,6 +3455,8 @@ public readonly internalValue: ServiceLevelEvents;
 
 ### ServiceLevelEventsValidEventsOutputReference <a name="ServiceLevelEventsValidEventsOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsOutputReference.Initializer"></a>
 
 ```typescript
@@ -3785,6 +3799,8 @@ public readonly internalValue: ServiceLevelEventsValidEvents;
 
 ### ServiceLevelEventsValidEventsSelectOutputReference <a name="ServiceLevelEventsValidEventsSelectOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelectOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelEventsValidEventsSelectOutputReference.Initializer"></a>
 
 ```typescript
@@ -4113,6 +4129,8 @@ public readonly internalValue: ServiceLevelEventsValidEventsSelect;
 
 
 ### ServiceLevelObjectiveOutputReference <a name="ServiceLevelObjectiveOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveOutputReference.Initializer"></a>
 
@@ -4478,6 +4496,8 @@ public readonly internalValue: ServiceLevelObjective;
 
 ### ServiceLevelObjectiveTimeWindowOutputReference <a name="ServiceLevelObjectiveTimeWindowOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowOutputReference.Initializer"></a>
 
 ```typescript
@@ -4761,6 +4781,8 @@ public readonly internalValue: ServiceLevelObjectiveTimeWindow;
 
 
 ### ServiceLevelObjectiveTimeWindowRollingOutputReference <a name="ServiceLevelObjectiveTimeWindowRollingOutputReference" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRollingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.serviceLevel.ServiceLevelObjectiveTimeWindowRollingOutputReference.Initializer"></a>
 

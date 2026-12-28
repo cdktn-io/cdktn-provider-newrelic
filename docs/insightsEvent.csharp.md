@@ -4,7 +4,9 @@
 
 ### InsightsEvent <a name="InsightsEvent" id="@cdktn/provider-newrelic.insightsEvent.InsightsEvent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event newrelic_insights_event}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event | newrelic_insights_event}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.insightsEvent.InsightsEvent.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the InsightsEvent to import.
 
 The id of the existing InsightsEvent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -815,7 +817,7 @@ new InsightsEventConfig {
 | <code><a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventConfig.property.event">Event</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventEvent">InsightsEventEvent</a>[]</code> | event block. |
-| <code><a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#id InsightsEvent#id}. |
+| <code><a href="#@cdktn/provider-newrelic.insightsEvent.InsightsEventConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#id \| InsightsEvent#id}. |
 
 ---
 
@@ -899,7 +901,7 @@ public IResolvable|InsightsEventEvent[] Event { get; set; }
 
 event block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#event InsightsEvent#event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#event | InsightsEvent#event}
 
 ---
 
@@ -911,7 +913,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#id InsightsEvent#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#id | InsightsEvent#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -952,7 +954,7 @@ public IResolvable|InsightsEventEventAttribute[] Attribute { get; set; }
 
 attribute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#attribute InsightsEvent#attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#attribute | InsightsEvent#attribute}
 
 ---
 
@@ -966,7 +968,7 @@ public string Type { get; set; }
 
 The event's name. Can be a combination of alphanumeric characters, underscores, and colons.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#type InsightsEvent#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#type | InsightsEvent#type}
 
 ---
 
@@ -980,7 +982,7 @@ public double Timestamp { get; set; }
 
 Must be a Unix epoch timestamp. You can define timestamps either in seconds or in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#timestamp InsightsEvent#timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#timestamp | InsightsEvent#timestamp}
 
 ---
 
@@ -1018,7 +1020,7 @@ public string Key { get; set; }
 
 The name of the attribute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#key InsightsEvent#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#key | InsightsEvent#key}
 
 ---
 
@@ -1032,7 +1034,7 @@ public string Value { get; set; }
 
 The value of the attribute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#value InsightsEvent#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#value | InsightsEvent#value}
 
 ---
 
@@ -1048,13 +1050,15 @@ Specify the type for the attribute value.
 
 This is useful when passing integer or float values to Insights. Allowed values are string, int, or float. Defaults to string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#type InsightsEvent#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/insights_event#type | InsightsEvent#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### InsightsEventEventAttributeList <a name="InsightsEventEventAttributeList" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventAttributeList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventAttributeList.Initializer"></a>
 
@@ -1215,6 +1219,8 @@ public IResolvable|InsightsEventEventAttribute[] InternalValue { get; }
 
 
 ### InsightsEventEventAttributeOutputReference <a name="InsightsEventEventAttributeOutputReference" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventAttributeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventAttributeOutputReference.Initializer"></a>
 
@@ -1556,6 +1562,8 @@ public IResolvable|InsightsEventEventAttribute InternalValue { get; }
 
 ### InsightsEventEventList <a name="InsightsEventEventList" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventList.Initializer"></a>
 
 ```csharp
@@ -1715,6 +1723,8 @@ public IResolvable|InsightsEventEvent[] InternalValue { get; }
 
 
 ### InsightsEventEventOutputReference <a name="InsightsEventEventOutputReference" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.insightsEvent.InsightsEventEventOutputReference.Initializer"></a>
 

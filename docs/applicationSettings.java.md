@@ -4,7 +4,9 @@
 
 ### ApplicationSettings <a name="ApplicationSettings" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings newrelic_application_settings}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings | newrelic_application_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer"></a>
 
@@ -52,7 +54,7 @@ ApplicationSettings.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.endUserApdexThreshold">endUserApdexThreshold</a></code> | <code>java.lang.Number</code> | Dummy field to support backward compatibility of previous version.should be removed with next major version. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.errorCollector">errorCollector</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollector">ApplicationSettingsErrorCollector</a>></code> | error_collector block. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.guid">guid</a></code> | <code>java.lang.String</code> | The GUID of the application in New Relic. |
-| <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id ApplicationSettings#id}. |
+| <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id \| ApplicationSettings#id}. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The name of the application in New Relic. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.tracerType">tracerType</a></code> | <code>java.lang.String</code> | The type of tracer to use, either 'CROSS_APPLICATION_TRACER', 'DISTRIBUTED_TRACING', 'NONE', or 'OPT_OUT'. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettings.Initializer.parameter.transactionTracer">transactionTracer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracer">ApplicationSettingsTransactionTracer</a>></code> | transaction_tracer block. |
@@ -126,7 +128,7 @@ Must be unique amongst siblings in the same scope
 
 The response time threshold value for Apdex score calculation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#app_apdex_threshold ApplicationSettings#app_apdex_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#app_apdex_threshold | ApplicationSettings#app_apdex_threshold}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Dummy field to support backward compatibility of previous version.should be removed with next major version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_real_user_monitoring ApplicationSettings#enable_real_user_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_real_user_monitoring | ApplicationSettings#enable_real_user_monitoring}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Samples and reports the slowest database queries in your traces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_slow_sql ApplicationSettings#enable_slow_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_slow_sql | ApplicationSettings#enable_slow_sql}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Enable or disable the thread profiler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_thread_profiler ApplicationSettings#enable_thread_profiler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_thread_profiler | ApplicationSettings#enable_thread_profiler}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Dummy field to support backward compatibility of previous version.should be removed with next major version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#end_user_apdex_threshold ApplicationSettings#end_user_apdex_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#end_user_apdex_threshold | ApplicationSettings#end_user_apdex_threshold}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 error_collector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#error_collector ApplicationSettings#error_collector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#error_collector | ApplicationSettings#error_collector}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The GUID of the application in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#guid ApplicationSettings#guid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#guid | ApplicationSettings#guid}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id ApplicationSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id | ApplicationSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -207,7 +209,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The name of the application in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#name ApplicationSettings#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#name | ApplicationSettings#name}
 
 ---
 
@@ -217,7 +219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The type of tracer to use, either 'CROSS_APPLICATION_TRACER', 'DISTRIBUTED_TRACING', 'NONE', or 'OPT_OUT'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#tracer_type ApplicationSettings#tracer_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#tracer_type | ApplicationSettings#tracer_type}
 
 ---
 
@@ -227,7 +229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 transaction_tracer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_tracer ApplicationSettings#transaction_tracer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_tracer | ApplicationSettings#transaction_tracer}
 
 ---
 
@@ -237,7 +239,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 Enable or disable server side monitoring.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#use_server_side_config ApplicationSettings#use_server_side_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#use_server_side_config | ApplicationSettings#use_server_side_config}
 
 ---
 
@@ -831,7 +833,7 @@ The construct id used in the generated config for the ApplicationSettings to imp
 
 The id of the existing ApplicationSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1349,7 +1351,7 @@ ApplicationSettingsConfig.builder()
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.endUserApdexThreshold">endUserApdexThreshold</a></code> | <code>java.lang.Number</code> | Dummy field to support backward compatibility of previous version.should be removed with next major version. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.errorCollector">errorCollector</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollector">ApplicationSettingsErrorCollector</a>></code> | error_collector block. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.guid">guid</a></code> | <code>java.lang.String</code> | The GUID of the application in New Relic. |
-| <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id ApplicationSettings#id}. |
+| <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id \| ApplicationSettings#id}. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.name">name</a></code> | <code>java.lang.String</code> | The name of the application in New Relic. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.tracerType">tracerType</a></code> | <code>java.lang.String</code> | The type of tracer to use, either 'CROSS_APPLICATION_TRACER', 'DISTRIBUTED_TRACING', 'NONE', or 'OPT_OUT'. |
 | <code><a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsConfig.property.transactionTracer">transactionTracer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracer">ApplicationSettingsTransactionTracer</a>></code> | transaction_tracer block. |
@@ -1437,7 +1439,7 @@ public java.lang.Number getAppApdexThreshold();
 
 The response time threshold value for Apdex score calculation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#app_apdex_threshold ApplicationSettings#app_apdex_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#app_apdex_threshold | ApplicationSettings#app_apdex_threshold}
 
 ---
 
@@ -1451,7 +1453,7 @@ public java.lang.Boolean|IResolvable getEnableRealUserMonitoring();
 
 Dummy field to support backward compatibility of previous version.should be removed with next major version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_real_user_monitoring ApplicationSettings#enable_real_user_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_real_user_monitoring | ApplicationSettings#enable_real_user_monitoring}
 
 ---
 
@@ -1465,7 +1467,7 @@ public java.lang.Boolean|IResolvable getEnableSlowSql();
 
 Samples and reports the slowest database queries in your traces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_slow_sql ApplicationSettings#enable_slow_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_slow_sql | ApplicationSettings#enable_slow_sql}
 
 ---
 
@@ -1479,7 +1481,7 @@ public java.lang.Boolean|IResolvable getEnableThreadProfiler();
 
 Enable or disable the thread profiler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_thread_profiler ApplicationSettings#enable_thread_profiler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#enable_thread_profiler | ApplicationSettings#enable_thread_profiler}
 
 ---
 
@@ -1493,7 +1495,7 @@ public java.lang.Number getEndUserApdexThreshold();
 
 Dummy field to support backward compatibility of previous version.should be removed with next major version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#end_user_apdex_threshold ApplicationSettings#end_user_apdex_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#end_user_apdex_threshold | ApplicationSettings#end_user_apdex_threshold}
 
 ---
 
@@ -1507,7 +1509,7 @@ public IResolvable|java.util.List<ApplicationSettingsErrorCollector> getErrorCol
 
 error_collector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#error_collector ApplicationSettings#error_collector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#error_collector | ApplicationSettings#error_collector}
 
 ---
 
@@ -1521,7 +1523,7 @@ public java.lang.String getGuid();
 
 The GUID of the application in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#guid ApplicationSettings#guid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#guid | ApplicationSettings#guid}
 
 ---
 
@@ -1533,7 +1535,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id ApplicationSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#id | ApplicationSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1550,7 +1552,7 @@ public java.lang.String getName();
 
 The name of the application in New Relic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#name ApplicationSettings#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#name | ApplicationSettings#name}
 
 ---
 
@@ -1564,7 +1566,7 @@ public java.lang.String getTracerType();
 
 The type of tracer to use, either 'CROSS_APPLICATION_TRACER', 'DISTRIBUTED_TRACING', 'NONE', or 'OPT_OUT'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#tracer_type ApplicationSettings#tracer_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#tracer_type | ApplicationSettings#tracer_type}
 
 ---
 
@@ -1578,7 +1580,7 @@ public IResolvable|java.util.List<ApplicationSettingsTransactionTracer> getTrans
 
 transaction_tracer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_tracer ApplicationSettings#transaction_tracer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_tracer | ApplicationSettings#transaction_tracer}
 
 ---
 
@@ -1592,7 +1594,7 @@ public java.lang.Boolean|IResolvable getUseServerSideConfig();
 
 Enable or disable server side monitoring.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#use_server_side_config ApplicationSettings#use_server_side_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#use_server_side_config | ApplicationSettings#use_server_side_config}
 
 ---
 
@@ -1632,7 +1634,7 @@ public java.util.List<java.lang.String> getExpectedErrorClasses();
 
 A list of error classes that are expected and should not trigger alerts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#expected_error_classes ApplicationSettings#expected_error_classes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#expected_error_classes | ApplicationSettings#expected_error_classes}
 
 ---
 
@@ -1646,7 +1648,7 @@ public java.util.List<java.lang.String> getExpectedErrorCodes();
 
 A list of error codes that are expected and should not trigger alerts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#expected_error_codes ApplicationSettings#expected_error_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#expected_error_codes | ApplicationSettings#expected_error_codes}
 
 ---
 
@@ -1660,7 +1662,7 @@ public java.util.List<java.lang.String> getIgnoredErrorClasses();
 
 A list of error classes that should be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#ignored_error_classes ApplicationSettings#ignored_error_classes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#ignored_error_classes | ApplicationSettings#ignored_error_classes}
 
 ---
 
@@ -1674,7 +1676,7 @@ public java.util.List<java.lang.String> getIgnoredErrorCodes();
 
 A list of error codes that should be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#ignored_error_codes ApplicationSettings#ignored_error_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#ignored_error_codes | ApplicationSettings#ignored_error_codes}
 
 ---
 
@@ -1716,7 +1718,7 @@ public IResolvable|java.util.List<ApplicationSettingsTransactionTracerExplainQue
 
 explain_query_plans block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#explain_query_plans ApplicationSettings#explain_query_plans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#explain_query_plans | ApplicationSettings#explain_query_plans}
 
 ---
 
@@ -1730,7 +1732,7 @@ public ApplicationSettingsTransactionTracerSql getSql();
 
 sql block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#sql ApplicationSettings#sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#sql | ApplicationSettings#sql}
 
 ---
 
@@ -1744,7 +1746,7 @@ public java.lang.Number getStackTraceThresholdValue();
 
 The response time threshold value for capturing stack traces of SQL queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#stack_trace_threshold_value ApplicationSettings#stack_trace_threshold_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#stack_trace_threshold_value | ApplicationSettings#stack_trace_threshold_value}
 
 ---
 
@@ -1758,7 +1760,7 @@ public java.lang.String getTransactionThresholdType();
 
 The type of threshold for transaction tracing, either 'APDEX_F' or 'VALUE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_threshold_type ApplicationSettings#transaction_threshold_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_threshold_type | ApplicationSettings#transaction_threshold_type}
 
 ---
 
@@ -1772,7 +1774,7 @@ public java.lang.Number getTransactionThresholdValue();
 
 The threshold value for transaction tracing when 'transaction_threshold_type' is 'VALUE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_threshold_value ApplicationSettings#transaction_threshold_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#transaction_threshold_value | ApplicationSettings#transaction_threshold_value}
 
 ---
 
@@ -1808,7 +1810,7 @@ public java.lang.String getQueryPlanThresholdType();
 
 The type of threshold for explain plans, either 'APDEX_F' or 'VALUE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#query_plan_threshold_type ApplicationSettings#query_plan_threshold_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#query_plan_threshold_type | ApplicationSettings#query_plan_threshold_type}
 
 ---
 
@@ -1822,7 +1824,7 @@ public java.lang.Number getQueryPlanThresholdValue();
 
 The threshold value for explain plans when 'query_plan_threshold_type' is 'VALUE'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#query_plan_threshold_value ApplicationSettings#query_plan_threshold_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#query_plan_threshold_value | ApplicationSettings#query_plan_threshold_value}
 
 ---
 
@@ -1856,13 +1858,15 @@ public java.lang.String getRecordSql();
 
 The level of SQL recording, either 'OBFUSCATED', 'OFF', or 'RAW'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#record_sql ApplicationSettings#record_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/application_settings#record_sql | ApplicationSettings#record_sql}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationSettingsErrorCollectorList <a name="ApplicationSettingsErrorCollectorList" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollectorList.Initializer"></a>
 
@@ -2023,6 +2027,8 @@ public IResolvable|java.util.List<ApplicationSettingsErrorCollector> getInternal
 
 
 ### ApplicationSettingsErrorCollectorOutputReference <a name="ApplicationSettingsErrorCollectorOutputReference" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollectorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsErrorCollectorOutputReference.Initializer"></a>
 
@@ -2407,6 +2413,8 @@ public IResolvable|ApplicationSettingsErrorCollector getInternalValue();
 
 ### ApplicationSettingsTransactionTracerExplainQueryPlansList <a name="ApplicationSettingsTransactionTracerExplainQueryPlansList" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerExplainQueryPlansList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerExplainQueryPlansList.Initializer"></a>
 
 ```java
@@ -2566,6 +2574,8 @@ public IResolvable|java.util.List<ApplicationSettingsTransactionTracerExplainQue
 
 
 ### ApplicationSettingsTransactionTracerExplainQueryPlansOutputReference <a name="ApplicationSettingsTransactionTracerExplainQueryPlansOutputReference" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerExplainQueryPlansOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerExplainQueryPlansOutputReference.Initializer"></a>
 
@@ -2892,6 +2902,8 @@ public IResolvable|ApplicationSettingsTransactionTracerExplainQueryPlans getInte
 
 ### ApplicationSettingsTransactionTracerList <a name="ApplicationSettingsTransactionTracerList" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerList.Initializer"></a>
 
 ```java
@@ -3051,6 +3063,8 @@ public IResolvable|java.util.List<ApplicationSettingsTransactionTracer> getInter
 
 
 ### ApplicationSettingsTransactionTracerOutputReference <a name="ApplicationSettingsTransactionTracerOutputReference" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerOutputReference.Initializer"></a>
 
@@ -3489,6 +3503,8 @@ public IResolvable|ApplicationSettingsTransactionTracer getInternalValue();
 
 
 ### ApplicationSettingsTransactionTracerSqlOutputReference <a name="ApplicationSettingsTransactionTracerSqlOutputReference" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerSqlOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.applicationSettings.ApplicationSettingsTransactionTracerSqlOutputReference.Initializer"></a>
 

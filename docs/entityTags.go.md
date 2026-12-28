@@ -4,7 +4,9 @@
 
 ### EntityTags <a name="EntityTags" id="@cdktn/provider-newrelic.entityTags.EntityTags"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags newrelic_entity_tags}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags | newrelic_entity_tags}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.entityTags.EntityTags.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the EntityTags to import.
 
 The id of the existing EntityTags that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -882,7 +884,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/entitytags"
 | <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.guid">Guid</a></code> | <code>*string</code> | The guid of the entity to tag. |
 | <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.tag">Tag</a></code> | <code>interface{}</code> | tag block. |
-| <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#id EntityTags#id}. |
+| <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#id \| EntityTags#id}. |
 | <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsTimeouts">EntityTagsTimeouts</a></code> | timeouts block. |
 
 ---
@@ -967,7 +969,7 @@ Guid *string
 
 The guid of the entity to tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#guid EntityTags#guid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#guid | EntityTags#guid}
 
 ---
 
@@ -981,7 +983,7 @@ Tag interface{}
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#tag EntityTags#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#tag | EntityTags#tag}
 
 ---
 
@@ -993,7 +995,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#id EntityTags#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#id | EntityTags#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1010,7 +1012,7 @@ Timeouts EntityTagsTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#timeouts EntityTags#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#timeouts | EntityTags#timeouts}
 
 ---
 
@@ -1046,7 +1048,7 @@ Key *string
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#key EntityTags#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#key | EntityTags#key}
 
 ---
 
@@ -1060,7 +1062,7 @@ Values *[]*string
 
 The tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#values EntityTags#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#values | EntityTags#values}
 
 ---
 
@@ -1080,7 +1082,7 @@ import "github.com/cdktn-io/cdktn-provider-newrelic-go/newrelic/v17/entitytags"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#create EntityTags#create}. |
+| <code><a href="#@cdktn/provider-newrelic.entityTags.EntityTagsTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#create \| EntityTags#create}. |
 
 ---
 
@@ -1092,13 +1094,15 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#create EntityTags#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/entity_tags#create | EntityTags#create}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EntityTagsTagList <a name="EntityTagsTagList" id="@cdktn/provider-newrelic.entityTags.EntityTagsTagList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.entityTags.EntityTagsTagList.Initializer"></a>
 
@@ -1259,6 +1263,8 @@ func InternalValue() interface{}
 
 
 ### EntityTagsTagOutputReference <a name="EntityTagsTagOutputReference" id="@cdktn/provider-newrelic.entityTags.EntityTagsTagOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.entityTags.EntityTagsTagOutputReference.Initializer"></a>
 
@@ -1570,6 +1576,8 @@ func InternalValue() interface{}
 
 
 ### EntityTagsTimeoutsOutputReference <a name="EntityTagsTimeoutsOutputReference" id="@cdktn/provider-newrelic.entityTags.EntityTagsTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.entityTags.EntityTagsTimeoutsOutputReference.Initializer"></a>
 

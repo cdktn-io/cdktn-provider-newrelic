@@ -4,7 +4,9 @@
 
 ### OneDashboard <a name="OneDashboard" id="@cdktn/provider-newrelic.oneDashboard.OneDashboard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard newrelic_one_dashboard}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard | newrelic_one_dashboard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer"></a>
 
@@ -44,7 +46,7 @@ OneDashboard.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.page">page</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPage">OneDashboardPage</a>></code> | page block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.accountId">accountId</a></code> | <code>java.lang.Number</code> | The New Relic account ID where you want to create the dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | The dashboard's description. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id \| OneDashboard#id}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.permissions">permissions</a></code> | <code>java.lang.String</code> | Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboard.Initializer.parameter.variable">variable</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardVariable">OneDashboardVariable</a>></code> | variable block. |
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The dashboard's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 page block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#page OneDashboard#page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#page | OneDashboard#page}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The New Relic account ID where you want to create the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 The dashboard's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id | OneDashboard#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -167,7 +169,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#permissions OneDashboard#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#permissions | OneDashboard#permissions}
 
 ---
 
@@ -177,7 +179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newre
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#variable OneDashboard#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#variable | OneDashboard#variable}
 
 ---
 
@@ -722,7 +724,7 @@ The construct id used in the generated config for the OneDashboard to import.
 
 The id of the existing OneDashboard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1133,7 +1135,7 @@ OneDashboardConfig.builder()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.page">page</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPage">OneDashboardPage</a>></code> | page block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.accountId">accountId</a></code> | <code>java.lang.Number</code> | The New Relic account ID where you want to create the dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.description">description</a></code> | <code>java.lang.String</code> | The dashboard's description. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id \| OneDashboard#id}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.permissions">permissions</a></code> | <code>java.lang.String</code> | Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardConfig.property.variable">variable</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardVariable">OneDashboardVariable</a>></code> | variable block. |
 
@@ -1219,7 +1221,7 @@ public java.lang.String getName();
 
 The dashboard's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -1233,7 +1235,7 @@ public IResolvable|java.util.List<OneDashboardPage> getPage();
 
 page block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#page OneDashboard#page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#page | OneDashboard#page}
 
 ---
 
@@ -1247,7 +1249,7 @@ public java.lang.Number getAccountId();
 
 The New Relic account ID where you want to create the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -1261,7 +1263,7 @@ public java.lang.String getDescription();
 
 The dashboard's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -1273,7 +1275,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id OneDashboard#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#id | OneDashboard#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1290,7 +1292,7 @@ public java.lang.String getPermissions();
 
 Determines who can see or edit the dashboard. Valid values are private, public_read_only, public_read_write. Defaults to public_read_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#permissions OneDashboard#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#permissions | OneDashboard#permissions}
 
 ---
 
@@ -1304,7 +1306,7 @@ public IResolvable|java.util.List<OneDashboardVariable> getVariable();
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#variable OneDashboard#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#variable | OneDashboard#variable}
 
 ---
 
@@ -1370,7 +1372,7 @@ public java.lang.String getName();
 
 The dashboard page's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -1384,7 +1386,7 @@ public java.lang.String getDescription();
 
 The dashboard page's description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -1398,7 +1400,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetArea> getWidgetArea();
 
 widget_area block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_area OneDashboard#widget_area}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_area | OneDashboard#widget_area}
 
 ---
 
@@ -1412,7 +1414,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBar> getWidgetBar();
 
 widget_bar block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bar OneDashboard#widget_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bar | OneDashboard#widget_bar}
 
 ---
 
@@ -1426,7 +1428,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboard> getWidgetBill
 
 widget_billboard block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_billboard OneDashboard#widget_billboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_billboard | OneDashboard#widget_billboard}
 
 ---
 
@@ -1440,7 +1442,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBullet> getWidgetBullet(
 
 widget_bullet block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bullet OneDashboard#widget_bullet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_bullet | OneDashboard#widget_bullet}
 
 ---
 
@@ -1454,7 +1456,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnel> getWidgetFunnel(
 
 widget_funnel block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_funnel OneDashboard#widget_funnel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_funnel | OneDashboard#widget_funnel}
 
 ---
 
@@ -1468,7 +1470,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmap> getWidgetHeatma
 
 widget_heatmap block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_heatmap OneDashboard#widget_heatmap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_heatmap | OneDashboard#widget_heatmap}
 
 ---
 
@@ -1482,7 +1484,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogram> getWidgetHist
 
 widget_histogram block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_histogram OneDashboard#widget_histogram}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_histogram | OneDashboard#widget_histogram}
 
 ---
 
@@ -1496,7 +1498,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJson> getWidgetJson();
 
 widget_json block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_json OneDashboard#widget_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_json | OneDashboard#widget_json}
 
 ---
 
@@ -1510,7 +1512,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLine> getWidgetLine();
 
 widget_line block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_line OneDashboard#widget_line}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_line | OneDashboard#widget_line}
 
 ---
 
@@ -1524,7 +1526,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTable> getWidgetLogTa
 
 widget_log_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_log_table OneDashboard#widget_log_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_log_table | OneDashboard#widget_log_table}
 
 ---
 
@@ -1538,7 +1540,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdown> getWidgetMarkd
 
 widget_markdown block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_markdown OneDashboard#widget_markdown}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_markdown | OneDashboard#widget_markdown}
 
 ---
 
@@ -1552,7 +1554,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPie> getWidgetPie();
 
 widget_pie block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_pie OneDashboard#widget_pie}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_pie | OneDashboard#widget_pie}
 
 ---
 
@@ -1566,7 +1568,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBar> getWidgetSta
 
 widget_stacked_bar block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_stacked_bar OneDashboard#widget_stacked_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_stacked_bar | OneDashboard#widget_stacked_bar}
 
 ---
 
@@ -1580,7 +1582,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTable> getWidgetTable();
 
 widget_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_table OneDashboard#widget_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_table | OneDashboard#widget_table}
 
 ---
 
@@ -1594,7 +1596,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemap> getWidgetTreema
 
 widget_treemap block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_treemap OneDashboard#widget_treemap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#widget_treemap | OneDashboard#widget_treemap}
 
 ---
 
@@ -1638,31 +1640,31 @@ OneDashboardPageWidgetArea.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNrqlQuery">OneDashboardPageWidgetAreaNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStyles">OneDashboardPageWidgetAreaChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.chartTypes">chartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypes">OneDashboardPageWidgetAreaChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors">OneDashboardPageWidgetAreaColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaDataFormat">OneDashboardPageWidgetAreaDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaFormulas">OneDashboardPageWidgetAreaFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaInitialSorting">OneDashboardPageWidgetAreaInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues">OneDashboardPageWidgetAreaNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.tooltip">tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaTooltip">OneDashboardPageWidgetAreaTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits">OneDashboardPageWidgetAreaUnits</a>></code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.unstableChartTypes">unstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypes">OneDashboardPageWidgetAreaUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetArea.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -1674,7 +1676,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -1688,7 +1690,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNrqlQuery> getNrqlQu
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -1700,7 +1702,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -1714,7 +1716,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -1728,7 +1730,7 @@ public OneDashboardPageWidgetAreaChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -1742,7 +1744,7 @@ public OneDashboardPageWidgetAreaChartTypes getChartTypes();
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types | OneDashboard#chart_types}
 
 ---
 
@@ -1756,7 +1758,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaColors> getColors();
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -1770,7 +1772,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaDataFormat> getDataF
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -1784,7 +1786,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -1796,7 +1798,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -1810,7 +1812,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaFormulas> getFormula
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -1822,7 +1824,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -1834,7 +1836,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -1848,7 +1850,7 @@ public OneDashboardPageWidgetAreaInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -1860,7 +1862,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -1874,7 +1876,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -1888,7 +1890,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -1902,7 +1904,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNullValues> getNullV
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -1914,7 +1916,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -1928,7 +1930,7 @@ public OneDashboardPageWidgetAreaTooltip getTooltip();
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip | OneDashboard#tooltip}
 
 ---
 
@@ -1942,7 +1944,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -1956,7 +1958,7 @@ public OneDashboardPageWidgetAreaUnstableChartTypes getUnstableChartTypes();
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types | OneDashboard#unstable_chart_types}
 
 ---
 
@@ -1968,7 +1970,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -1980,7 +1982,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -1992,7 +1994,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -2030,7 +2032,7 @@ public OneDashboardPageWidgetAreaChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -2044,7 +2046,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -2058,7 +2060,7 @@ public OneDashboardPageWidgetAreaChartStylesPointTypes getPointTypes();
 
 point_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types OneDashboard#point_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types | OneDashboard#point_types}
 
 ---
 
@@ -2092,7 +2094,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -2128,7 +2130,7 @@ public java.lang.String getPointType();
 
 Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type | OneDashboard#point_type}
 
 ---
 
@@ -2142,7 +2144,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaChartStylesPointType
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2178,7 +2180,7 @@ public java.lang.String getSeriesName();
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2192,7 +2194,7 @@ public java.lang.String getPointType();
 
 Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type | OneDashboard#point_type}
 
 ---
 
@@ -2226,7 +2228,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaChartTypesSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2262,7 +2264,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -2276,7 +2278,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2298,7 +2300,7 @@ OneDashboardPageWidgetAreaColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsSeriesOverrides">OneDashboardPageWidgetAreaColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -2312,7 +2314,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -2326,7 +2328,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -2340,7 +2342,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaColorsSeriesOverride
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2376,7 +2378,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -2390,7 +2392,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2430,7 +2432,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -2444,7 +2446,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -2458,7 +2460,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -2472,7 +2474,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -2508,7 +2510,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -2522,7 +2524,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -2558,7 +2560,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -2572,7 +2574,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -2608,7 +2610,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -2624,7 +2626,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -2645,7 +2647,7 @@ OneDashboardPageWidgetAreaNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesSeriesOverrides">OneDashboardPageWidgetAreaNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -2658,7 +2660,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -2672,7 +2674,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNullValuesSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2708,7 +2710,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -2722,7 +2724,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2756,7 +2758,7 @@ public java.lang.String getMode();
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode | OneDashboard#mode}
 
 ---
 
@@ -2778,7 +2780,7 @@ OneDashboardPageWidgetAreaUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsSeriesOverrides">OneDashboardPageWidgetAreaUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -2792,7 +2794,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnitsSeriesOverrides
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2804,7 +2806,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -2840,7 +2842,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2854,7 +2856,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -2888,7 +2890,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnstableChartTypesSe
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -2924,7 +2926,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -2938,7 +2940,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -2981,30 +2983,30 @@ OneDashboardPageWidgetBar.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNrqlQuery">OneDashboardPageWidgetBarNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStyles">OneDashboardPageWidgetBarChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors">OneDashboardPageWidgetBarColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarDataFormat">OneDashboardPageWidgetBarDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.filterCurrentDashboard">filterCurrentDashboard</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Use this item to filter the current dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarFormulas">OneDashboardPageWidgetBarFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarInitialSorting">OneDashboardPageWidgetBarInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.linkedEntityGuids">linkedEntityGuids</a></code> | <code>java.util.List<java.lang.String></code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues">OneDashboardPageWidgetBarNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits">OneDashboardPageWidgetBarUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBar.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -3016,7 +3018,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -3030,7 +3032,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNrqlQuery> getNrqlQue
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -3042,7 +3044,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -3056,7 +3058,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -3070,7 +3072,7 @@ public OneDashboardPageWidgetBarChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -3084,7 +3086,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarColors> getColors();
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -3098,7 +3100,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarDataFormat> getDataFo
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -3112,7 +3114,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -3124,7 +3126,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -3138,7 +3140,7 @@ public java.lang.Boolean|IResolvable getFilterCurrentDashboard();
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard | OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -3152,7 +3154,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarFormulas> getFormulas
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -3164,7 +3166,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -3176,7 +3178,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -3190,7 +3192,7 @@ public OneDashboardPageWidgetBarInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -3202,7 +3204,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -3216,7 +3218,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -3230,7 +3232,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -3244,7 +3246,7 @@ public java.util.List<java.lang.String> getLinkedEntityGuids();
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids | OneDashboard#linked_entity_guids}
 
 ---
 
@@ -3258,7 +3260,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNullValues> getNullVa
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -3270,7 +3272,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -3284,7 +3286,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -3296,7 +3298,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -3308,7 +3310,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -3320,7 +3322,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -3356,7 +3358,7 @@ public OneDashboardPageWidgetBarChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -3370,7 +3372,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -3404,7 +3406,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -3426,7 +3428,7 @@ OneDashboardPageWidgetBarColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsSeriesOverrides">OneDashboardPageWidgetBarColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -3440,7 +3442,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -3454,7 +3456,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -3468,7 +3470,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarColorsSeriesOverrides
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -3504,7 +3506,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -3518,7 +3520,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -3558,7 +3560,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -3572,7 +3574,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -3586,7 +3588,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -3600,7 +3602,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -3636,7 +3638,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -3650,7 +3652,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -3686,7 +3688,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -3700,7 +3702,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -3736,7 +3738,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -3752,7 +3754,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -3773,7 +3775,7 @@ OneDashboardPageWidgetBarNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesSeriesOverrides">OneDashboardPageWidgetBarNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -3786,7 +3788,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -3800,7 +3802,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNullValuesSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -3836,7 +3838,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -3850,7 +3852,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -3872,7 +3874,7 @@ OneDashboardPageWidgetBarUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsSeriesOverrides">OneDashboardPageWidgetBarUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -3886,7 +3888,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarUnitsSeriesOverrides>
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -3898,7 +3900,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -3934,7 +3936,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -3948,7 +3950,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -3992,9 +3994,9 @@ OneDashboardPageWidgetBillboard.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNrqlQuery">OneDashboardPageWidgetBillboardNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.billboardSettings">billboardSettings</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettings">OneDashboardPageWidgetBillboardBillboardSettings</a></code> | billboard_settings block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStyles">OneDashboardPageWidgetBillboardChartStyles</a></code> | chart_styles block. |
@@ -4002,21 +4004,21 @@ OneDashboardPageWidgetBillboard.builder()
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.critical">critical</a></code> | <code>java.lang.String</code> | The critical threshold value. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardDataFormat">OneDashboardPageWidgetBillboardDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardFormulas">OneDashboardPageWidgetBillboardFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardInitialSorting">OneDashboardPageWidgetBillboardInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues">OneDashboardPageWidgetBillboardNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits">OneDashboardPageWidgetBillboardUnits</a>></code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.warning">warning</a></code> | <code>java.lang.String</code> | The warning threshold value. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboard.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -4028,7 +4030,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -4042,7 +4044,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNrqlQuery> getN
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -4054,7 +4056,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -4068,7 +4070,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -4082,7 +4084,7 @@ public OneDashboardPageWidgetBillboardBillboardSettings getBillboardSettings();
 
 billboard_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#billboard_settings OneDashboard#billboard_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#billboard_settings | OneDashboard#billboard_settings}
 
 ---
 
@@ -4096,7 +4098,7 @@ public OneDashboardPageWidgetBillboardChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -4110,7 +4112,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardColors> getColo
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -4124,7 +4126,7 @@ public java.lang.String getCritical();
 
 The critical threshold value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#critical OneDashboard#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#critical | OneDashboard#critical}
 
 ---
 
@@ -4138,7 +4140,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardDataFormat> get
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -4152,7 +4154,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -4164,7 +4166,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -4178,7 +4180,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardFormulas> getFo
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -4190,7 +4192,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -4202,7 +4204,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -4216,7 +4218,7 @@ public OneDashboardPageWidgetBillboardInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -4228,7 +4230,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -4242,7 +4244,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -4256,7 +4258,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -4270,7 +4272,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNullValues> get
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -4282,7 +4284,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -4296,7 +4298,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardUnits> getUnits
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -4310,7 +4312,7 @@ public java.lang.String getWarning();
 
 The warning threshold value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#warning OneDashboard#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#warning | OneDashboard#warning}
 
 ---
 
@@ -4322,7 +4324,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -4334,7 +4336,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -4346,7 +4348,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -4384,7 +4386,7 @@ public OneDashboardPageWidgetBillboardBillboardSettingsGridOptions getGridOption
 
 grid_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#grid_options OneDashboard#grid_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#grid_options | OneDashboard#grid_options}
 
 ---
 
@@ -4398,7 +4400,7 @@ public OneDashboardPageWidgetBillboardBillboardSettingsLink getLink();
 
 link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -4412,7 +4414,7 @@ public OneDashboardPageWidgetBillboardBillboardSettingsVisual getVisual();
 
 visual block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#visual OneDashboard#visual}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#visual | OneDashboard#visual}
 
 ---
 
@@ -4450,7 +4452,7 @@ public java.lang.Number getColumns();
 
 Number of columns in the grid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#columns OneDashboard#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#columns | OneDashboard#columns}
 
 ---
 
@@ -4464,7 +4466,7 @@ public java.lang.Number getLabel();
 
 Grid label setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#label OneDashboard#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#label | OneDashboard#label}
 
 ---
 
@@ -4478,7 +4480,7 @@ public java.lang.Number getValue();
 
 Grid value setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value OneDashboard#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value | OneDashboard#value}
 
 ---
 
@@ -4516,7 +4518,7 @@ public java.lang.Boolean|IResolvable getNewTab();
 
 Whether to open the link in a new tab.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#new_tab OneDashboard#new_tab}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#new_tab | OneDashboard#new_tab}
 
 ---
 
@@ -4530,7 +4532,7 @@ public java.lang.String getTitle();
 
 The title for the link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -4544,7 +4546,7 @@ public java.lang.String getUrl();
 
 The URL for the link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#url OneDashboard#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#url | OneDashboard#url}
 
 ---
 
@@ -4580,7 +4582,7 @@ public java.lang.String getAlignment();
 
 Billboard alignment type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alignment OneDashboard#alignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alignment | OneDashboard#alignment}
 
 ---
 
@@ -4594,7 +4596,7 @@ public java.lang.String getDisplay();
 
 Billboard display type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#display OneDashboard#display}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#display | OneDashboard#display}
 
 ---
 
@@ -4630,7 +4632,7 @@ public OneDashboardPageWidgetBillboardChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -4644,7 +4646,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -4678,7 +4680,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -4700,7 +4702,7 @@ OneDashboardPageWidgetBillboardColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsSeriesOverrides">OneDashboardPageWidgetBillboardColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -4714,7 +4716,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -4728,7 +4730,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -4742,7 +4744,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardColorsSeriesOve
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -4778,7 +4780,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -4792,7 +4794,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -4832,7 +4834,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -4846,7 +4848,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -4860,7 +4862,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -4874,7 +4876,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -4910,7 +4912,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -4924,7 +4926,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -4960,7 +4962,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -4974,7 +4976,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -5010,7 +5012,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -5026,7 +5028,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -5047,7 +5049,7 @@ OneDashboardPageWidgetBillboardNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesSeriesOverrides">OneDashboardPageWidgetBillboardNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -5060,7 +5062,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -5074,7 +5076,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNullValuesSerie
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -5110,7 +5112,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -5124,7 +5126,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -5146,7 +5148,7 @@ OneDashboardPageWidgetBillboardUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsSeriesOverrides">OneDashboardPageWidgetBillboardUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -5160,7 +5162,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardUnitsSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -5172,7 +5174,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -5208,7 +5210,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -5222,7 +5224,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -5263,28 +5265,28 @@ OneDashboardPageWidgetBullet.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.limit">limit</a></code> | <code>java.lang.Number</code> | The maximum value for the visualization. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNrqlQuery">OneDashboardPageWidgetBulletNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStyles">OneDashboardPageWidgetBulletChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors">OneDashboardPageWidgetBulletColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletDataFormat">OneDashboardPageWidgetBulletDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletInitialSorting">OneDashboardPageWidgetBulletInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues">OneDashboardPageWidgetBulletNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits">OneDashboardPageWidgetBulletUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBullet.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -5296,7 +5298,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -5310,7 +5312,7 @@ public java.lang.Number getLimit();
 
 The maximum value for the visualization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#limit OneDashboard#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#limit | OneDashboard#limit}
 
 ---
 
@@ -5324,7 +5326,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNrqlQuery> getNrql
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -5336,7 +5338,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -5350,7 +5352,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -5364,7 +5366,7 @@ public OneDashboardPageWidgetBulletChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -5378,7 +5380,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletColors> getColors(
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -5392,7 +5394,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletDataFormat> getDat
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -5406,7 +5408,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -5418,7 +5420,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -5430,7 +5432,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -5442,7 +5444,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -5456,7 +5458,7 @@ public OneDashboardPageWidgetBulletInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -5468,7 +5470,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -5482,7 +5484,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -5496,7 +5498,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -5510,7 +5512,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNullValues> getNul
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -5522,7 +5524,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -5536,7 +5538,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -5548,7 +5550,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -5560,7 +5562,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -5572,7 +5574,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -5608,7 +5610,7 @@ public OneDashboardPageWidgetBulletChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -5622,7 +5624,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -5656,7 +5658,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -5678,7 +5680,7 @@ OneDashboardPageWidgetBulletColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsSeriesOverrides">OneDashboardPageWidgetBulletColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -5692,7 +5694,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -5706,7 +5708,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -5720,7 +5722,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletColorsSeriesOverri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -5756,7 +5758,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -5770,7 +5772,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -5810,7 +5812,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -5824,7 +5826,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -5838,7 +5840,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -5852,7 +5854,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -5888,7 +5890,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -5902,7 +5904,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -5938,7 +5940,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -5954,7 +5956,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -5975,7 +5977,7 @@ OneDashboardPageWidgetBulletNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesSeriesOverrides">OneDashboardPageWidgetBulletNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -5988,7 +5990,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -6002,7 +6004,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNullValuesSeriesOv
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -6038,7 +6040,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -6052,7 +6054,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -6074,7 +6076,7 @@ OneDashboardPageWidgetBulletUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsSeriesOverrides">OneDashboardPageWidgetBulletUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -6088,7 +6090,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletUnitsSeriesOverrid
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -6100,7 +6102,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -6136,7 +6138,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -6150,7 +6152,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -6190,27 +6192,27 @@ OneDashboardPageWidgetFunnel.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNrqlQuery">OneDashboardPageWidgetFunnelNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStyles">OneDashboardPageWidgetFunnelChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors">OneDashboardPageWidgetFunnelColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelDataFormat">OneDashboardPageWidgetFunnelDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelInitialSorting">OneDashboardPageWidgetFunnelInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues">OneDashboardPageWidgetFunnelNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits">OneDashboardPageWidgetFunnelUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnel.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -6222,7 +6224,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -6236,7 +6238,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNrqlQuery> getNrql
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -6248,7 +6250,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -6262,7 +6264,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -6276,7 +6278,7 @@ public OneDashboardPageWidgetFunnelChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -6290,7 +6292,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelColors> getColors(
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -6304,7 +6306,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelDataFormat> getDat
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -6318,7 +6320,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -6330,7 +6332,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -6342,7 +6344,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -6354,7 +6356,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -6368,7 +6370,7 @@ public OneDashboardPageWidgetFunnelInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -6380,7 +6382,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -6394,7 +6396,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -6408,7 +6410,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -6422,7 +6424,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNullValues> getNul
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -6434,7 +6436,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -6448,7 +6450,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -6460,7 +6462,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -6472,7 +6474,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -6484,7 +6486,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -6520,7 +6522,7 @@ public OneDashboardPageWidgetFunnelChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -6534,7 +6536,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -6568,7 +6570,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -6590,7 +6592,7 @@ OneDashboardPageWidgetFunnelColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsSeriesOverrides">OneDashboardPageWidgetFunnelColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -6604,7 +6606,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -6618,7 +6620,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -6632,7 +6634,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelColorsSeriesOverri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -6668,7 +6670,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -6682,7 +6684,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -6722,7 +6724,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -6736,7 +6738,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -6750,7 +6752,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -6764,7 +6766,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -6800,7 +6802,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -6814,7 +6816,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -6850,7 +6852,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -6866,7 +6868,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -6887,7 +6889,7 @@ OneDashboardPageWidgetFunnelNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesSeriesOverrides">OneDashboardPageWidgetFunnelNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -6900,7 +6902,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -6914,7 +6916,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNullValuesSeriesOv
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -6950,7 +6952,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -6964,7 +6966,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -6986,7 +6988,7 @@ OneDashboardPageWidgetFunnelUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsSeriesOverrides">OneDashboardPageWidgetFunnelUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -7000,7 +7002,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelUnitsSeriesOverrid
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -7012,7 +7014,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -7048,7 +7050,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -7062,7 +7064,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -7104,29 +7106,29 @@ OneDashboardPageWidgetHeatmap.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNrqlQuery">OneDashboardPageWidgetHeatmapNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStyles">OneDashboardPageWidgetHeatmapChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors">OneDashboardPageWidgetHeatmapColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapDataFormat">OneDashboardPageWidgetHeatmapDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.filterCurrentDashboard">filterCurrentDashboard</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Use this item to filter the current dashboard. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapInitialSorting">OneDashboardPageWidgetHeatmapInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.linkedEntityGuids">linkedEntityGuids</a></code> | <code>java.util.List<java.lang.String></code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues">OneDashboardPageWidgetHeatmapNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits">OneDashboardPageWidgetHeatmapUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmap.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -7138,7 +7140,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -7152,7 +7154,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNrqlQuery> getNrq
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -7164,7 +7166,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -7178,7 +7180,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -7192,7 +7194,7 @@ public OneDashboardPageWidgetHeatmapChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -7206,7 +7208,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapColors> getColors
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -7220,7 +7222,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapDataFormat> getDa
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -7234,7 +7236,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -7246,7 +7248,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -7260,7 +7262,7 @@ public java.lang.Boolean|IResolvable getFilterCurrentDashboard();
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard | OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -7272,7 +7274,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -7284,7 +7286,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -7298,7 +7300,7 @@ public OneDashboardPageWidgetHeatmapInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -7310,7 +7312,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -7324,7 +7326,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -7338,7 +7340,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -7352,7 +7354,7 @@ public java.util.List<java.lang.String> getLinkedEntityGuids();
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids | OneDashboard#linked_entity_guids}
 
 ---
 
@@ -7366,7 +7368,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNullValues> getNu
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -7378,7 +7380,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -7392,7 +7394,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapUnits> getUnits()
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -7404,7 +7406,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -7416,7 +7418,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -7428,7 +7430,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -7464,7 +7466,7 @@ public OneDashboardPageWidgetHeatmapChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -7478,7 +7480,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -7512,7 +7514,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -7534,7 +7536,7 @@ OneDashboardPageWidgetHeatmapColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsSeriesOverrides">OneDashboardPageWidgetHeatmapColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -7548,7 +7550,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -7562,7 +7564,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -7576,7 +7578,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapColorsSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -7612,7 +7614,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -7626,7 +7628,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -7666,7 +7668,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -7680,7 +7682,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -7694,7 +7696,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -7708,7 +7710,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -7744,7 +7746,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -7758,7 +7760,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -7794,7 +7796,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -7810,7 +7812,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -7831,7 +7833,7 @@ OneDashboardPageWidgetHeatmapNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesSeriesOverrides">OneDashboardPageWidgetHeatmapNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -7844,7 +7846,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -7858,7 +7860,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNullValuesSeriesO
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -7894,7 +7896,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -7908,7 +7910,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -7930,7 +7932,7 @@ OneDashboardPageWidgetHeatmapUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsSeriesOverrides">OneDashboardPageWidgetHeatmapUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -7944,7 +7946,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapUnitsSeriesOverri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -7956,7 +7958,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -7992,7 +7994,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -8006,7 +8008,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -8046,27 +8048,27 @@ OneDashboardPageWidgetHistogram.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNrqlQuery">OneDashboardPageWidgetHistogramNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStyles">OneDashboardPageWidgetHistogramChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors">OneDashboardPageWidgetHistogramColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramDataFormat">OneDashboardPageWidgetHistogramDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramInitialSorting">OneDashboardPageWidgetHistogramInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues">OneDashboardPageWidgetHistogramNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits">OneDashboardPageWidgetHistogramUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogram.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -8078,7 +8080,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -8092,7 +8094,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNrqlQuery> getN
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -8104,7 +8106,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -8118,7 +8120,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -8132,7 +8134,7 @@ public OneDashboardPageWidgetHistogramChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -8146,7 +8148,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramColors> getColo
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -8160,7 +8162,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramDataFormat> get
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -8174,7 +8176,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -8186,7 +8188,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -8198,7 +8200,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -8210,7 +8212,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -8224,7 +8226,7 @@ public OneDashboardPageWidgetHistogramInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -8236,7 +8238,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -8250,7 +8252,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -8264,7 +8266,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -8278,7 +8280,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNullValues> get
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -8290,7 +8292,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -8304,7 +8306,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramUnits> getUnits
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -8316,7 +8318,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -8328,7 +8330,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -8340,7 +8342,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -8376,7 +8378,7 @@ public OneDashboardPageWidgetHistogramChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -8390,7 +8392,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -8424,7 +8426,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -8446,7 +8448,7 @@ OneDashboardPageWidgetHistogramColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsSeriesOverrides">OneDashboardPageWidgetHistogramColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -8460,7 +8462,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -8474,7 +8476,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -8488,7 +8490,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramColorsSeriesOve
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -8524,7 +8526,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -8538,7 +8540,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -8578,7 +8580,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -8592,7 +8594,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -8606,7 +8608,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -8620,7 +8622,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -8656,7 +8658,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -8670,7 +8672,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -8706,7 +8708,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -8722,7 +8724,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -8743,7 +8745,7 @@ OneDashboardPageWidgetHistogramNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesSeriesOverrides">OneDashboardPageWidgetHistogramNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -8756,7 +8758,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -8770,7 +8772,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNullValuesSerie
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -8806,7 +8808,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -8820,7 +8822,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -8842,7 +8844,7 @@ OneDashboardPageWidgetHistogramUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsSeriesOverrides">OneDashboardPageWidgetHistogramUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -8856,7 +8858,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramUnitsSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -8868,7 +8870,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -8904,7 +8906,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -8918,7 +8920,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -8958,27 +8960,27 @@ OneDashboardPageWidgetJson.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNrqlQuery">OneDashboardPageWidgetJsonNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStyles">OneDashboardPageWidgetJsonChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors">OneDashboardPageWidgetJsonColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonDataFormat">OneDashboardPageWidgetJsonDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonInitialSorting">OneDashboardPageWidgetJsonInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues">OneDashboardPageWidgetJsonNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits">OneDashboardPageWidgetJsonUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJson.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -8990,7 +8992,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -9004,7 +9006,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNrqlQuery> getNrqlQu
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -9016,7 +9018,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -9030,7 +9032,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -9044,7 +9046,7 @@ public OneDashboardPageWidgetJsonChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -9058,7 +9060,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonColors> getColors();
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -9072,7 +9074,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonDataFormat> getDataF
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -9086,7 +9088,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -9098,7 +9100,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -9110,7 +9112,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -9122,7 +9124,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -9136,7 +9138,7 @@ public OneDashboardPageWidgetJsonInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -9148,7 +9150,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -9162,7 +9164,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -9176,7 +9178,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -9190,7 +9192,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNullValues> getNullV
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -9202,7 +9204,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -9216,7 +9218,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -9228,7 +9230,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -9240,7 +9242,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -9252,7 +9254,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -9288,7 +9290,7 @@ public OneDashboardPageWidgetJsonChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -9302,7 +9304,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -9336,7 +9338,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -9358,7 +9360,7 @@ OneDashboardPageWidgetJsonColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsSeriesOverrides">OneDashboardPageWidgetJsonColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -9372,7 +9374,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -9386,7 +9388,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -9400,7 +9402,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonColorsSeriesOverride
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -9436,7 +9438,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -9450,7 +9452,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -9490,7 +9492,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -9504,7 +9506,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -9518,7 +9520,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -9532,7 +9534,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -9568,7 +9570,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -9582,7 +9584,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -9618,7 +9620,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -9634,7 +9636,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -9655,7 +9657,7 @@ OneDashboardPageWidgetJsonNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesSeriesOverrides">OneDashboardPageWidgetJsonNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -9668,7 +9670,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -9682,7 +9684,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNullValuesSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -9718,7 +9720,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -9732,7 +9734,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -9754,7 +9756,7 @@ OneDashboardPageWidgetJsonUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsSeriesOverrides">OneDashboardPageWidgetJsonUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -9768,7 +9770,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonUnitsSeriesOverrides
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -9780,7 +9782,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -9816,7 +9818,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -9830,7 +9832,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -9879,33 +9881,33 @@ OneDashboardPageWidgetLine.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNrqlQuery">OneDashboardPageWidgetLineNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStyles">OneDashboardPageWidgetLineChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.chartTypes">chartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypes">OneDashboardPageWidgetLineChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors">OneDashboardPageWidgetLineColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineDataFormat">OneDashboardPageWidgetLineDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineFormulas">OneDashboardPageWidgetLineFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineInitialSorting">OneDashboardPageWidgetLineInitialSorting</a></code> | initial_sorting block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.isLabelVisible">isLabelVisible</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specified if the label should be visible in the graph created when specified with thresholds. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues">OneDashboardPageWidgetLineNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.threshold">threshold</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineThreshold">OneDashboardPageWidgetLineThreshold</a>></code> | threshold block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.tooltip">tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineTooltip">OneDashboardPageWidgetLineTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits">OneDashboardPageWidgetLineUnits</a>></code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.unstableChartTypes">unstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypes">OneDashboardPageWidgetLineUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftScale">yAxisLeftScale</a></code> | <code>java.lang.String</code> | Y-axis left scale type. Valid values: 'linear', 'logarithmic'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisLeftZero">yAxisLeftZero</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies if the values on the graph to be rendered need to be fit to scale, or printed within the specified range. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLine.property.yAxisRight">yAxisRight</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineYAxisRight">OneDashboardPageWidgetLineYAxisRight</a></code> | y_axis_right block. |
@@ -9920,7 +9922,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -9934,7 +9936,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNrqlQuery> getNrqlQu
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -9946,7 +9948,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -9960,7 +9962,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -9974,7 +9976,7 @@ public OneDashboardPageWidgetLineChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -9988,7 +9990,7 @@ public OneDashboardPageWidgetLineChartTypes getChartTypes();
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types | OneDashboard#chart_types}
 
 ---
 
@@ -10002,7 +10004,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineColors> getColors();
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -10016,7 +10018,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineDataFormat> getDataF
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -10030,7 +10032,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -10042,7 +10044,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -10056,7 +10058,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineFormulas> getFormula
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -10068,7 +10070,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -10080,7 +10082,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -10094,7 +10096,7 @@ public OneDashboardPageWidgetLineInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -10108,7 +10110,7 @@ public java.lang.Boolean|IResolvable getIsLabelVisible();
 
 Specified if the label should be visible in the graph created when specified with thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_label_visible OneDashboard#is_label_visible}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_label_visible | OneDashboard#is_label_visible}
 
 ---
 
@@ -10120,7 +10122,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -10134,7 +10136,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -10148,7 +10150,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -10162,7 +10164,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNullValues> getNullV
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -10174,7 +10176,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -10188,7 +10190,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineThreshold> getThresh
 
 threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold | OneDashboard#threshold}
 
 ---
 
@@ -10202,7 +10204,7 @@ public OneDashboardPageWidgetLineTooltip getTooltip();
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip | OneDashboard#tooltip}
 
 ---
 
@@ -10216,7 +10218,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -10230,7 +10232,7 @@ public OneDashboardPageWidgetLineUnstableChartTypes getUnstableChartTypes();
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types | OneDashboard#unstable_chart_types}
 
 ---
 
@@ -10242,7 +10244,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -10254,7 +10256,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -10266,7 +10268,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -10280,7 +10282,7 @@ public java.lang.String getYAxisLeftScale();
 
 Y-axis left scale type. Valid values: 'linear', 'logarithmic'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_scale OneDashboard#y_axis_left_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_scale | OneDashboard#y_axis_left_scale}
 
 ---
 
@@ -10294,7 +10296,7 @@ public java.lang.Boolean|IResolvable getYAxisLeftZero();
 
 Specifies if the values on the graph to be rendered need to be fit to scale, or printed within the specified range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_zero OneDashboard#y_axis_left_zero}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_zero | OneDashboard#y_axis_left_zero}
 
 ---
 
@@ -10308,7 +10310,7 @@ public OneDashboardPageWidgetLineYAxisRight getYAxisRight();
 
 y_axis_right block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right OneDashboard#y_axis_right}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right | OneDashboard#y_axis_right}
 
 ---
 
@@ -10348,7 +10350,7 @@ public OneDashboardPageWidgetLineChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -10362,7 +10364,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -10376,7 +10378,7 @@ public OneDashboardPageWidgetLineChartStylesLineWidths getLineWidths();
 
 line_widths block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_widths OneDashboard#line_widths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_widths | OneDashboard#line_widths}
 
 ---
 
@@ -10390,7 +10392,7 @@ public OneDashboardPageWidgetLineChartStylesPointTypes getPointTypes();
 
 point_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types OneDashboard#point_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_types | OneDashboard#point_types}
 
 ---
 
@@ -10424,7 +10426,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -10460,7 +10462,7 @@ public java.lang.Number getLineWidth();
 
 Global line width for all series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width | OneDashboard#line_width}
 
 ---
 
@@ -10474,7 +10476,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartStylesLineWidth
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -10510,7 +10512,7 @@ public java.lang.String getSeriesName();
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -10524,7 +10526,7 @@ public java.lang.Number getLineWidth();
 
 Line width for this series. Accepted range: 1.0–2.5 (step 0.01). Default: 2.25.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width OneDashboard#line_width}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_width | OneDashboard#line_width}
 
 ---
 
@@ -10560,7 +10562,7 @@ public java.lang.String getPointType();
 
 Global point type for all series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type | OneDashboard#point_type}
 
 ---
 
@@ -10574,7 +10576,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartStylesPointType
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -10610,7 +10612,7 @@ public java.lang.String getSeriesName();
 
 Series name to override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -10624,7 +10626,7 @@ public java.lang.String getPointType();
 
 Point type for this series. Accepted values are 'none', 'circle', 'square', 'triangle', 'diamond'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type OneDashboard#point_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#point_type | OneDashboard#point_type}
 
 ---
 
@@ -10658,7 +10660,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartTypesSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -10694,7 +10696,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -10708,7 +10710,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -10730,7 +10732,7 @@ OneDashboardPageWidgetLineColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsSeriesOverrides">OneDashboardPageWidgetLineColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -10744,7 +10746,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -10758,7 +10760,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -10772,7 +10774,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineColorsSeriesOverride
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -10808,7 +10810,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -10822,7 +10824,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -10862,7 +10864,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -10876,7 +10878,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -10890,7 +10892,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -10904,7 +10906,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -10940,7 +10942,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -10954,7 +10956,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -10990,7 +10992,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -11004,7 +11006,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -11040,7 +11042,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -11056,7 +11058,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -11077,7 +11079,7 @@ OneDashboardPageWidgetLineNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesSeriesOverrides">OneDashboardPageWidgetLineNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -11090,7 +11092,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -11104,7 +11106,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNullValuesSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -11140,7 +11142,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -11154,7 +11156,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -11194,7 +11196,7 @@ public java.lang.String getFrom();
 
 The number from which the range starts in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from OneDashboard#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from | OneDashboard#from}
 
 ---
 
@@ -11208,7 +11210,7 @@ public java.lang.String getName();
 
 Name of the threshold created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -11222,7 +11224,7 @@ public java.lang.String getSeverity();
 
 Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity OneDashboard#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity | OneDashboard#severity}
 
 ---
 
@@ -11236,7 +11238,7 @@ public java.lang.String getTo();
 
 The number at which the range ends in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to OneDashboard#to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to | OneDashboard#to}
 
 ---
 
@@ -11270,7 +11272,7 @@ public java.lang.String getMode();
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode | OneDashboard#mode}
 
 ---
 
@@ -11292,7 +11294,7 @@ OneDashboardPageWidgetLineUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsSeriesOverrides">OneDashboardPageWidgetLineUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -11306,7 +11308,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnitsSeriesOverrides
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -11318,7 +11320,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -11354,7 +11356,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -11368,7 +11370,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -11402,7 +11404,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnstableChartTypesSe
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -11438,7 +11440,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -11452,7 +11454,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -11494,7 +11496,7 @@ public java.lang.Number getYAxisRightMax();
 
 Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_max OneDashboard#y_axis_right_max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_max | OneDashboard#y_axis_right_max}
 
 ---
 
@@ -11508,7 +11510,7 @@ public java.lang.Number getYAxisRightMin();
 
 Minimum value of the range to be specified with the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_min OneDashboard#y_axis_right_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_min | OneDashboard#y_axis_right_min}
 
 ---
 
@@ -11522,7 +11524,7 @@ public java.lang.String getYAxisRightScale();
 
 Y-axis right scale type. Valid values: 'linear', 'logarithmic'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_scale OneDashboard#y_axis_right_scale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_scale | OneDashboard#y_axis_right_scale}
 
 ---
 
@@ -11536,7 +11538,7 @@ public java.util.List<java.lang.String> getYAxisRightSeries();
 
 A set of series that helps specify the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_series OneDashboard#y_axis_right_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_series | OneDashboard#y_axis_right_series}
 
 ---
 
@@ -11550,7 +11552,7 @@ public java.lang.Boolean|IResolvable getYAxisRightZero();
 
 An attribute that helps specify the Y-Axis on the right of the line widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_zero OneDashboard#y_axis_right_zero}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_right_zero | OneDashboard#y_axis_right_zero}
 
 ---
 
@@ -11590,27 +11592,27 @@ OneDashboardPageWidgetLogTable.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNrqlQuery">OneDashboardPageWidgetLogTableNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStyles">OneDashboardPageWidgetLogTableChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors">OneDashboardPageWidgetLogTableColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableDataFormat">OneDashboardPageWidgetLogTableDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableInitialSorting">OneDashboardPageWidgetLogTableInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues">OneDashboardPageWidgetLogTableNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits">OneDashboardPageWidgetLogTableUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTable.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -11622,7 +11624,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -11636,7 +11638,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNrqlQuery> getNr
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -11648,7 +11650,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -11662,7 +11664,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -11676,7 +11678,7 @@ public OneDashboardPageWidgetLogTableChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -11690,7 +11692,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableColors> getColor
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -11704,7 +11706,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableDataFormat> getD
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -11718,7 +11720,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -11730,7 +11732,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -11742,7 +11744,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -11754,7 +11756,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -11768,7 +11770,7 @@ public OneDashboardPageWidgetLogTableInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -11780,7 +11782,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -11794,7 +11796,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -11808,7 +11810,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -11822,7 +11824,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNullValues> getN
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -11834,7 +11836,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -11848,7 +11850,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableUnits> getUnits(
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -11860,7 +11862,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -11872,7 +11874,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -11884,7 +11886,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -11920,7 +11922,7 @@ public OneDashboardPageWidgetLogTableChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -11934,7 +11936,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -11968,7 +11970,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -11990,7 +11992,7 @@ OneDashboardPageWidgetLogTableColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsSeriesOverrides">OneDashboardPageWidgetLogTableColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -12004,7 +12006,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -12018,7 +12020,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -12032,7 +12034,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableColorsSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -12068,7 +12070,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -12082,7 +12084,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -12122,7 +12124,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -12136,7 +12138,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -12150,7 +12152,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -12164,7 +12166,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -12200,7 +12202,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -12214,7 +12216,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -12250,7 +12252,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -12266,7 +12268,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -12287,7 +12289,7 @@ OneDashboardPageWidgetLogTableNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesSeriesOverrides">OneDashboardPageWidgetLogTableNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -12300,7 +12302,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -12314,7 +12316,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNullValuesSeries
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -12350,7 +12352,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -12364,7 +12366,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -12386,7 +12388,7 @@ OneDashboardPageWidgetLogTableUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsSeriesOverrides">OneDashboardPageWidgetLogTableUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -12400,7 +12402,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableUnitsSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -12412,7 +12414,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -12448,7 +12450,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -12462,7 +12464,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -12502,27 +12504,27 @@ OneDashboardPageWidgetMarkdown.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.text">text</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text OneDashboard#text}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.text">text</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text \| OneDashboard#text}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStyles">OneDashboardPageWidgetMarkdownChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors">OneDashboardPageWidgetMarkdownColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownDataFormat">OneDashboardPageWidgetMarkdownDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownInitialSorting">OneDashboardPageWidgetMarkdownInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues">OneDashboardPageWidgetMarkdownNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits">OneDashboardPageWidgetMarkdownUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdown.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -12534,7 +12536,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -12546,7 +12548,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -12558,7 +12560,7 @@ public java.lang.String getText();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text OneDashboard#text}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#text | OneDashboard#text}.
 
 ---
 
@@ -12572,7 +12574,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -12586,7 +12588,7 @@ public OneDashboardPageWidgetMarkdownChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -12600,7 +12602,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownColors> getColor
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -12614,7 +12616,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownDataFormat> getD
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -12628,7 +12630,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -12640,7 +12642,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -12652,7 +12654,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -12664,7 +12666,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -12678,7 +12680,7 @@ public OneDashboardPageWidgetMarkdownInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -12690,7 +12692,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -12704,7 +12706,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -12718,7 +12720,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -12732,7 +12734,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownNullValues> getN
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -12744,7 +12746,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -12758,7 +12760,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownUnits> getUnits(
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -12770,7 +12772,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -12782,7 +12784,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -12794,7 +12796,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -12830,7 +12832,7 @@ public OneDashboardPageWidgetMarkdownChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -12844,7 +12846,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -12878,7 +12880,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -12900,7 +12902,7 @@ OneDashboardPageWidgetMarkdownColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsSeriesOverrides">OneDashboardPageWidgetMarkdownColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -12914,7 +12916,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -12928,7 +12930,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -12942,7 +12944,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownColorsSeriesOver
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -12978,7 +12980,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -12992,7 +12994,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -13032,7 +13034,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -13046,7 +13048,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -13060,7 +13062,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -13074,7 +13076,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -13110,7 +13112,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -13124,7 +13126,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -13145,7 +13147,7 @@ OneDashboardPageWidgetMarkdownNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesSeriesOverrides">OneDashboardPageWidgetMarkdownNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -13158,7 +13160,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -13172,7 +13174,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownNullValuesSeries
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -13208,7 +13210,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -13222,7 +13224,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -13244,7 +13246,7 @@ OneDashboardPageWidgetMarkdownUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsSeriesOverrides">OneDashboardPageWidgetMarkdownUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -13258,7 +13260,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownUnitsSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -13270,7 +13272,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -13306,7 +13308,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -13320,7 +13322,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -13363,30 +13365,30 @@ OneDashboardPageWidgetPie.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNrqlQuery">OneDashboardPageWidgetPieNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStyles">OneDashboardPageWidgetPieChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors">OneDashboardPageWidgetPieColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieDataFormat">OneDashboardPageWidgetPieDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.filterCurrentDashboard">filterCurrentDashboard</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Use this item to filter the current dashboard. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieFormulas">OneDashboardPageWidgetPieFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieInitialSorting">OneDashboardPageWidgetPieInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.linkedEntityGuids">linkedEntityGuids</a></code> | <code>java.util.List<java.lang.String></code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues">OneDashboardPageWidgetPieNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits">OneDashboardPageWidgetPieUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPie.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -13398,7 +13400,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -13412,7 +13414,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNrqlQuery> getNrqlQue
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -13424,7 +13426,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -13438,7 +13440,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -13452,7 +13454,7 @@ public OneDashboardPageWidgetPieChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -13466,7 +13468,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieColors> getColors();
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -13480,7 +13482,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieDataFormat> getDataFo
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -13494,7 +13496,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -13506,7 +13508,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -13520,7 +13522,7 @@ public java.lang.Boolean|IResolvable getFilterCurrentDashboard();
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard | OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -13534,7 +13536,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieFormulas> getFormulas
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -13546,7 +13548,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -13558,7 +13560,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -13572,7 +13574,7 @@ public OneDashboardPageWidgetPieInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -13584,7 +13586,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -13598,7 +13600,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -13612,7 +13614,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -13626,7 +13628,7 @@ public java.util.List<java.lang.String> getLinkedEntityGuids();
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids | OneDashboard#linked_entity_guids}
 
 ---
 
@@ -13640,7 +13642,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNullValues> getNullVa
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -13652,7 +13654,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -13666,7 +13668,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -13678,7 +13680,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -13690,7 +13692,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -13702,7 +13704,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -13738,7 +13740,7 @@ public OneDashboardPageWidgetPieChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -13752,7 +13754,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -13786,7 +13788,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -13808,7 +13810,7 @@ OneDashboardPageWidgetPieColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsSeriesOverrides">OneDashboardPageWidgetPieColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -13822,7 +13824,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -13836,7 +13838,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -13850,7 +13852,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieColorsSeriesOverrides
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -13886,7 +13888,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -13900,7 +13902,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -13940,7 +13942,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -13954,7 +13956,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -13968,7 +13970,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -13982,7 +13984,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -14018,7 +14020,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -14032,7 +14034,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -14068,7 +14070,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -14082,7 +14084,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -14118,7 +14120,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -14134,7 +14136,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -14155,7 +14157,7 @@ OneDashboardPageWidgetPieNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesSeriesOverrides">OneDashboardPageWidgetPieNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -14168,7 +14170,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -14182,7 +14184,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNullValuesSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -14218,7 +14220,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -14232,7 +14234,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -14254,7 +14256,7 @@ OneDashboardPageWidgetPieUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsSeriesOverrides">OneDashboardPageWidgetPieUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -14268,7 +14270,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieUnitsSeriesOverrides>
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -14280,7 +14282,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -14316,7 +14318,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -14330,7 +14332,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -14374,31 +14376,31 @@ OneDashboardPageWidgetStackedBar.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNrqlQuery">OneDashboardPageWidgetStackedBarNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStyles">OneDashboardPageWidgetStackedBarChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.chartTypes">chartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypes">OneDashboardPageWidgetStackedBarChartTypes</a></code> | chart_types block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors">OneDashboardPageWidgetStackedBarColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarDataFormat">OneDashboardPageWidgetStackedBarDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.formulas">formulas</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarFormulas">OneDashboardPageWidgetStackedBarFormulas</a>></code> | formulas block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarInitialSorting">OneDashboardPageWidgetStackedBarInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues">OneDashboardPageWidgetStackedBarNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.tooltip">tooltip</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarTooltip">OneDashboardPageWidgetStackedBarTooltip</a></code> | tooltip block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits">OneDashboardPageWidgetStackedBarUnits</a>></code> | units block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.unstableChartTypes">unstableChartTypes</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypes">OneDashboardPageWidgetStackedBarUnstableChartTypes</a></code> | unstable_chart_types block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBar.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -14410,7 +14412,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -14424,7 +14426,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNrqlQuery> get
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -14436,7 +14438,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -14450,7 +14452,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -14464,7 +14466,7 @@ public OneDashboardPageWidgetStackedBarChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -14478,7 +14480,7 @@ public OneDashboardPageWidgetStackedBarChartTypes getChartTypes();
 
 chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types OneDashboard#chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_types | OneDashboard#chart_types}
 
 ---
 
@@ -14492,7 +14494,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarColors> getCol
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -14506,7 +14508,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarDataFormat> ge
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -14520,7 +14522,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -14532,7 +14534,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -14546,7 +14548,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarFormulas> getF
 
 formulas block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas OneDashboard#formulas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#formulas | OneDashboard#formulas}
 
 ---
 
@@ -14558,7 +14560,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -14570,7 +14572,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -14584,7 +14586,7 @@ public OneDashboardPageWidgetStackedBarInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -14596,7 +14598,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -14610,7 +14612,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -14624,7 +14626,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -14638,7 +14640,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNullValues> ge
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -14650,7 +14652,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -14664,7 +14666,7 @@ public OneDashboardPageWidgetStackedBarTooltip getTooltip();
 
 tooltip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip OneDashboard#tooltip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#tooltip | OneDashboard#tooltip}
 
 ---
 
@@ -14678,7 +14680,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnits> getUnit
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -14692,7 +14694,7 @@ public OneDashboardPageWidgetStackedBarUnstableChartTypes getUnstableChartTypes(
 
 unstable_chart_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types OneDashboard#unstable_chart_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unstable_chart_types | OneDashboard#unstable_chart_types}
 
 ---
 
@@ -14704,7 +14706,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -14716,7 +14718,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -14728,7 +14730,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -14762,7 +14764,7 @@ public OneDashboardPageWidgetStackedBarChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -14796,7 +14798,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -14830,7 +14832,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarChartTypesSeri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -14866,7 +14868,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -14880,7 +14882,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -14902,7 +14904,7 @@ OneDashboardPageWidgetStackedBarColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsSeriesOverrides">OneDashboardPageWidgetStackedBarColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -14916,7 +14918,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -14930,7 +14932,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -14944,7 +14946,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarColorsSeriesOv
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -14980,7 +14982,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -14994,7 +14996,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -15034,7 +15036,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -15048,7 +15050,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -15062,7 +15064,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -15076,7 +15078,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -15112,7 +15114,7 @@ public java.lang.String getExpression();
 
 The arithmetic expression referencing query aliases (e.g. `errors / requests * 100`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression OneDashboard#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#expression | OneDashboard#expression}
 
 ---
 
@@ -15126,7 +15128,7 @@ public java.lang.String getAlias();
 
 Display name for the computed series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias OneDashboard#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#alias | OneDashboard#alias}
 
 ---
 
@@ -15162,7 +15164,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -15176,7 +15178,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -15212,7 +15214,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -15228,7 +15230,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -15249,7 +15251,7 @@ OneDashboardPageWidgetStackedBarNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesSeriesOverrides">OneDashboardPageWidgetStackedBarNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -15262,7 +15264,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -15276,7 +15278,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNullValuesSeri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -15312,7 +15314,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -15326,7 +15328,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -15360,7 +15362,7 @@ public java.lang.String getMode();
 
 Tooltip display mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode OneDashboard#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#mode | OneDashboard#mode}
 
 ---
 
@@ -15382,7 +15384,7 @@ OneDashboardPageWidgetStackedBarUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsSeriesOverrides">OneDashboardPageWidgetStackedBarUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -15396,7 +15398,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnitsSeriesOve
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -15408,7 +15410,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -15444,7 +15446,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -15458,7 +15460,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -15492,7 +15494,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnstableChartT
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -15528,7 +15530,7 @@ public java.lang.String getChartType();
 
 Chart type for this series. Valid values: 'line', 'area'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type OneDashboard#chart_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_type | OneDashboard#chart_type}
 
 ---
 
@@ -15542,7 +15544,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -15586,31 +15588,31 @@ OneDashboardPageWidgetTable.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNrqlQuery">OneDashboardPageWidgetTableNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.chartStyles">chartStyles</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStyles">OneDashboardPageWidgetTableChartStyles</a></code> | chart_styles block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors">OneDashboardPageWidgetTableColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableDataFormat">OneDashboardPageWidgetTableDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.filterCurrentDashboard">filterCurrentDashboard</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Use this item to filter the current dashboard. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.hiddenColumns">hiddenColumns</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableHiddenColumns">OneDashboardPageWidgetTableHiddenColumns</a>></code> | hidden_columns block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableInitialSorting">OneDashboardPageWidgetTableInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.linkedEntityGuids">linkedEntityGuids</a></code> | <code>java.util.List<java.lang.String></code> | Related entities. Currently only supports Dashboard entities, but may allow other cases in the future. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues">OneDashboardPageWidgetTableNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.threshold">threshold</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableThreshold">OneDashboardPageWidgetTableThreshold</a>></code> | threshold block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits">OneDashboardPageWidgetTableUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTable.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -15622,7 +15624,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -15636,7 +15638,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNrqlQuery> getNrqlQ
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -15648,7 +15650,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -15662,7 +15664,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -15676,7 +15678,7 @@ public OneDashboardPageWidgetTableChartStyles getChartStyles();
 
 chart_styles block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles OneDashboard#chart_styles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#chart_styles | OneDashboard#chart_styles}
 
 ---
 
@@ -15690,7 +15692,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableColors> getColors()
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -15704,7 +15706,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableDataFormat> getData
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -15718,7 +15720,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -15730,7 +15732,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -15744,7 +15746,7 @@ public java.lang.Boolean|IResolvable getFilterCurrentDashboard();
 
 Use this item to filter the current dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard OneDashboard#filter_current_dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#filter_current_dashboard | OneDashboard#filter_current_dashboard}
 
 ---
 
@@ -15756,7 +15758,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -15770,7 +15772,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableHiddenColumns> getH
 
 hidden_columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_columns OneDashboard#hidden_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_columns | OneDashboard#hidden_columns}
 
 ---
 
@@ -15782,7 +15784,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -15796,7 +15798,7 @@ public OneDashboardPageWidgetTableInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -15808,7 +15810,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -15822,7 +15824,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -15836,7 +15838,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -15850,7 +15852,7 @@ public java.util.List<java.lang.String> getLinkedEntityGuids();
 
 Related entities. Currently only supports Dashboard entities, but may allow other cases in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids OneDashboard#linked_entity_guids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#linked_entity_guids | OneDashboard#linked_entity_guids}
 
 ---
 
@@ -15864,7 +15866,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNullValues> getNull
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -15876,7 +15878,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -15890,7 +15892,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableThreshold> getThres
 
 threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold OneDashboard#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#threshold | OneDashboard#threshold}
 
 ---
 
@@ -15904,7 +15906,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableUnits> getUnits();
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -15916,7 +15918,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -15928,7 +15930,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -15940,7 +15942,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -15976,7 +15978,7 @@ public OneDashboardPageWidgetTableChartStylesGradient getGradient();
 
 gradient block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient OneDashboard#gradient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#gradient | OneDashboard#gradient}
 
 ---
 
@@ -15990,7 +15992,7 @@ public java.lang.String getLineInterpolation();
 
 Line interpolation style. Valid values: 'linear', 'smooth', 'stepBefore', 'stepAfter'. Applicable to line widgets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation OneDashboard#line_interpolation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#line_interpolation | OneDashboard#line_interpolation}
 
 ---
 
@@ -16024,7 +16026,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Enable or disable gradient effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled OneDashboard#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#enabled | OneDashboard#enabled}
 
 ---
 
@@ -16046,7 +16048,7 @@ OneDashboardPageWidgetTableColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsSeriesOverrides">OneDashboardPageWidgetTableColorsSeriesOverrides</a>></code> | series_overrides block. |
 
@@ -16060,7 +16062,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -16074,7 +16076,7 @@ public java.lang.String getColorPalette();
 
 Color palette to use. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -16088,7 +16090,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableColorsSeriesOverrid
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -16124,7 +16126,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -16138,7 +16140,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -16178,7 +16180,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -16192,7 +16194,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -16206,7 +16208,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -16220,7 +16222,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -16254,7 +16256,7 @@ public java.lang.String getColumnName();
 
 The name of the column to hide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name | OneDashboard#column_name}
 
 ---
 
@@ -16290,7 +16292,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -16304,7 +16306,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -16340,7 +16342,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -16356,7 +16358,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -16377,7 +16379,7 @@ OneDashboardPageWidgetTableNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesSeriesOverrides">OneDashboardPageWidgetTableNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -16390,7 +16392,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -16404,7 +16406,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNullValuesSeriesOve
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -16440,7 +16442,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -16454,7 +16456,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -16494,7 +16496,7 @@ public java.lang.String getColumnName();
 
 Name of the column in the table, to which the threshold would be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name OneDashboard#column_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column_name | OneDashboard#column_name}
 
 ---
 
@@ -16508,7 +16510,7 @@ public java.lang.String getFrom();
 
 The number from which the range starts in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from OneDashboard#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#from | OneDashboard#from}
 
 ---
 
@@ -16522,7 +16524,7 @@ public java.lang.String getSeverity();
 
 Severity of the threshold, which would reflect in the widget, in the range of the threshold specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity OneDashboard#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#severity | OneDashboard#severity}
 
 ---
 
@@ -16536,7 +16538,7 @@ public java.lang.String getTo();
 
 The number at which the range ends in thresholds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to OneDashboard#to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#to | OneDashboard#to}
 
 ---
 
@@ -16558,7 +16560,7 @@ OneDashboardPageWidgetTableUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsSeriesOverrides">OneDashboardPageWidgetTableUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -16572,7 +16574,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableUnitsSeriesOverride
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -16584,7 +16586,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -16620,7 +16622,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -16634,7 +16636,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -16673,26 +16675,26 @@ OneDashboardPageWidgetTreemap.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.column">column</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column \| OneDashboard#column}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.nrqlQuery">nrqlQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNrqlQuery">OneDashboardPageWidgetTreemapNrqlQuery</a>></code> | nrql_query block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.row">row</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row \| OneDashboard#row}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.title">title</a></code> | <code>java.lang.String</code> | A title for the widget. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.colors">colors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors">OneDashboardPageWidgetTreemapColors</a>></code> | colors block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.dataFormat">dataFormat</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapDataFormat">OneDashboardPageWidgetTreemapDataFormat</a>></code> | data_format block. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.description">description</a></code> | <code>java.lang.String</code> | A brief description of the widget. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.facetShowOtherSeries">facetShowOtherSeries</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series \| OneDashboard#facet_show_other_series}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.height">height</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height \| OneDashboard#height}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.ignoreTimeRange">ignoreTimeRange</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range \| OneDashboard#ignore_time_range}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.initialSorting">initialSorting</a></code> | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapInitialSorting">OneDashboardPageWidgetTreemapInitialSorting</a></code> | initial_sorting block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendEnabled">legendEnabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled \| OneDashboard#legend_enabled}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.legendPosition">legendPosition</a></code> | <code>java.lang.String</code> | Position of the legend. Valid values: 'bottom', 'left', 'right'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.link">link</a></code> | <code>java.lang.String</code> | A URL that the widget title links to. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.nullValues">nullValues</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues">OneDashboardPageWidgetTreemapNullValues</a>></code> | null_values block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.refreshRate">refreshRate</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate \| OneDashboard#refresh_rate}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.units">units</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits">OneDashboardPageWidgetTreemapUnits</a>></code> | units block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.width">width</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width \| OneDashboard#width}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMax">yAxisLeftMax</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max \| OneDashboard#y_axis_left_max}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemap.property.yAxisLeftMin">yAxisLeftMin</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min \| OneDashboard#y_axis_left_min}. |
 
 ---
 
@@ -16704,7 +16706,7 @@ public java.lang.Number getColumn();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column OneDashboard#column}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#column | OneDashboard#column}.
 
 ---
 
@@ -16718,7 +16720,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNrqlQuery> getNrq
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -16730,7 +16732,7 @@ public java.lang.Number getRow();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row OneDashboard#row}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#row | OneDashboard#row}.
 
 ---
 
@@ -16744,7 +16746,7 @@ public java.lang.String getTitle();
 
 A title for the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -16758,7 +16760,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapColors> getColors
 
 colors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors OneDashboard#colors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#colors | OneDashboard#colors}
 
 ---
 
@@ -16772,7 +16774,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapDataFormat> getDa
 
 data_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format OneDashboard#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#data_format | OneDashboard#data_format}
 
 ---
 
@@ -16786,7 +16788,7 @@ public java.lang.String getDescription();
 
 A brief description of the widget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description OneDashboard#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#description | OneDashboard#description}
 
 ---
 
@@ -16798,7 +16800,7 @@ public java.lang.Boolean|IResolvable getFacetShowOtherSeries();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series OneDashboard#facet_show_other_series}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#facet_show_other_series | OneDashboard#facet_show_other_series}.
 
 ---
 
@@ -16810,7 +16812,7 @@ public java.lang.Number getHeight();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height OneDashboard#height}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#height | OneDashboard#height}.
 
 ---
 
@@ -16822,7 +16824,7 @@ public java.lang.Boolean|IResolvable getIgnoreTimeRange();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}.
 
 ---
 
@@ -16836,7 +16838,7 @@ public OneDashboardPageWidgetTreemapInitialSorting getInitialSorting();
 
 initial_sorting block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting OneDashboard#initial_sorting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#initial_sorting | OneDashboard#initial_sorting}
 
 ---
 
@@ -16848,7 +16850,7 @@ public java.lang.Boolean|IResolvable getLegendEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled OneDashboard#legend_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_enabled | OneDashboard#legend_enabled}.
 
 ---
 
@@ -16862,7 +16864,7 @@ public java.lang.String getLegendPosition();
 
 Position of the legend. Valid values: 'bottom', 'left', 'right'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position OneDashboard#legend_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#legend_position | OneDashboard#legend_position}
 
 ---
 
@@ -16876,7 +16878,7 @@ public java.lang.String getLink();
 
 A URL that the widget title links to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link OneDashboard#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#link | OneDashboard#link}
 
 ---
 
@@ -16890,7 +16892,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNullValues> getNu
 
 null_values block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values OneDashboard#null_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_values | OneDashboard#null_values}
 
 ---
 
@@ -16902,7 +16904,7 @@ public java.lang.String getRefreshRate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate OneDashboard#refresh_rate}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#refresh_rate | OneDashboard#refresh_rate}.
 
 ---
 
@@ -16916,7 +16918,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapUnits> getUnits()
 
 units block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units OneDashboard#units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#units | OneDashboard#units}
 
 ---
 
@@ -16928,7 +16930,7 @@ public java.lang.Number getWidth();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width OneDashboard#width}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#width | OneDashboard#width}.
 
 ---
 
@@ -16940,7 +16942,7 @@ public java.lang.Number getYAxisLeftMax();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max OneDashboard#y_axis_left_max}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_max | OneDashboard#y_axis_left_max}.
 
 ---
 
@@ -16952,7 +16954,7 @@ public java.lang.Number getYAxisLeftMin();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min OneDashboard#y_axis_left_min}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#y_axis_left_min | OneDashboard#y_axis_left_min}.
 
 ---
 
@@ -16975,7 +16977,7 @@ OneDashboardPageWidgetTreemapColors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.color">color</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color \| OneDashboard#color}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.colorPalette">colorPalette</a></code> | <code>java.lang.String</code> | Color palette. Valid values: 'consistent', 'dynamic', 'sequentialBlue'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.groupColorMode">groupColorMode</a></code> | <code>java.lang.String</code> | Group color mode for treemap. Valid values: 'categorical', 'sequential'. Defaults to 'categorical'. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColors.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsSeriesOverrides">OneDashboardPageWidgetTreemapColorsSeriesOverrides</a>></code> | series_overrides block. |
@@ -16990,7 +16992,7 @@ public java.lang.String getColor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}.
 
 ---
 
@@ -17004,7 +17006,7 @@ public java.lang.String getColorPalette();
 
 Color palette. Valid values: 'consistent', 'dynamic', 'sequentialBlue'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette OneDashboard#color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color_palette | OneDashboard#color_palette}
 
 ---
 
@@ -17018,7 +17020,7 @@ public java.lang.String getGroupColorMode();
 
 Group color mode for treemap. Valid values: 'categorical', 'sequential'. Defaults to 'categorical'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#group_color_mode OneDashboard#group_color_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#group_color_mode | OneDashboard#group_color_mode}
 
 ---
 
@@ -17032,7 +17034,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapColorsSeriesOverr
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -17068,7 +17070,7 @@ public java.lang.String getColor();
 
 Color code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color OneDashboard#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#color | OneDashboard#color}
 
 ---
 
@@ -17082,7 +17084,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -17122,7 +17124,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -17136,7 +17138,7 @@ public java.lang.String getType();
 
 Defines the type of the mentioned column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -17150,7 +17152,7 @@ public java.lang.String getFormat();
 
 Defines the format of the mentioned type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format OneDashboard#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#format | OneDashboard#format}
 
 ---
 
@@ -17164,7 +17166,7 @@ public java.lang.Number getPrecision();
 
 The precision of the type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision OneDashboard#precision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#precision | OneDashboard#precision}
 
 ---
 
@@ -17200,7 +17202,7 @@ public java.lang.String getDirection();
 
 Defines the sort order. Either ascending or descending.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction OneDashboard#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#direction | OneDashboard#direction}
 
 ---
 
@@ -17214,7 +17216,7 @@ public java.lang.String getName();
 
 The column name to be sorted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -17250,7 +17252,7 @@ public java.lang.String getQuery();
 
 The NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -17266,7 +17268,7 @@ The account ID(s) used for the NRQL query.
 
 Can be a single account ID or multiple account IDs in a JSON-encoded array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id OneDashboard#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_id | OneDashboard#account_id}
 
 ---
 
@@ -17287,7 +17289,7 @@ OneDashboardPageWidgetTreemapNullValues.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.nullValue">nullValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value \| OneDashboard#null_value}. |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValues.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesSeriesOverrides">OneDashboardPageWidgetTreemapNullValuesSeriesOverrides</a>></code> | series_overrides block. |
 
 ---
@@ -17300,7 +17302,7 @@ public java.lang.String getNullValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}.
 
 ---
 
@@ -17314,7 +17316,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNullValuesSeriesO
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -17350,7 +17352,7 @@ public java.lang.String getNullValue();
 
 Null value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value OneDashboard#null_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#null_value | OneDashboard#null_value}
 
 ---
 
@@ -17364,7 +17366,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -17386,7 +17388,7 @@ OneDashboardPageWidgetTreemapUnits.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.seriesOverrides">seriesOverrides</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsSeriesOverrides">OneDashboardPageWidgetTreemapUnitsSeriesOverrides</a>></code> | series_overrides block. |
-| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}. |
+| <code><a href="#@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnits.property.unit">unit</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit \| OneDashboard#unit}. |
 
 ---
 
@@ -17400,7 +17402,7 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapUnitsSeriesOverri
 
 series_overrides block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides OneDashboard#series_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_overrides | OneDashboard#series_overrides}
 
 ---
 
@@ -17412,7 +17414,7 @@ public java.lang.String getUnit();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}.
 
 ---
 
@@ -17448,7 +17450,7 @@ public java.lang.String getSeriesName();
 
 Series name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name OneDashboard#series_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#series_name | OneDashboard#series_name}
 
 ---
 
@@ -17462,7 +17464,7 @@ public java.lang.String getUnit();
 
 Unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit OneDashboard#unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#unit | OneDashboard#unit}
 
 ---
 
@@ -17512,7 +17514,7 @@ public java.lang.String getName();
 
 The variable identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name OneDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#name | OneDashboard#name}
 
 ---
 
@@ -17526,7 +17528,7 @@ public java.lang.String getReplacementStrategy();
 
 Indicates the strategy to apply when replacing a variable in a NRQL query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#replacement_strategy OneDashboard#replacement_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#replacement_strategy | OneDashboard#replacement_strategy}
 
 ---
 
@@ -17540,7 +17542,7 @@ public java.lang.String getTitle();
 
 Human-friendly display string for this variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -17554,7 +17556,7 @@ public java.lang.String getType();
 
 Specifies the data type of the variable and where its possible values may come from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type OneDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#type | OneDashboard#type}
 
 ---
 
@@ -17568,7 +17570,7 @@ public java.util.List<java.lang.String> getDefaultValues();
 
 Default values for this variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#default_values OneDashboard#default_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#default_values | OneDashboard#default_values}
 
 ---
 
@@ -17582,7 +17584,7 @@ public java.lang.Boolean|IResolvable getIsMultiSelection();
 
 Indicates whether this variable supports multiple selection or not. Only applies to variables of type NRQL or ENUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_multi_selection OneDashboard#is_multi_selection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#is_multi_selection | OneDashboard#is_multi_selection}
 
 ---
 
@@ -17596,7 +17598,7 @@ public IResolvable|java.util.List<OneDashboardVariableItem> getItem();
 
 item block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#item OneDashboard#item}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#item | OneDashboard#item}
 
 ---
 
@@ -17610,7 +17612,7 @@ public OneDashboardVariableNrqlQuery getNrqlQuery();
 
 nrql_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query OneDashboard#nrql_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#nrql_query | OneDashboard#nrql_query}
 
 ---
 
@@ -17624,7 +17626,7 @@ public IResolvable|java.util.List<OneDashboardVariableOptions> getOptions();
 
 options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#options OneDashboard#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#options | OneDashboard#options}
 
 ---
 
@@ -17660,7 +17662,7 @@ public java.lang.String getValue();
 
 A possible variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value OneDashboard#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#value | OneDashboard#value}
 
 ---
 
@@ -17674,7 +17676,7 @@ public java.lang.String getTitle();
 
 A human-friendly display string for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title OneDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#title | OneDashboard#title}
 
 ---
 
@@ -17710,7 +17712,7 @@ public java.lang.String getQuery();
 
 NRQL formatted query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query OneDashboard#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#query | OneDashboard#query}
 
 ---
 
@@ -17724,7 +17726,7 @@ public java.util.List<java.lang.Number> getAccountIds();
 
 New Relic account ID(s) to issue the query against. Defaults to the account ID specified in the provider configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_ids OneDashboard#account_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#account_ids | OneDashboard#account_ids}
 
 ---
 
@@ -17766,7 +17768,7 @@ Only applies to variables of type NRQL.
 
 With this turned on, query condition defined with the variable will not be included in the query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#excluded OneDashboard#excluded}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#excluded | OneDashboard#excluded}
 
 ---
 
@@ -17780,7 +17782,7 @@ public java.lang.Boolean|IResolvable getHiddenOnVariablesBar();
 
 When set to true, the variable will be hidden from the variables bar on the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_on_variables_bar OneDashboard#hidden_on_variables_bar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#hidden_on_variables_bar | OneDashboard#hidden_on_variables_bar}
 
 ---
 
@@ -17796,7 +17798,7 @@ Only applies to variables of type NRQL.
 
 With this turned on, the time range for the NRQL query will override the time picker on dashboards and other pages. Turn this off to use the time picker as normal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range OneDashboard#ignore_time_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#ignore_time_range | OneDashboard#ignore_time_range}
 
 ---
 
@@ -17810,13 +17812,15 @@ public java.lang.Boolean|IResolvable getShowApplyAction();
 
 Show apply button when multi-selecting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#show_apply_action OneDashboard#show_apply_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/newrelic/newrelic/3.104.2/docs/resources/one_dashboard#show_apply_action | OneDashboard#show_apply_action}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OneDashboardPageList <a name="OneDashboardPageList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageList.Initializer"></a>
 
@@ -17977,6 +17981,8 @@ public IResolvable|java.util.List<OneDashboardPage> getInternalValue();
 
 
 ### OneDashboardPageOutputReference <a name="OneDashboardPageOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageOutputReference.Initializer"></a>
 
@@ -18937,6 +18943,8 @@ public IResolvable|OneDashboardPage getInternalValue();
 
 ### OneDashboardPageWidgetAreaChartStylesGradientOutputReference <a name="OneDashboardPageWidgetAreaChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -19207,6 +19215,8 @@ public OneDashboardPageWidgetAreaChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetAreaChartStylesOutputReference <a name="OneDashboardPageWidgetAreaChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesOutputReference.Initializer"></a>
 
@@ -19570,6 +19580,8 @@ public OneDashboardPageWidgetAreaChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetAreaChartStylesPointTypesOutputReference <a name="OneDashboardPageWidgetAreaChartStylesPointTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesOutputReference.Initializer"></a>
 
 ```java
@@ -19890,6 +19902,8 @@ public OneDashboardPageWidgetAreaChartStylesPointTypes getInternalValue();
 
 ### OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesList <a name="OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -20049,6 +20063,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaChartStylesPointType
 
 
 ### OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -20368,6 +20384,8 @@ public IResolvable|OneDashboardPageWidgetAreaChartStylesPointTypesSeriesOverride
 
 ### OneDashboardPageWidgetAreaChartTypesOutputReference <a name="OneDashboardPageWidgetAreaChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -20659,6 +20677,8 @@ public OneDashboardPageWidgetAreaChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetAreaChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetAreaChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -20818,6 +20838,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaChartTypesSeriesOver
 
 
 ### OneDashboardPageWidgetAreaChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -21144,6 +21166,8 @@ public IResolvable|OneDashboardPageWidgetAreaChartTypesSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetAreaColorsList <a name="OneDashboardPageWidgetAreaColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsList.Initializer"></a>
 
 ```java
@@ -21303,6 +21327,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaColors> getInternalV
 
 
 ### OneDashboardPageWidgetAreaColorsOutputReference <a name="OneDashboardPageWidgetAreaColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsOutputReference.Initializer"></a>
 
@@ -21671,6 +21697,8 @@ public IResolvable|OneDashboardPageWidgetAreaColors getInternalValue();
 
 ### OneDashboardPageWidgetAreaColorsSeriesOverridesList <a name="OneDashboardPageWidgetAreaColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -21830,6 +21858,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaColorsSeriesOverride
 
 
 ### OneDashboardPageWidgetAreaColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -22156,6 +22186,8 @@ public IResolvable|OneDashboardPageWidgetAreaColorsSeriesOverrides getInternalVa
 
 ### OneDashboardPageWidgetAreaDataFormatList <a name="OneDashboardPageWidgetAreaDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaDataFormatList.Initializer"></a>
 
 ```java
@@ -22315,6 +22347,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaDataFormat> getInter
 
 
 ### OneDashboardPageWidgetAreaDataFormatOutputReference <a name="OneDashboardPageWidgetAreaDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaDataFormatOutputReference.Initializer"></a>
 
@@ -22685,6 +22719,8 @@ public IResolvable|OneDashboardPageWidgetAreaDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetAreaFormulasList <a name="OneDashboardPageWidgetAreaFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaFormulasList.Initializer"></a>
 
 ```java
@@ -22844,6 +22880,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaFormulas> getInterna
 
 
 ### OneDashboardPageWidgetAreaFormulasOutputReference <a name="OneDashboardPageWidgetAreaFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaFormulasOutputReference.Initializer"></a>
 
@@ -23163,6 +23201,8 @@ public IResolvable|OneDashboardPageWidgetAreaFormulas getInternalValue();
 
 ### OneDashboardPageWidgetAreaInitialSortingOutputReference <a name="OneDashboardPageWidgetAreaInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -23456,6 +23496,8 @@ public OneDashboardPageWidgetAreaInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetAreaList <a name="OneDashboardPageWidgetAreaList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaList.Initializer"></a>
 
 ```java
@@ -23616,6 +23658,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetArea> getInternalValue()
 
 ### OneDashboardPageWidgetAreaNrqlQueryList <a name="OneDashboardPageWidgetAreaNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNrqlQueryList.Initializer"></a>
 
 ```java
@@ -23775,6 +23819,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNrqlQuery> getIntern
 
 
 ### OneDashboardPageWidgetAreaNrqlQueryOutputReference <a name="OneDashboardPageWidgetAreaNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNrqlQueryOutputReference.Initializer"></a>
 
@@ -24094,6 +24140,8 @@ public IResolvable|OneDashboardPageWidgetAreaNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetAreaNullValuesList <a name="OneDashboardPageWidgetAreaNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesList.Initializer"></a>
 
 ```java
@@ -24253,6 +24301,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNullValues> getInter
 
 
 ### OneDashboardPageWidgetAreaNullValuesOutputReference <a name="OneDashboardPageWidgetAreaNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesOutputReference.Initializer"></a>
 
@@ -24592,6 +24642,8 @@ public IResolvable|OneDashboardPageWidgetAreaNullValues getInternalValue();
 
 ### OneDashboardPageWidgetAreaNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetAreaNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -24751,6 +24803,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaNullValuesSeriesOver
 
 
 ### OneDashboardPageWidgetAreaNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -25076,6 +25130,8 @@ public IResolvable|OneDashboardPageWidgetAreaNullValuesSeriesOverrides getIntern
 
 
 ### OneDashboardPageWidgetAreaOutputReference <a name="OneDashboardPageWidgetAreaOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaOutputReference.Initializer"></a>
 
@@ -26195,6 +26251,8 @@ public IResolvable|OneDashboardPageWidgetArea getInternalValue();
 
 ### OneDashboardPageWidgetAreaTooltipOutputReference <a name="OneDashboardPageWidgetAreaTooltipOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaTooltipOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaTooltipOutputReference.Initializer"></a>
 
 ```java
@@ -26466,6 +26524,8 @@ public OneDashboardPageWidgetAreaTooltip getInternalValue();
 
 ### OneDashboardPageWidgetAreaUnitsList <a name="OneDashboardPageWidgetAreaUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsList.Initializer"></a>
 
 ```java
@@ -26625,6 +26685,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnits> getInternalVa
 
 
 ### OneDashboardPageWidgetAreaUnitsOutputReference <a name="OneDashboardPageWidgetAreaUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsOutputReference.Initializer"></a>
 
@@ -26964,6 +27026,8 @@ public IResolvable|OneDashboardPageWidgetAreaUnits getInternalValue();
 
 ### OneDashboardPageWidgetAreaUnitsSeriesOverridesList <a name="OneDashboardPageWidgetAreaUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -27123,6 +27187,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnitsSeriesOverrides
 
 
 ### OneDashboardPageWidgetAreaUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -27449,6 +27515,8 @@ public IResolvable|OneDashboardPageWidgetAreaUnitsSeriesOverrides getInternalVal
 
 ### OneDashboardPageWidgetAreaUnstableChartTypesOutputReference <a name="OneDashboardPageWidgetAreaUnstableChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -27740,6 +27808,8 @@ public OneDashboardPageWidgetAreaUnstableChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -27899,6 +27969,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetAreaUnstableChartTypesSe
 
 
 ### OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -28225,6 +28297,8 @@ public IResolvable|OneDashboardPageWidgetAreaUnstableChartTypesSeriesOverrides g
 
 ### OneDashboardPageWidgetBarChartStylesGradientOutputReference <a name="OneDashboardPageWidgetBarChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -28495,6 +28569,8 @@ public OneDashboardPageWidgetBarChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetBarChartStylesOutputReference <a name="OneDashboardPageWidgetBarChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarChartStylesOutputReference.Initializer"></a>
 
@@ -28816,6 +28892,8 @@ public OneDashboardPageWidgetBarChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetBarColorsList <a name="OneDashboardPageWidgetBarColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsList.Initializer"></a>
 
 ```java
@@ -28975,6 +29053,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarColors> getInternalVa
 
 
 ### OneDashboardPageWidgetBarColorsOutputReference <a name="OneDashboardPageWidgetBarColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsOutputReference.Initializer"></a>
 
@@ -29343,6 +29423,8 @@ public IResolvable|OneDashboardPageWidgetBarColors getInternalValue();
 
 ### OneDashboardPageWidgetBarColorsSeriesOverridesList <a name="OneDashboardPageWidgetBarColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -29502,6 +29584,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarColorsSeriesOverrides
 
 
 ### OneDashboardPageWidgetBarColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBarColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -29828,6 +29912,8 @@ public IResolvable|OneDashboardPageWidgetBarColorsSeriesOverrides getInternalVal
 
 ### OneDashboardPageWidgetBarDataFormatList <a name="OneDashboardPageWidgetBarDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarDataFormatList.Initializer"></a>
 
 ```java
@@ -29987,6 +30073,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarDataFormat> getIntern
 
 
 ### OneDashboardPageWidgetBarDataFormatOutputReference <a name="OneDashboardPageWidgetBarDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarDataFormatOutputReference.Initializer"></a>
 
@@ -30357,6 +30445,8 @@ public IResolvable|OneDashboardPageWidgetBarDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetBarFormulasList <a name="OneDashboardPageWidgetBarFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarFormulasList.Initializer"></a>
 
 ```java
@@ -30516,6 +30606,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarFormulas> getInternal
 
 
 ### OneDashboardPageWidgetBarFormulasOutputReference <a name="OneDashboardPageWidgetBarFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarFormulasOutputReference.Initializer"></a>
 
@@ -30835,6 +30927,8 @@ public IResolvable|OneDashboardPageWidgetBarFormulas getInternalValue();
 
 ### OneDashboardPageWidgetBarInitialSortingOutputReference <a name="OneDashboardPageWidgetBarInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -31128,6 +31222,8 @@ public OneDashboardPageWidgetBarInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetBarList <a name="OneDashboardPageWidgetBarList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarList.Initializer"></a>
 
 ```java
@@ -31288,6 +31384,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBar> getInternalValue();
 
 ### OneDashboardPageWidgetBarNrqlQueryList <a name="OneDashboardPageWidgetBarNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNrqlQueryList.Initializer"></a>
 
 ```java
@@ -31447,6 +31545,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNrqlQuery> getInterna
 
 
 ### OneDashboardPageWidgetBarNrqlQueryOutputReference <a name="OneDashboardPageWidgetBarNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNrqlQueryOutputReference.Initializer"></a>
 
@@ -31766,6 +31866,8 @@ public IResolvable|OneDashboardPageWidgetBarNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetBarNullValuesList <a name="OneDashboardPageWidgetBarNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesList.Initializer"></a>
 
 ```java
@@ -31925,6 +32027,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNullValues> getIntern
 
 
 ### OneDashboardPageWidgetBarNullValuesOutputReference <a name="OneDashboardPageWidgetBarNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesOutputReference.Initializer"></a>
 
@@ -32264,6 +32368,8 @@ public IResolvable|OneDashboardPageWidgetBarNullValues getInternalValue();
 
 ### OneDashboardPageWidgetBarNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetBarNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -32423,6 +32529,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarNullValuesSeriesOverr
 
 
 ### OneDashboardPageWidgetBarNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBarNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -32748,6 +32856,8 @@ public IResolvable|OneDashboardPageWidgetBarNullValuesSeriesOverrides getInterna
 
 
 ### OneDashboardPageWidgetBarOutputReference <a name="OneDashboardPageWidgetBarOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarOutputReference.Initializer"></a>
 
@@ -33799,6 +33909,8 @@ public IResolvable|OneDashboardPageWidgetBar getInternalValue();
 
 ### OneDashboardPageWidgetBarUnitsList <a name="OneDashboardPageWidgetBarUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsList.Initializer"></a>
 
 ```java
@@ -33958,6 +34070,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarUnits> getInternalVal
 
 
 ### OneDashboardPageWidgetBarUnitsOutputReference <a name="OneDashboardPageWidgetBarUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsOutputReference.Initializer"></a>
 
@@ -34297,6 +34411,8 @@ public IResolvable|OneDashboardPageWidgetBarUnits getInternalValue();
 
 ### OneDashboardPageWidgetBarUnitsSeriesOverridesList <a name="OneDashboardPageWidgetBarUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -34456,6 +34572,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBarUnitsSeriesOverrides>
 
 
 ### OneDashboardPageWidgetBarUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBarUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBarUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -34781,6 +34899,8 @@ public IResolvable|OneDashboardPageWidgetBarUnitsSeriesOverrides getInternalValu
 
 
 ### OneDashboardPageWidgetBillboardBillboardSettingsGridOptionsOutputReference <a name="OneDashboardPageWidgetBillboardBillboardSettingsGridOptionsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsGridOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsGridOptionsOutputReference.Initializer"></a>
 
@@ -35118,6 +35238,8 @@ public OneDashboardPageWidgetBillboardBillboardSettingsGridOptions getInternalVa
 
 ### OneDashboardPageWidgetBillboardBillboardSettingsLinkOutputReference <a name="OneDashboardPageWidgetBillboardBillboardSettingsLinkOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsLinkOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsLinkOutputReference.Initializer"></a>
 
 ```java
@@ -35453,6 +35575,8 @@ public OneDashboardPageWidgetBillboardBillboardSettingsLink getInternalValue();
 
 
 ### OneDashboardPageWidgetBillboardBillboardSettingsOutputReference <a name="OneDashboardPageWidgetBillboardBillboardSettingsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsOutputReference.Initializer"></a>
 
@@ -35829,6 +35953,8 @@ public OneDashboardPageWidgetBillboardBillboardSettings getInternalValue();
 
 ### OneDashboardPageWidgetBillboardBillboardSettingsVisualOutputReference <a name="OneDashboardPageWidgetBillboardBillboardSettingsVisualOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsVisualOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardBillboardSettingsVisualOutputReference.Initializer"></a>
 
 ```java
@@ -36136,6 +36262,8 @@ public OneDashboardPageWidgetBillboardBillboardSettingsVisual getInternalValue()
 
 ### OneDashboardPageWidgetBillboardChartStylesGradientOutputReference <a name="OneDashboardPageWidgetBillboardChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -36406,6 +36534,8 @@ public OneDashboardPageWidgetBillboardChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetBillboardChartStylesOutputReference <a name="OneDashboardPageWidgetBillboardChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardChartStylesOutputReference.Initializer"></a>
 
@@ -36727,6 +36857,8 @@ public OneDashboardPageWidgetBillboardChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetBillboardColorsList <a name="OneDashboardPageWidgetBillboardColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsList.Initializer"></a>
 
 ```java
@@ -36886,6 +37018,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardColors> getInte
 
 
 ### OneDashboardPageWidgetBillboardColorsOutputReference <a name="OneDashboardPageWidgetBillboardColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsOutputReference.Initializer"></a>
 
@@ -37254,6 +37388,8 @@ public IResolvable|OneDashboardPageWidgetBillboardColors getInternalValue();
 
 ### OneDashboardPageWidgetBillboardColorsSeriesOverridesList <a name="OneDashboardPageWidgetBillboardColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -37413,6 +37549,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardColorsSeriesOve
 
 
 ### OneDashboardPageWidgetBillboardColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBillboardColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -37739,6 +37877,8 @@ public IResolvable|OneDashboardPageWidgetBillboardColorsSeriesOverrides getInter
 
 ### OneDashboardPageWidgetBillboardDataFormatList <a name="OneDashboardPageWidgetBillboardDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardDataFormatList.Initializer"></a>
 
 ```java
@@ -37898,6 +38038,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardDataFormat> get
 
 
 ### OneDashboardPageWidgetBillboardDataFormatOutputReference <a name="OneDashboardPageWidgetBillboardDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardDataFormatOutputReference.Initializer"></a>
 
@@ -38268,6 +38410,8 @@ public IResolvable|OneDashboardPageWidgetBillboardDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetBillboardFormulasList <a name="OneDashboardPageWidgetBillboardFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardFormulasList.Initializer"></a>
 
 ```java
@@ -38427,6 +38571,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardFormulas> getIn
 
 
 ### OneDashboardPageWidgetBillboardFormulasOutputReference <a name="OneDashboardPageWidgetBillboardFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardFormulasOutputReference.Initializer"></a>
 
@@ -38746,6 +38892,8 @@ public IResolvable|OneDashboardPageWidgetBillboardFormulas getInternalValue();
 
 ### OneDashboardPageWidgetBillboardInitialSortingOutputReference <a name="OneDashboardPageWidgetBillboardInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -39039,6 +39187,8 @@ public OneDashboardPageWidgetBillboardInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetBillboardList <a name="OneDashboardPageWidgetBillboardList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardList.Initializer"></a>
 
 ```java
@@ -39199,6 +39349,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboard> getInternalVa
 
 ### OneDashboardPageWidgetBillboardNrqlQueryList <a name="OneDashboardPageWidgetBillboardNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNrqlQueryList.Initializer"></a>
 
 ```java
@@ -39358,6 +39510,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNrqlQuery> getI
 
 
 ### OneDashboardPageWidgetBillboardNrqlQueryOutputReference <a name="OneDashboardPageWidgetBillboardNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNrqlQueryOutputReference.Initializer"></a>
 
@@ -39677,6 +39831,8 @@ public IResolvable|OneDashboardPageWidgetBillboardNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetBillboardNullValuesList <a name="OneDashboardPageWidgetBillboardNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesList.Initializer"></a>
 
 ```java
@@ -39836,6 +39992,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNullValues> get
 
 
 ### OneDashboardPageWidgetBillboardNullValuesOutputReference <a name="OneDashboardPageWidgetBillboardNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesOutputReference.Initializer"></a>
 
@@ -40175,6 +40333,8 @@ public IResolvable|OneDashboardPageWidgetBillboardNullValues getInternalValue();
 
 ### OneDashboardPageWidgetBillboardNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetBillboardNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -40334,6 +40494,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardNullValuesSerie
 
 
 ### OneDashboardPageWidgetBillboardNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBillboardNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -40659,6 +40821,8 @@ public IResolvable|OneDashboardPageWidgetBillboardNullValuesSeriesOverrides getI
 
 
 ### OneDashboardPageWidgetBillboardOutputReference <a name="OneDashboardPageWidgetBillboardOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardOutputReference.Initializer"></a>
 
@@ -41752,6 +41916,8 @@ public IResolvable|OneDashboardPageWidgetBillboard getInternalValue();
 
 ### OneDashboardPageWidgetBillboardUnitsList <a name="OneDashboardPageWidgetBillboardUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsList.Initializer"></a>
 
 ```java
@@ -41911,6 +42077,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardUnits> getInter
 
 
 ### OneDashboardPageWidgetBillboardUnitsOutputReference <a name="OneDashboardPageWidgetBillboardUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsOutputReference.Initializer"></a>
 
@@ -42250,6 +42418,8 @@ public IResolvable|OneDashboardPageWidgetBillboardUnits getInternalValue();
 
 ### OneDashboardPageWidgetBillboardUnitsSeriesOverridesList <a name="OneDashboardPageWidgetBillboardUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -42409,6 +42579,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBillboardUnitsSeriesOver
 
 
 ### OneDashboardPageWidgetBillboardUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBillboardUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBillboardUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -42735,6 +42907,8 @@ public IResolvable|OneDashboardPageWidgetBillboardUnitsSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetBulletChartStylesGradientOutputReference <a name="OneDashboardPageWidgetBulletChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -43005,6 +43179,8 @@ public OneDashboardPageWidgetBulletChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetBulletChartStylesOutputReference <a name="OneDashboardPageWidgetBulletChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletChartStylesOutputReference.Initializer"></a>
 
@@ -43326,6 +43502,8 @@ public OneDashboardPageWidgetBulletChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetBulletColorsList <a name="OneDashboardPageWidgetBulletColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsList.Initializer"></a>
 
 ```java
@@ -43485,6 +43663,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletColors> getInterna
 
 
 ### OneDashboardPageWidgetBulletColorsOutputReference <a name="OneDashboardPageWidgetBulletColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsOutputReference.Initializer"></a>
 
@@ -43853,6 +44033,8 @@ public IResolvable|OneDashboardPageWidgetBulletColors getInternalValue();
 
 ### OneDashboardPageWidgetBulletColorsSeriesOverridesList <a name="OneDashboardPageWidgetBulletColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -44012,6 +44194,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletColorsSeriesOverri
 
 
 ### OneDashboardPageWidgetBulletColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBulletColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -44338,6 +44522,8 @@ public IResolvable|OneDashboardPageWidgetBulletColorsSeriesOverrides getInternal
 
 ### OneDashboardPageWidgetBulletDataFormatList <a name="OneDashboardPageWidgetBulletDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletDataFormatList.Initializer"></a>
 
 ```java
@@ -44497,6 +44683,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletDataFormat> getInt
 
 
 ### OneDashboardPageWidgetBulletDataFormatOutputReference <a name="OneDashboardPageWidgetBulletDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletDataFormatOutputReference.Initializer"></a>
 
@@ -44867,6 +45055,8 @@ public IResolvable|OneDashboardPageWidgetBulletDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetBulletInitialSortingOutputReference <a name="OneDashboardPageWidgetBulletInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -45160,6 +45350,8 @@ public OneDashboardPageWidgetBulletInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetBulletList <a name="OneDashboardPageWidgetBulletList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletList.Initializer"></a>
 
 ```java
@@ -45320,6 +45512,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBullet> getInternalValue
 
 ### OneDashboardPageWidgetBulletNrqlQueryList <a name="OneDashboardPageWidgetBulletNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNrqlQueryList.Initializer"></a>
 
 ```java
@@ -45479,6 +45673,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNrqlQuery> getInte
 
 
 ### OneDashboardPageWidgetBulletNrqlQueryOutputReference <a name="OneDashboardPageWidgetBulletNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNrqlQueryOutputReference.Initializer"></a>
 
@@ -45798,6 +45994,8 @@ public IResolvable|OneDashboardPageWidgetBulletNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetBulletNullValuesList <a name="OneDashboardPageWidgetBulletNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesList.Initializer"></a>
 
 ```java
@@ -45957,6 +46155,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNullValues> getInt
 
 
 ### OneDashboardPageWidgetBulletNullValuesOutputReference <a name="OneDashboardPageWidgetBulletNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesOutputReference.Initializer"></a>
 
@@ -46296,6 +46496,8 @@ public IResolvable|OneDashboardPageWidgetBulletNullValues getInternalValue();
 
 ### OneDashboardPageWidgetBulletNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetBulletNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -46455,6 +46657,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletNullValuesSeriesOv
 
 
 ### OneDashboardPageWidgetBulletNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBulletNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -46780,6 +46984,8 @@ public IResolvable|OneDashboardPageWidgetBulletNullValuesSeriesOverrides getInte
 
 
 ### OneDashboardPageWidgetBulletOutputReference <a name="OneDashboardPageWidgetBulletOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletOutputReference.Initializer"></a>
 
@@ -47753,6 +47959,8 @@ public IResolvable|OneDashboardPageWidgetBullet getInternalValue();
 
 ### OneDashboardPageWidgetBulletUnitsList <a name="OneDashboardPageWidgetBulletUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsList.Initializer"></a>
 
 ```java
@@ -47912,6 +48120,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletUnits> getInternal
 
 
 ### OneDashboardPageWidgetBulletUnitsOutputReference <a name="OneDashboardPageWidgetBulletUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsOutputReference.Initializer"></a>
 
@@ -48251,6 +48461,8 @@ public IResolvable|OneDashboardPageWidgetBulletUnits getInternalValue();
 
 ### OneDashboardPageWidgetBulletUnitsSeriesOverridesList <a name="OneDashboardPageWidgetBulletUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -48410,6 +48622,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetBulletUnitsSeriesOverrid
 
 
 ### OneDashboardPageWidgetBulletUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetBulletUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetBulletUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -48736,6 +48950,8 @@ public IResolvable|OneDashboardPageWidgetBulletUnitsSeriesOverrides getInternalV
 
 ### OneDashboardPageWidgetFunnelChartStylesGradientOutputReference <a name="OneDashboardPageWidgetFunnelChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -49006,6 +49222,8 @@ public OneDashboardPageWidgetFunnelChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetFunnelChartStylesOutputReference <a name="OneDashboardPageWidgetFunnelChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelChartStylesOutputReference.Initializer"></a>
 
@@ -49327,6 +49545,8 @@ public OneDashboardPageWidgetFunnelChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetFunnelColorsList <a name="OneDashboardPageWidgetFunnelColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsList.Initializer"></a>
 
 ```java
@@ -49486,6 +49706,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelColors> getInterna
 
 
 ### OneDashboardPageWidgetFunnelColorsOutputReference <a name="OneDashboardPageWidgetFunnelColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsOutputReference.Initializer"></a>
 
@@ -49854,6 +50076,8 @@ public IResolvable|OneDashboardPageWidgetFunnelColors getInternalValue();
 
 ### OneDashboardPageWidgetFunnelColorsSeriesOverridesList <a name="OneDashboardPageWidgetFunnelColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -50013,6 +50237,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelColorsSeriesOverri
 
 
 ### OneDashboardPageWidgetFunnelColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetFunnelColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -50339,6 +50565,8 @@ public IResolvable|OneDashboardPageWidgetFunnelColorsSeriesOverrides getInternal
 
 ### OneDashboardPageWidgetFunnelDataFormatList <a name="OneDashboardPageWidgetFunnelDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelDataFormatList.Initializer"></a>
 
 ```java
@@ -50498,6 +50726,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelDataFormat> getInt
 
 
 ### OneDashboardPageWidgetFunnelDataFormatOutputReference <a name="OneDashboardPageWidgetFunnelDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelDataFormatOutputReference.Initializer"></a>
 
@@ -50868,6 +51098,8 @@ public IResolvable|OneDashboardPageWidgetFunnelDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetFunnelInitialSortingOutputReference <a name="OneDashboardPageWidgetFunnelInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -51161,6 +51393,8 @@ public OneDashboardPageWidgetFunnelInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetFunnelList <a name="OneDashboardPageWidgetFunnelList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelList.Initializer"></a>
 
 ```java
@@ -51321,6 +51555,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnel> getInternalValue
 
 ### OneDashboardPageWidgetFunnelNrqlQueryList <a name="OneDashboardPageWidgetFunnelNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNrqlQueryList.Initializer"></a>
 
 ```java
@@ -51480,6 +51716,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNrqlQuery> getInte
 
 
 ### OneDashboardPageWidgetFunnelNrqlQueryOutputReference <a name="OneDashboardPageWidgetFunnelNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNrqlQueryOutputReference.Initializer"></a>
 
@@ -51799,6 +52037,8 @@ public IResolvable|OneDashboardPageWidgetFunnelNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetFunnelNullValuesList <a name="OneDashboardPageWidgetFunnelNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesList.Initializer"></a>
 
 ```java
@@ -51958,6 +52198,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNullValues> getInt
 
 
 ### OneDashboardPageWidgetFunnelNullValuesOutputReference <a name="OneDashboardPageWidgetFunnelNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesOutputReference.Initializer"></a>
 
@@ -52297,6 +52539,8 @@ public IResolvable|OneDashboardPageWidgetFunnelNullValues getInternalValue();
 
 ### OneDashboardPageWidgetFunnelNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetFunnelNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -52456,6 +52700,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelNullValuesSeriesOv
 
 
 ### OneDashboardPageWidgetFunnelNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetFunnelNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -52781,6 +53027,8 @@ public IResolvable|OneDashboardPageWidgetFunnelNullValuesSeriesOverrides getInte
 
 
 ### OneDashboardPageWidgetFunnelOutputReference <a name="OneDashboardPageWidgetFunnelOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelOutputReference.Initializer"></a>
 
@@ -53732,6 +53980,8 @@ public IResolvable|OneDashboardPageWidgetFunnel getInternalValue();
 
 ### OneDashboardPageWidgetFunnelUnitsList <a name="OneDashboardPageWidgetFunnelUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsList.Initializer"></a>
 
 ```java
@@ -53891,6 +54141,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelUnits> getInternal
 
 
 ### OneDashboardPageWidgetFunnelUnitsOutputReference <a name="OneDashboardPageWidgetFunnelUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsOutputReference.Initializer"></a>
 
@@ -54230,6 +54482,8 @@ public IResolvable|OneDashboardPageWidgetFunnelUnits getInternalValue();
 
 ### OneDashboardPageWidgetFunnelUnitsSeriesOverridesList <a name="OneDashboardPageWidgetFunnelUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -54389,6 +54643,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetFunnelUnitsSeriesOverrid
 
 
 ### OneDashboardPageWidgetFunnelUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetFunnelUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetFunnelUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -54715,6 +54971,8 @@ public IResolvable|OneDashboardPageWidgetFunnelUnitsSeriesOverrides getInternalV
 
 ### OneDashboardPageWidgetHeatmapChartStylesGradientOutputReference <a name="OneDashboardPageWidgetHeatmapChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -54985,6 +55243,8 @@ public OneDashboardPageWidgetHeatmapChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetHeatmapChartStylesOutputReference <a name="OneDashboardPageWidgetHeatmapChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapChartStylesOutputReference.Initializer"></a>
 
@@ -55306,6 +55566,8 @@ public OneDashboardPageWidgetHeatmapChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapColorsList <a name="OneDashboardPageWidgetHeatmapColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsList.Initializer"></a>
 
 ```java
@@ -55465,6 +55727,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapColors> getIntern
 
 
 ### OneDashboardPageWidgetHeatmapColorsOutputReference <a name="OneDashboardPageWidgetHeatmapColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsOutputReference.Initializer"></a>
 
@@ -55833,6 +56097,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapColors getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapColorsSeriesOverridesList <a name="OneDashboardPageWidgetHeatmapColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -55992,6 +56258,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapColorsSeriesOverr
 
 
 ### OneDashboardPageWidgetHeatmapColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHeatmapColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -56318,6 +56586,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapColorsSeriesOverrides getInterna
 
 ### OneDashboardPageWidgetHeatmapDataFormatList <a name="OneDashboardPageWidgetHeatmapDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapDataFormatList.Initializer"></a>
 
 ```java
@@ -56477,6 +56747,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapDataFormat> getIn
 
 
 ### OneDashboardPageWidgetHeatmapDataFormatOutputReference <a name="OneDashboardPageWidgetHeatmapDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapDataFormatOutputReference.Initializer"></a>
 
@@ -56847,6 +57119,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapInitialSortingOutputReference <a name="OneDashboardPageWidgetHeatmapInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -57140,6 +57414,8 @@ public OneDashboardPageWidgetHeatmapInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapList <a name="OneDashboardPageWidgetHeatmapList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapList.Initializer"></a>
 
 ```java
@@ -57300,6 +57576,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmap> getInternalValu
 
 ### OneDashboardPageWidgetHeatmapNrqlQueryList <a name="OneDashboardPageWidgetHeatmapNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNrqlQueryList.Initializer"></a>
 
 ```java
@@ -57459,6 +57737,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNrqlQuery> getInt
 
 
 ### OneDashboardPageWidgetHeatmapNrqlQueryOutputReference <a name="OneDashboardPageWidgetHeatmapNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNrqlQueryOutputReference.Initializer"></a>
 
@@ -57778,6 +58058,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapNullValuesList <a name="OneDashboardPageWidgetHeatmapNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesList.Initializer"></a>
 
 ```java
@@ -57937,6 +58219,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNullValues> getIn
 
 
 ### OneDashboardPageWidgetHeatmapNullValuesOutputReference <a name="OneDashboardPageWidgetHeatmapNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesOutputReference.Initializer"></a>
 
@@ -58276,6 +58560,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapNullValues getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -58435,6 +58721,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapNullValuesSeriesO
 
 
 ### OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -58760,6 +59048,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapNullValuesSeriesOverrides getInt
 
 
 ### OneDashboardPageWidgetHeatmapOutputReference <a name="OneDashboardPageWidgetHeatmapOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapOutputReference.Initializer"></a>
 
@@ -59769,6 +60059,8 @@ public IResolvable|OneDashboardPageWidgetHeatmap getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapUnitsList <a name="OneDashboardPageWidgetHeatmapUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsList.Initializer"></a>
 
 ```java
@@ -59928,6 +60220,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapUnits> getInterna
 
 
 ### OneDashboardPageWidgetHeatmapUnitsOutputReference <a name="OneDashboardPageWidgetHeatmapUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsOutputReference.Initializer"></a>
 
@@ -60267,6 +60561,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapUnits getInternalValue();
 
 ### OneDashboardPageWidgetHeatmapUnitsSeriesOverridesList <a name="OneDashboardPageWidgetHeatmapUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -60426,6 +60722,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHeatmapUnitsSeriesOverri
 
 
 ### OneDashboardPageWidgetHeatmapUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHeatmapUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHeatmapUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -60752,6 +61050,8 @@ public IResolvable|OneDashboardPageWidgetHeatmapUnitsSeriesOverrides getInternal
 
 ### OneDashboardPageWidgetHistogramChartStylesGradientOutputReference <a name="OneDashboardPageWidgetHistogramChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -61022,6 +61322,8 @@ public OneDashboardPageWidgetHistogramChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetHistogramChartStylesOutputReference <a name="OneDashboardPageWidgetHistogramChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramChartStylesOutputReference.Initializer"></a>
 
@@ -61343,6 +61645,8 @@ public OneDashboardPageWidgetHistogramChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetHistogramColorsList <a name="OneDashboardPageWidgetHistogramColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsList.Initializer"></a>
 
 ```java
@@ -61502,6 +61806,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramColors> getInte
 
 
 ### OneDashboardPageWidgetHistogramColorsOutputReference <a name="OneDashboardPageWidgetHistogramColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsOutputReference.Initializer"></a>
 
@@ -61870,6 +62176,8 @@ public IResolvable|OneDashboardPageWidgetHistogramColors getInternalValue();
 
 ### OneDashboardPageWidgetHistogramColorsSeriesOverridesList <a name="OneDashboardPageWidgetHistogramColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -62029,6 +62337,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramColorsSeriesOve
 
 
 ### OneDashboardPageWidgetHistogramColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHistogramColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -62355,6 +62665,8 @@ public IResolvable|OneDashboardPageWidgetHistogramColorsSeriesOverrides getInter
 
 ### OneDashboardPageWidgetHistogramDataFormatList <a name="OneDashboardPageWidgetHistogramDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramDataFormatList.Initializer"></a>
 
 ```java
@@ -62514,6 +62826,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramDataFormat> get
 
 
 ### OneDashboardPageWidgetHistogramDataFormatOutputReference <a name="OneDashboardPageWidgetHistogramDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramDataFormatOutputReference.Initializer"></a>
 
@@ -62884,6 +63198,8 @@ public IResolvable|OneDashboardPageWidgetHistogramDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetHistogramInitialSortingOutputReference <a name="OneDashboardPageWidgetHistogramInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -63177,6 +63493,8 @@ public OneDashboardPageWidgetHistogramInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetHistogramList <a name="OneDashboardPageWidgetHistogramList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramList.Initializer"></a>
 
 ```java
@@ -63337,6 +63655,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogram> getInternalVa
 
 ### OneDashboardPageWidgetHistogramNrqlQueryList <a name="OneDashboardPageWidgetHistogramNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNrqlQueryList.Initializer"></a>
 
 ```java
@@ -63496,6 +63816,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNrqlQuery> getI
 
 
 ### OneDashboardPageWidgetHistogramNrqlQueryOutputReference <a name="OneDashboardPageWidgetHistogramNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNrqlQueryOutputReference.Initializer"></a>
 
@@ -63815,6 +64137,8 @@ public IResolvable|OneDashboardPageWidgetHistogramNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetHistogramNullValuesList <a name="OneDashboardPageWidgetHistogramNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesList.Initializer"></a>
 
 ```java
@@ -63974,6 +64298,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNullValues> get
 
 
 ### OneDashboardPageWidgetHistogramNullValuesOutputReference <a name="OneDashboardPageWidgetHistogramNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesOutputReference.Initializer"></a>
 
@@ -64313,6 +64639,8 @@ public IResolvable|OneDashboardPageWidgetHistogramNullValues getInternalValue();
 
 ### OneDashboardPageWidgetHistogramNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetHistogramNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -64472,6 +64800,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramNullValuesSerie
 
 
 ### OneDashboardPageWidgetHistogramNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHistogramNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -64797,6 +65127,8 @@ public IResolvable|OneDashboardPageWidgetHistogramNullValuesSeriesOverrides getI
 
 
 ### OneDashboardPageWidgetHistogramOutputReference <a name="OneDashboardPageWidgetHistogramOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramOutputReference.Initializer"></a>
 
@@ -65748,6 +66080,8 @@ public IResolvable|OneDashboardPageWidgetHistogram getInternalValue();
 
 ### OneDashboardPageWidgetHistogramUnitsList <a name="OneDashboardPageWidgetHistogramUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsList.Initializer"></a>
 
 ```java
@@ -65907,6 +66241,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramUnits> getInter
 
 
 ### OneDashboardPageWidgetHistogramUnitsOutputReference <a name="OneDashboardPageWidgetHistogramUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsOutputReference.Initializer"></a>
 
@@ -66246,6 +66582,8 @@ public IResolvable|OneDashboardPageWidgetHistogramUnits getInternalValue();
 
 ### OneDashboardPageWidgetHistogramUnitsSeriesOverridesList <a name="OneDashboardPageWidgetHistogramUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -66405,6 +66743,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetHistogramUnitsSeriesOver
 
 
 ### OneDashboardPageWidgetHistogramUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetHistogramUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetHistogramUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -66731,6 +67071,8 @@ public IResolvable|OneDashboardPageWidgetHistogramUnitsSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetJsonChartStylesGradientOutputReference <a name="OneDashboardPageWidgetJsonChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -67001,6 +67343,8 @@ public OneDashboardPageWidgetJsonChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetJsonChartStylesOutputReference <a name="OneDashboardPageWidgetJsonChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonChartStylesOutputReference.Initializer"></a>
 
@@ -67322,6 +67666,8 @@ public OneDashboardPageWidgetJsonChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetJsonColorsList <a name="OneDashboardPageWidgetJsonColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsList.Initializer"></a>
 
 ```java
@@ -67481,6 +67827,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonColors> getInternalV
 
 
 ### OneDashboardPageWidgetJsonColorsOutputReference <a name="OneDashboardPageWidgetJsonColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsOutputReference.Initializer"></a>
 
@@ -67849,6 +68197,8 @@ public IResolvable|OneDashboardPageWidgetJsonColors getInternalValue();
 
 ### OneDashboardPageWidgetJsonColorsSeriesOverridesList <a name="OneDashboardPageWidgetJsonColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -68008,6 +68358,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonColorsSeriesOverride
 
 
 ### OneDashboardPageWidgetJsonColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetJsonColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -68334,6 +68686,8 @@ public IResolvable|OneDashboardPageWidgetJsonColorsSeriesOverrides getInternalVa
 
 ### OneDashboardPageWidgetJsonDataFormatList <a name="OneDashboardPageWidgetJsonDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonDataFormatList.Initializer"></a>
 
 ```java
@@ -68493,6 +68847,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonDataFormat> getInter
 
 
 ### OneDashboardPageWidgetJsonDataFormatOutputReference <a name="OneDashboardPageWidgetJsonDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonDataFormatOutputReference.Initializer"></a>
 
@@ -68863,6 +69219,8 @@ public IResolvable|OneDashboardPageWidgetJsonDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetJsonInitialSortingOutputReference <a name="OneDashboardPageWidgetJsonInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -69156,6 +69514,8 @@ public OneDashboardPageWidgetJsonInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetJsonList <a name="OneDashboardPageWidgetJsonList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonList.Initializer"></a>
 
 ```java
@@ -69316,6 +69676,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJson> getInternalValue()
 
 ### OneDashboardPageWidgetJsonNrqlQueryList <a name="OneDashboardPageWidgetJsonNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNrqlQueryList.Initializer"></a>
 
 ```java
@@ -69475,6 +69837,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNrqlQuery> getIntern
 
 
 ### OneDashboardPageWidgetJsonNrqlQueryOutputReference <a name="OneDashboardPageWidgetJsonNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNrqlQueryOutputReference.Initializer"></a>
 
@@ -69794,6 +70158,8 @@ public IResolvable|OneDashboardPageWidgetJsonNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetJsonNullValuesList <a name="OneDashboardPageWidgetJsonNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesList.Initializer"></a>
 
 ```java
@@ -69953,6 +70319,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNullValues> getInter
 
 
 ### OneDashboardPageWidgetJsonNullValuesOutputReference <a name="OneDashboardPageWidgetJsonNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesOutputReference.Initializer"></a>
 
@@ -70292,6 +70660,8 @@ public IResolvable|OneDashboardPageWidgetJsonNullValues getInternalValue();
 
 ### OneDashboardPageWidgetJsonNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetJsonNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -70451,6 +70821,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonNullValuesSeriesOver
 
 
 ### OneDashboardPageWidgetJsonNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetJsonNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -70776,6 +71148,8 @@ public IResolvable|OneDashboardPageWidgetJsonNullValuesSeriesOverrides getIntern
 
 
 ### OneDashboardPageWidgetJsonOutputReference <a name="OneDashboardPageWidgetJsonOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonOutputReference.Initializer"></a>
 
@@ -71727,6 +72101,8 @@ public IResolvable|OneDashboardPageWidgetJson getInternalValue();
 
 ### OneDashboardPageWidgetJsonUnitsList <a name="OneDashboardPageWidgetJsonUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsList.Initializer"></a>
 
 ```java
@@ -71886,6 +72262,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonUnits> getInternalVa
 
 
 ### OneDashboardPageWidgetJsonUnitsOutputReference <a name="OneDashboardPageWidgetJsonUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsOutputReference.Initializer"></a>
 
@@ -72225,6 +72603,8 @@ public IResolvable|OneDashboardPageWidgetJsonUnits getInternalValue();
 
 ### OneDashboardPageWidgetJsonUnitsSeriesOverridesList <a name="OneDashboardPageWidgetJsonUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -72384,6 +72764,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetJsonUnitsSeriesOverrides
 
 
 ### OneDashboardPageWidgetJsonUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetJsonUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetJsonUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -72710,6 +73092,8 @@ public IResolvable|OneDashboardPageWidgetJsonUnitsSeriesOverrides getInternalVal
 
 ### OneDashboardPageWidgetLineChartStylesGradientOutputReference <a name="OneDashboardPageWidgetLineChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -72980,6 +73364,8 @@ public OneDashboardPageWidgetLineChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference <a name="OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsOutputReference.Initializer"></a>
 
@@ -73301,6 +73687,8 @@ public OneDashboardPageWidgetLineChartStylesLineWidths getInternalValue();
 
 ### OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList <a name="OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -73460,6 +73848,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartStylesLineWidth
 
 
 ### OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -73778,6 +74168,8 @@ public IResolvable|OneDashboardPageWidgetLineChartStylesLineWidthsSeriesOverride
 
 
 ### OneDashboardPageWidgetLineChartStylesOutputReference <a name="OneDashboardPageWidgetLineChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesOutputReference.Initializer"></a>
 
@@ -74183,6 +74575,8 @@ public OneDashboardPageWidgetLineChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetLineChartStylesPointTypesOutputReference <a name="OneDashboardPageWidgetLineChartStylesPointTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesOutputReference.Initializer"></a>
 
 ```java
@@ -74503,6 +74897,8 @@ public OneDashboardPageWidgetLineChartStylesPointTypes getInternalValue();
 
 ### OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList <a name="OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -74662,6 +75058,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartStylesPointType
 
 
 ### OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -74981,6 +75379,8 @@ public IResolvable|OneDashboardPageWidgetLineChartStylesPointTypesSeriesOverride
 
 ### OneDashboardPageWidgetLineChartTypesOutputReference <a name="OneDashboardPageWidgetLineChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -75272,6 +75672,8 @@ public OneDashboardPageWidgetLineChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetLineChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetLineChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -75431,6 +75833,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineChartTypesSeriesOver
 
 
 ### OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -75757,6 +76161,8 @@ public IResolvable|OneDashboardPageWidgetLineChartTypesSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetLineColorsList <a name="OneDashboardPageWidgetLineColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsList.Initializer"></a>
 
 ```java
@@ -75916,6 +76322,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineColors> getInternalV
 
 
 ### OneDashboardPageWidgetLineColorsOutputReference <a name="OneDashboardPageWidgetLineColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsOutputReference.Initializer"></a>
 
@@ -76284,6 +76692,8 @@ public IResolvable|OneDashboardPageWidgetLineColors getInternalValue();
 
 ### OneDashboardPageWidgetLineColorsSeriesOverridesList <a name="OneDashboardPageWidgetLineColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -76443,6 +76853,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineColorsSeriesOverride
 
 
 ### OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -76769,6 +77181,8 @@ public IResolvable|OneDashboardPageWidgetLineColorsSeriesOverrides getInternalVa
 
 ### OneDashboardPageWidgetLineDataFormatList <a name="OneDashboardPageWidgetLineDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineDataFormatList.Initializer"></a>
 
 ```java
@@ -76928,6 +77342,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineDataFormat> getInter
 
 
 ### OneDashboardPageWidgetLineDataFormatOutputReference <a name="OneDashboardPageWidgetLineDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineDataFormatOutputReference.Initializer"></a>
 
@@ -77298,6 +77714,8 @@ public IResolvable|OneDashboardPageWidgetLineDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetLineFormulasList <a name="OneDashboardPageWidgetLineFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineFormulasList.Initializer"></a>
 
 ```java
@@ -77457,6 +77875,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineFormulas> getInterna
 
 
 ### OneDashboardPageWidgetLineFormulasOutputReference <a name="OneDashboardPageWidgetLineFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineFormulasOutputReference.Initializer"></a>
 
@@ -77776,6 +78196,8 @@ public IResolvable|OneDashboardPageWidgetLineFormulas getInternalValue();
 
 ### OneDashboardPageWidgetLineInitialSortingOutputReference <a name="OneDashboardPageWidgetLineInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -78069,6 +78491,8 @@ public OneDashboardPageWidgetLineInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetLineList <a name="OneDashboardPageWidgetLineList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineList.Initializer"></a>
 
 ```java
@@ -78229,6 +78653,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLine> getInternalValue()
 
 ### OneDashboardPageWidgetLineNrqlQueryList <a name="OneDashboardPageWidgetLineNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNrqlQueryList.Initializer"></a>
 
 ```java
@@ -78388,6 +78814,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNrqlQuery> getIntern
 
 
 ### OneDashboardPageWidgetLineNrqlQueryOutputReference <a name="OneDashboardPageWidgetLineNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNrqlQueryOutputReference.Initializer"></a>
 
@@ -78707,6 +79135,8 @@ public IResolvable|OneDashboardPageWidgetLineNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetLineNullValuesList <a name="OneDashboardPageWidgetLineNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesList.Initializer"></a>
 
 ```java
@@ -78866,6 +79296,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNullValues> getInter
 
 
 ### OneDashboardPageWidgetLineNullValuesOutputReference <a name="OneDashboardPageWidgetLineNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesOutputReference.Initializer"></a>
 
@@ -79205,6 +79637,8 @@ public IResolvable|OneDashboardPageWidgetLineNullValues getInternalValue();
 
 ### OneDashboardPageWidgetLineNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetLineNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -79364,6 +79798,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineNullValuesSeriesOver
 
 
 ### OneDashboardPageWidgetLineNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -79689,6 +80125,8 @@ public IResolvable|OneDashboardPageWidgetLineNullValuesSeriesOverrides getIntern
 
 
 ### OneDashboardPageWidgetLineOutputReference <a name="OneDashboardPageWidgetLineOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineOutputReference.Initializer"></a>
 
@@ -80979,6 +81417,8 @@ public IResolvable|OneDashboardPageWidgetLine getInternalValue();
 
 ### OneDashboardPageWidgetLineThresholdList <a name="OneDashboardPageWidgetLineThresholdList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineThresholdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineThresholdList.Initializer"></a>
 
 ```java
@@ -81138,6 +81578,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineThreshold> getIntern
 
 
 ### OneDashboardPageWidgetLineThresholdOutputReference <a name="OneDashboardPageWidgetLineThresholdOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineThresholdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineThresholdOutputReference.Initializer"></a>
 
@@ -81522,6 +81964,8 @@ public IResolvable|OneDashboardPageWidgetLineThreshold getInternalValue();
 
 ### OneDashboardPageWidgetLineTooltipOutputReference <a name="OneDashboardPageWidgetLineTooltipOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineTooltipOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineTooltipOutputReference.Initializer"></a>
 
 ```java
@@ -81793,6 +82237,8 @@ public OneDashboardPageWidgetLineTooltip getInternalValue();
 
 ### OneDashboardPageWidgetLineUnitsList <a name="OneDashboardPageWidgetLineUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsList.Initializer"></a>
 
 ```java
@@ -81952,6 +82398,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnits> getInternalVa
 
 
 ### OneDashboardPageWidgetLineUnitsOutputReference <a name="OneDashboardPageWidgetLineUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsOutputReference.Initializer"></a>
 
@@ -82291,6 +82739,8 @@ public IResolvable|OneDashboardPageWidgetLineUnits getInternalValue();
 
 ### OneDashboardPageWidgetLineUnitsSeriesOverridesList <a name="OneDashboardPageWidgetLineUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -82450,6 +82900,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnitsSeriesOverrides
 
 
 ### OneDashboardPageWidgetLineUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -82776,6 +83228,8 @@ public IResolvable|OneDashboardPageWidgetLineUnitsSeriesOverrides getInternalVal
 
 ### OneDashboardPageWidgetLineUnstableChartTypesOutputReference <a name="OneDashboardPageWidgetLineUnstableChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -83067,6 +83521,8 @@ public OneDashboardPageWidgetLineUnstableChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -83226,6 +83682,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLineUnstableChartTypesSe
 
 
 ### OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineUnstableChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -83551,6 +84009,8 @@ public IResolvable|OneDashboardPageWidgetLineUnstableChartTypesSeriesOverrides g
 
 
 ### OneDashboardPageWidgetLineYAxisRightOutputReference <a name="OneDashboardPageWidgetLineYAxisRightOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineYAxisRightOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLineYAxisRightOutputReference.Initializer"></a>
 
@@ -83946,6 +84406,8 @@ public OneDashboardPageWidgetLineYAxisRight getInternalValue();
 
 ### OneDashboardPageWidgetLogTableChartStylesGradientOutputReference <a name="OneDashboardPageWidgetLogTableChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -84216,6 +84678,8 @@ public OneDashboardPageWidgetLogTableChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetLogTableChartStylesOutputReference <a name="OneDashboardPageWidgetLogTableChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableChartStylesOutputReference.Initializer"></a>
 
@@ -84537,6 +85001,8 @@ public OneDashboardPageWidgetLogTableChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetLogTableColorsList <a name="OneDashboardPageWidgetLogTableColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsList.Initializer"></a>
 
 ```java
@@ -84696,6 +85162,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableColors> getInter
 
 
 ### OneDashboardPageWidgetLogTableColorsOutputReference <a name="OneDashboardPageWidgetLogTableColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsOutputReference.Initializer"></a>
 
@@ -85064,6 +85532,8 @@ public IResolvable|OneDashboardPageWidgetLogTableColors getInternalValue();
 
 ### OneDashboardPageWidgetLogTableColorsSeriesOverridesList <a name="OneDashboardPageWidgetLogTableColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -85223,6 +85693,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableColorsSeriesOver
 
 
 ### OneDashboardPageWidgetLogTableColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLogTableColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -85549,6 +86021,8 @@ public IResolvable|OneDashboardPageWidgetLogTableColorsSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetLogTableDataFormatList <a name="OneDashboardPageWidgetLogTableDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableDataFormatList.Initializer"></a>
 
 ```java
@@ -85708,6 +86182,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableDataFormat> getI
 
 
 ### OneDashboardPageWidgetLogTableDataFormatOutputReference <a name="OneDashboardPageWidgetLogTableDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableDataFormatOutputReference.Initializer"></a>
 
@@ -86078,6 +86554,8 @@ public IResolvable|OneDashboardPageWidgetLogTableDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetLogTableInitialSortingOutputReference <a name="OneDashboardPageWidgetLogTableInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -86371,6 +86849,8 @@ public OneDashboardPageWidgetLogTableInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetLogTableList <a name="OneDashboardPageWidgetLogTableList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableList.Initializer"></a>
 
 ```java
@@ -86531,6 +87011,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTable> getInternalVal
 
 ### OneDashboardPageWidgetLogTableNrqlQueryList <a name="OneDashboardPageWidgetLogTableNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNrqlQueryList.Initializer"></a>
 
 ```java
@@ -86690,6 +87172,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNrqlQuery> getIn
 
 
 ### OneDashboardPageWidgetLogTableNrqlQueryOutputReference <a name="OneDashboardPageWidgetLogTableNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNrqlQueryOutputReference.Initializer"></a>
 
@@ -87009,6 +87493,8 @@ public IResolvable|OneDashboardPageWidgetLogTableNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetLogTableNullValuesList <a name="OneDashboardPageWidgetLogTableNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesList.Initializer"></a>
 
 ```java
@@ -87168,6 +87654,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNullValues> getI
 
 
 ### OneDashboardPageWidgetLogTableNullValuesOutputReference <a name="OneDashboardPageWidgetLogTableNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesOutputReference.Initializer"></a>
 
@@ -87507,6 +87995,8 @@ public IResolvable|OneDashboardPageWidgetLogTableNullValues getInternalValue();
 
 ### OneDashboardPageWidgetLogTableNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetLogTableNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -87666,6 +88156,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableNullValuesSeries
 
 
 ### OneDashboardPageWidgetLogTableNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLogTableNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -87991,6 +88483,8 @@ public IResolvable|OneDashboardPageWidgetLogTableNullValuesSeriesOverrides getIn
 
 
 ### OneDashboardPageWidgetLogTableOutputReference <a name="OneDashboardPageWidgetLogTableOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableOutputReference.Initializer"></a>
 
@@ -88942,6 +89436,8 @@ public IResolvable|OneDashboardPageWidgetLogTable getInternalValue();
 
 ### OneDashboardPageWidgetLogTableUnitsList <a name="OneDashboardPageWidgetLogTableUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsList.Initializer"></a>
 
 ```java
@@ -89101,6 +89597,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableUnits> getIntern
 
 
 ### OneDashboardPageWidgetLogTableUnitsOutputReference <a name="OneDashboardPageWidgetLogTableUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsOutputReference.Initializer"></a>
 
@@ -89440,6 +89938,8 @@ public IResolvable|OneDashboardPageWidgetLogTableUnits getInternalValue();
 
 ### OneDashboardPageWidgetLogTableUnitsSeriesOverridesList <a name="OneDashboardPageWidgetLogTableUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -89599,6 +90099,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetLogTableUnitsSeriesOverr
 
 
 ### OneDashboardPageWidgetLogTableUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetLogTableUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetLogTableUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -89925,6 +90427,8 @@ public IResolvable|OneDashboardPageWidgetLogTableUnitsSeriesOverrides getInterna
 
 ### OneDashboardPageWidgetMarkdownChartStylesGradientOutputReference <a name="OneDashboardPageWidgetMarkdownChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -90195,6 +90699,8 @@ public OneDashboardPageWidgetMarkdownChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetMarkdownChartStylesOutputReference <a name="OneDashboardPageWidgetMarkdownChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownChartStylesOutputReference.Initializer"></a>
 
@@ -90516,6 +91022,8 @@ public OneDashboardPageWidgetMarkdownChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownColorsList <a name="OneDashboardPageWidgetMarkdownColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsList.Initializer"></a>
 
 ```java
@@ -90675,6 +91183,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownColors> getInter
 
 
 ### OneDashboardPageWidgetMarkdownColorsOutputReference <a name="OneDashboardPageWidgetMarkdownColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsOutputReference.Initializer"></a>
 
@@ -91043,6 +91553,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownColors getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownColorsSeriesOverridesList <a name="OneDashboardPageWidgetMarkdownColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -91202,6 +91714,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownColorsSeriesOver
 
 
 ### OneDashboardPageWidgetMarkdownColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetMarkdownColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -91528,6 +92042,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownColorsSeriesOverrides getIntern
 
 ### OneDashboardPageWidgetMarkdownDataFormatList <a name="OneDashboardPageWidgetMarkdownDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownDataFormatList.Initializer"></a>
 
 ```java
@@ -91687,6 +92203,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownDataFormat> getI
 
 
 ### OneDashboardPageWidgetMarkdownDataFormatOutputReference <a name="OneDashboardPageWidgetMarkdownDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownDataFormatOutputReference.Initializer"></a>
 
@@ -92057,6 +92575,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownInitialSortingOutputReference <a name="OneDashboardPageWidgetMarkdownInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -92350,6 +92870,8 @@ public OneDashboardPageWidgetMarkdownInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownList <a name="OneDashboardPageWidgetMarkdownList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownList.Initializer"></a>
 
 ```java
@@ -92510,6 +93032,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdown> getInternalVal
 
 ### OneDashboardPageWidgetMarkdownNullValuesList <a name="OneDashboardPageWidgetMarkdownNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesList.Initializer"></a>
 
 ```java
@@ -92669,6 +93193,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownNullValues> getI
 
 
 ### OneDashboardPageWidgetMarkdownNullValuesOutputReference <a name="OneDashboardPageWidgetMarkdownNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesOutputReference.Initializer"></a>
 
@@ -93008,6 +93534,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownNullValues getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -93167,6 +93695,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownNullValuesSeries
 
 
 ### OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -93492,6 +94022,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownNullValuesSeriesOverrides getIn
 
 
 ### OneDashboardPageWidgetMarkdownOutputReference <a name="OneDashboardPageWidgetMarkdownOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownOutputReference.Initializer"></a>
 
@@ -94430,6 +94962,8 @@ public IResolvable|OneDashboardPageWidgetMarkdown getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownUnitsList <a name="OneDashboardPageWidgetMarkdownUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsList.Initializer"></a>
 
 ```java
@@ -94589,6 +95123,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownUnits> getIntern
 
 
 ### OneDashboardPageWidgetMarkdownUnitsOutputReference <a name="OneDashboardPageWidgetMarkdownUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsOutputReference.Initializer"></a>
 
@@ -94928,6 +95464,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownUnits getInternalValue();
 
 ### OneDashboardPageWidgetMarkdownUnitsSeriesOverridesList <a name="OneDashboardPageWidgetMarkdownUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -95087,6 +95625,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetMarkdownUnitsSeriesOverr
 
 
 ### OneDashboardPageWidgetMarkdownUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetMarkdownUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetMarkdownUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -95413,6 +95953,8 @@ public IResolvable|OneDashboardPageWidgetMarkdownUnitsSeriesOverrides getInterna
 
 ### OneDashboardPageWidgetPieChartStylesGradientOutputReference <a name="OneDashboardPageWidgetPieChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -95683,6 +96225,8 @@ public OneDashboardPageWidgetPieChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetPieChartStylesOutputReference <a name="OneDashboardPageWidgetPieChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieChartStylesOutputReference.Initializer"></a>
 
@@ -96004,6 +96548,8 @@ public OneDashboardPageWidgetPieChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetPieColorsList <a name="OneDashboardPageWidgetPieColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsList.Initializer"></a>
 
 ```java
@@ -96163,6 +96709,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieColors> getInternalVa
 
 
 ### OneDashboardPageWidgetPieColorsOutputReference <a name="OneDashboardPageWidgetPieColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsOutputReference.Initializer"></a>
 
@@ -96531,6 +97079,8 @@ public IResolvable|OneDashboardPageWidgetPieColors getInternalValue();
 
 ### OneDashboardPageWidgetPieColorsSeriesOverridesList <a name="OneDashboardPageWidgetPieColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -96690,6 +97240,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieColorsSeriesOverrides
 
 
 ### OneDashboardPageWidgetPieColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetPieColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -97016,6 +97568,8 @@ public IResolvable|OneDashboardPageWidgetPieColorsSeriesOverrides getInternalVal
 
 ### OneDashboardPageWidgetPieDataFormatList <a name="OneDashboardPageWidgetPieDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieDataFormatList.Initializer"></a>
 
 ```java
@@ -97175,6 +97729,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieDataFormat> getIntern
 
 
 ### OneDashboardPageWidgetPieDataFormatOutputReference <a name="OneDashboardPageWidgetPieDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieDataFormatOutputReference.Initializer"></a>
 
@@ -97545,6 +98101,8 @@ public IResolvable|OneDashboardPageWidgetPieDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetPieFormulasList <a name="OneDashboardPageWidgetPieFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieFormulasList.Initializer"></a>
 
 ```java
@@ -97704,6 +98262,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieFormulas> getInternal
 
 
 ### OneDashboardPageWidgetPieFormulasOutputReference <a name="OneDashboardPageWidgetPieFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieFormulasOutputReference.Initializer"></a>
 
@@ -98023,6 +98583,8 @@ public IResolvable|OneDashboardPageWidgetPieFormulas getInternalValue();
 
 ### OneDashboardPageWidgetPieInitialSortingOutputReference <a name="OneDashboardPageWidgetPieInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -98316,6 +98878,8 @@ public OneDashboardPageWidgetPieInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetPieList <a name="OneDashboardPageWidgetPieList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieList.Initializer"></a>
 
 ```java
@@ -98476,6 +99040,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPie> getInternalValue();
 
 ### OneDashboardPageWidgetPieNrqlQueryList <a name="OneDashboardPageWidgetPieNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNrqlQueryList.Initializer"></a>
 
 ```java
@@ -98635,6 +99201,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNrqlQuery> getInterna
 
 
 ### OneDashboardPageWidgetPieNrqlQueryOutputReference <a name="OneDashboardPageWidgetPieNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNrqlQueryOutputReference.Initializer"></a>
 
@@ -98954,6 +99522,8 @@ public IResolvable|OneDashboardPageWidgetPieNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetPieNullValuesList <a name="OneDashboardPageWidgetPieNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesList.Initializer"></a>
 
 ```java
@@ -99113,6 +99683,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNullValues> getIntern
 
 
 ### OneDashboardPageWidgetPieNullValuesOutputReference <a name="OneDashboardPageWidgetPieNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesOutputReference.Initializer"></a>
 
@@ -99452,6 +100024,8 @@ public IResolvable|OneDashboardPageWidgetPieNullValues getInternalValue();
 
 ### OneDashboardPageWidgetPieNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetPieNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -99611,6 +100185,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieNullValuesSeriesOverr
 
 
 ### OneDashboardPageWidgetPieNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetPieNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -99936,6 +100512,8 @@ public IResolvable|OneDashboardPageWidgetPieNullValuesSeriesOverrides getInterna
 
 
 ### OneDashboardPageWidgetPieOutputReference <a name="OneDashboardPageWidgetPieOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieOutputReference.Initializer"></a>
 
@@ -100987,6 +101565,8 @@ public IResolvable|OneDashboardPageWidgetPie getInternalValue();
 
 ### OneDashboardPageWidgetPieUnitsList <a name="OneDashboardPageWidgetPieUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsList.Initializer"></a>
 
 ```java
@@ -101146,6 +101726,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieUnits> getInternalVal
 
 
 ### OneDashboardPageWidgetPieUnitsOutputReference <a name="OneDashboardPageWidgetPieUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsOutputReference.Initializer"></a>
 
@@ -101485,6 +102067,8 @@ public IResolvable|OneDashboardPageWidgetPieUnits getInternalValue();
 
 ### OneDashboardPageWidgetPieUnitsSeriesOverridesList <a name="OneDashboardPageWidgetPieUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -101644,6 +102228,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetPieUnitsSeriesOverrides>
 
 
 ### OneDashboardPageWidgetPieUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetPieUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetPieUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -101970,6 +102556,8 @@ public IResolvable|OneDashboardPageWidgetPieUnitsSeriesOverrides getInternalValu
 
 ### OneDashboardPageWidgetStackedBarChartStylesGradientOutputReference <a name="OneDashboardPageWidgetStackedBarChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -102240,6 +102828,8 @@ public OneDashboardPageWidgetStackedBarChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetStackedBarChartStylesOutputReference <a name="OneDashboardPageWidgetStackedBarChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartStylesOutputReference.Initializer"></a>
 
@@ -102532,6 +103122,8 @@ public OneDashboardPageWidgetStackedBarChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarChartTypesOutputReference <a name="OneDashboardPageWidgetStackedBarChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -102823,6 +103415,8 @@ public OneDashboardPageWidgetStackedBarChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -102982,6 +103576,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarChartTypesSeri
 
 
 ### OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -103308,6 +103904,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarChartTypesSeriesOverrides get
 
 ### OneDashboardPageWidgetStackedBarColorsList <a name="OneDashboardPageWidgetStackedBarColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsList.Initializer"></a>
 
 ```java
@@ -103467,6 +104065,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarColors> getInt
 
 
 ### OneDashboardPageWidgetStackedBarColorsOutputReference <a name="OneDashboardPageWidgetStackedBarColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsOutputReference.Initializer"></a>
 
@@ -103835,6 +104435,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarColors getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarColorsSeriesOverridesList <a name="OneDashboardPageWidgetStackedBarColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -103994,6 +104596,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarColorsSeriesOv
 
 
 ### OneDashboardPageWidgetStackedBarColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetStackedBarColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -104320,6 +104924,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarColorsSeriesOverrides getInte
 
 ### OneDashboardPageWidgetStackedBarDataFormatList <a name="OneDashboardPageWidgetStackedBarDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarDataFormatList.Initializer"></a>
 
 ```java
@@ -104479,6 +105085,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarDataFormat> ge
 
 
 ### OneDashboardPageWidgetStackedBarDataFormatOutputReference <a name="OneDashboardPageWidgetStackedBarDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarDataFormatOutputReference.Initializer"></a>
 
@@ -104849,6 +105457,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarDataFormat getInternalValue()
 
 ### OneDashboardPageWidgetStackedBarFormulasList <a name="OneDashboardPageWidgetStackedBarFormulasList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarFormulasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarFormulasList.Initializer"></a>
 
 ```java
@@ -105008,6 +105618,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarFormulas> getI
 
 
 ### OneDashboardPageWidgetStackedBarFormulasOutputReference <a name="OneDashboardPageWidgetStackedBarFormulasOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarFormulasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarFormulasOutputReference.Initializer"></a>
 
@@ -105327,6 +105939,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarFormulas getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarInitialSortingOutputReference <a name="OneDashboardPageWidgetStackedBarInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -105620,6 +106234,8 @@ public OneDashboardPageWidgetStackedBarInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarList <a name="OneDashboardPageWidgetStackedBarList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarList.Initializer"></a>
 
 ```java
@@ -105780,6 +106396,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBar> getInternalV
 
 ### OneDashboardPageWidgetStackedBarNrqlQueryList <a name="OneDashboardPageWidgetStackedBarNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNrqlQueryList.Initializer"></a>
 
 ```java
@@ -105939,6 +106557,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNrqlQuery> get
 
 
 ### OneDashboardPageWidgetStackedBarNrqlQueryOutputReference <a name="OneDashboardPageWidgetStackedBarNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNrqlQueryOutputReference.Initializer"></a>
 
@@ -106258,6 +106878,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarNullValuesList <a name="OneDashboardPageWidgetStackedBarNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesList.Initializer"></a>
 
 ```java
@@ -106417,6 +107039,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNullValues> ge
 
 
 ### OneDashboardPageWidgetStackedBarNullValuesOutputReference <a name="OneDashboardPageWidgetStackedBarNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesOutputReference.Initializer"></a>
 
@@ -106756,6 +107380,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarNullValues getInternalValue()
 
 ### OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -106915,6 +107541,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarNullValuesSeri
 
 
 ### OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -107240,6 +107868,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarNullValuesSeriesOverrides get
 
 
 ### OneDashboardPageWidgetStackedBarOutputReference <a name="OneDashboardPageWidgetStackedBarOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarOutputReference.Initializer"></a>
 
@@ -108359,6 +108989,8 @@ public IResolvable|OneDashboardPageWidgetStackedBar getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarTooltipOutputReference <a name="OneDashboardPageWidgetStackedBarTooltipOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarTooltipOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarTooltipOutputReference.Initializer"></a>
 
 ```java
@@ -108630,6 +109262,8 @@ public OneDashboardPageWidgetStackedBarTooltip getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarUnitsList <a name="OneDashboardPageWidgetStackedBarUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsList.Initializer"></a>
 
 ```java
@@ -108789,6 +109423,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnits> getInte
 
 
 ### OneDashboardPageWidgetStackedBarUnitsOutputReference <a name="OneDashboardPageWidgetStackedBarUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsOutputReference.Initializer"></a>
 
@@ -109128,6 +109764,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarUnits getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarUnitsSeriesOverridesList <a name="OneDashboardPageWidgetStackedBarUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -109287,6 +109925,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnitsSeriesOve
 
 
 ### OneDashboardPageWidgetStackedBarUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetStackedBarUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -109613,6 +110253,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarUnitsSeriesOverrides getInter
 
 ### OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference <a name="OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesOutputReference.Initializer"></a>
 
 ```java
@@ -109904,6 +110546,8 @@ public OneDashboardPageWidgetStackedBarUnstableChartTypes getInternalValue();
 
 ### OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList <a name="OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -110063,6 +110707,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetStackedBarUnstableChartT
 
 
 ### OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -110389,6 +111035,8 @@ public IResolvable|OneDashboardPageWidgetStackedBarUnstableChartTypesSeriesOverr
 
 ### OneDashboardPageWidgetTableChartStylesGradientOutputReference <a name="OneDashboardPageWidgetTableChartStylesGradientOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStylesGradientOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStylesGradientOutputReference.Initializer"></a>
 
 ```java
@@ -110659,6 +111307,8 @@ public OneDashboardPageWidgetTableChartStylesGradient getInternalValue();
 
 
 ### OneDashboardPageWidgetTableChartStylesOutputReference <a name="OneDashboardPageWidgetTableChartStylesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStylesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableChartStylesOutputReference.Initializer"></a>
 
@@ -110980,6 +111630,8 @@ public OneDashboardPageWidgetTableChartStyles getInternalValue();
 
 ### OneDashboardPageWidgetTableColorsList <a name="OneDashboardPageWidgetTableColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsList.Initializer"></a>
 
 ```java
@@ -111139,6 +111791,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableColors> getInternal
 
 
 ### OneDashboardPageWidgetTableColorsOutputReference <a name="OneDashboardPageWidgetTableColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsOutputReference.Initializer"></a>
 
@@ -111507,6 +112161,8 @@ public IResolvable|OneDashboardPageWidgetTableColors getInternalValue();
 
 ### OneDashboardPageWidgetTableColorsSeriesOverridesList <a name="OneDashboardPageWidgetTableColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -111666,6 +112322,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableColorsSeriesOverrid
 
 
 ### OneDashboardPageWidgetTableColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTableColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -111992,6 +112650,8 @@ public IResolvable|OneDashboardPageWidgetTableColorsSeriesOverrides getInternalV
 
 ### OneDashboardPageWidgetTableDataFormatList <a name="OneDashboardPageWidgetTableDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableDataFormatList.Initializer"></a>
 
 ```java
@@ -112151,6 +112811,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableDataFormat> getInte
 
 
 ### OneDashboardPageWidgetTableDataFormatOutputReference <a name="OneDashboardPageWidgetTableDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableDataFormatOutputReference.Initializer"></a>
 
@@ -112521,6 +113183,8 @@ public IResolvable|OneDashboardPageWidgetTableDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetTableHiddenColumnsList <a name="OneDashboardPageWidgetTableHiddenColumnsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableHiddenColumnsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableHiddenColumnsList.Initializer"></a>
 
 ```java
@@ -112680,6 +113344,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableHiddenColumns> getI
 
 
 ### OneDashboardPageWidgetTableHiddenColumnsOutputReference <a name="OneDashboardPageWidgetTableHiddenColumnsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableHiddenColumnsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableHiddenColumnsOutputReference.Initializer"></a>
 
@@ -112969,6 +113635,8 @@ public IResolvable|OneDashboardPageWidgetTableHiddenColumns getInternalValue();
 
 
 ### OneDashboardPageWidgetTableInitialSortingOutputReference <a name="OneDashboardPageWidgetTableInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableInitialSortingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableInitialSortingOutputReference.Initializer"></a>
 
@@ -113263,6 +113931,8 @@ public OneDashboardPageWidgetTableInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetTableList <a name="OneDashboardPageWidgetTableList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableList.Initializer"></a>
 
 ```java
@@ -113423,6 +114093,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTable> getInternalValue(
 
 ### OneDashboardPageWidgetTableNrqlQueryList <a name="OneDashboardPageWidgetTableNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNrqlQueryList.Initializer"></a>
 
 ```java
@@ -113582,6 +114254,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNrqlQuery> getInter
 
 
 ### OneDashboardPageWidgetTableNrqlQueryOutputReference <a name="OneDashboardPageWidgetTableNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNrqlQueryOutputReference.Initializer"></a>
 
@@ -113901,6 +114575,8 @@ public IResolvable|OneDashboardPageWidgetTableNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetTableNullValuesList <a name="OneDashboardPageWidgetTableNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesList.Initializer"></a>
 
 ```java
@@ -114060,6 +114736,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNullValues> getInte
 
 
 ### OneDashboardPageWidgetTableNullValuesOutputReference <a name="OneDashboardPageWidgetTableNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesOutputReference.Initializer"></a>
 
@@ -114399,6 +115077,8 @@ public IResolvable|OneDashboardPageWidgetTableNullValues getInternalValue();
 
 ### OneDashboardPageWidgetTableNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetTableNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -114558,6 +115238,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableNullValuesSeriesOve
 
 
 ### OneDashboardPageWidgetTableNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTableNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -114883,6 +115565,8 @@ public IResolvable|OneDashboardPageWidgetTableNullValuesSeriesOverrides getInter
 
 
 ### OneDashboardPageWidgetTableOutputReference <a name="OneDashboardPageWidgetTableOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableOutputReference.Initializer"></a>
 
@@ -115976,6 +116660,8 @@ public IResolvable|OneDashboardPageWidgetTable getInternalValue();
 
 ### OneDashboardPageWidgetTableThresholdList <a name="OneDashboardPageWidgetTableThresholdList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableThresholdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableThresholdList.Initializer"></a>
 
 ```java
@@ -116135,6 +116821,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableThreshold> getInter
 
 
 ### OneDashboardPageWidgetTableThresholdOutputReference <a name="OneDashboardPageWidgetTableThresholdOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableThresholdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableThresholdOutputReference.Initializer"></a>
 
@@ -116519,6 +117207,8 @@ public IResolvable|OneDashboardPageWidgetTableThreshold getInternalValue();
 
 ### OneDashboardPageWidgetTableUnitsList <a name="OneDashboardPageWidgetTableUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsList.Initializer"></a>
 
 ```java
@@ -116678,6 +117368,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableUnits> getInternalV
 
 
 ### OneDashboardPageWidgetTableUnitsOutputReference <a name="OneDashboardPageWidgetTableUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsOutputReference.Initializer"></a>
 
@@ -117017,6 +117709,8 @@ public IResolvable|OneDashboardPageWidgetTableUnits getInternalValue();
 
 ### OneDashboardPageWidgetTableUnitsSeriesOverridesList <a name="OneDashboardPageWidgetTableUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -117176,6 +117870,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTableUnitsSeriesOverride
 
 
 ### OneDashboardPageWidgetTableUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTableUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTableUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -117502,6 +118198,8 @@ public IResolvable|OneDashboardPageWidgetTableUnitsSeriesOverrides getInternalVa
 
 ### OneDashboardPageWidgetTreemapColorsList <a name="OneDashboardPageWidgetTreemapColorsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsList.Initializer"></a>
 
 ```java
@@ -117661,6 +118359,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapColors> getIntern
 
 
 ### OneDashboardPageWidgetTreemapColorsOutputReference <a name="OneDashboardPageWidgetTreemapColorsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsOutputReference.Initializer"></a>
 
@@ -118058,6 +118758,8 @@ public IResolvable|OneDashboardPageWidgetTreemapColors getInternalValue();
 
 ### OneDashboardPageWidgetTreemapColorsSeriesOverridesList <a name="OneDashboardPageWidgetTreemapColorsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -118217,6 +118919,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapColorsSeriesOverr
 
 
 ### OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapColorsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -118543,6 +119247,8 @@ public IResolvable|OneDashboardPageWidgetTreemapColorsSeriesOverrides getInterna
 
 ### OneDashboardPageWidgetTreemapDataFormatList <a name="OneDashboardPageWidgetTreemapDataFormatList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapDataFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapDataFormatList.Initializer"></a>
 
 ```java
@@ -118702,6 +119408,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapDataFormat> getIn
 
 
 ### OneDashboardPageWidgetTreemapDataFormatOutputReference <a name="OneDashboardPageWidgetTreemapDataFormatOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapDataFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapDataFormatOutputReference.Initializer"></a>
 
@@ -119072,6 +119780,8 @@ public IResolvable|OneDashboardPageWidgetTreemapDataFormat getInternalValue();
 
 ### OneDashboardPageWidgetTreemapInitialSortingOutputReference <a name="OneDashboardPageWidgetTreemapInitialSortingOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapInitialSortingOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapInitialSortingOutputReference.Initializer"></a>
 
 ```java
@@ -119365,6 +120075,8 @@ public OneDashboardPageWidgetTreemapInitialSorting getInternalValue();
 
 ### OneDashboardPageWidgetTreemapList <a name="OneDashboardPageWidgetTreemapList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapList.Initializer"></a>
 
 ```java
@@ -119525,6 +120237,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemap> getInternalValu
 
 ### OneDashboardPageWidgetTreemapNrqlQueryList <a name="OneDashboardPageWidgetTreemapNrqlQueryList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNrqlQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNrqlQueryList.Initializer"></a>
 
 ```java
@@ -119684,6 +120398,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNrqlQuery> getInt
 
 
 ### OneDashboardPageWidgetTreemapNrqlQueryOutputReference <a name="OneDashboardPageWidgetTreemapNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNrqlQueryOutputReference.Initializer"></a>
 
@@ -120003,6 +120719,8 @@ public IResolvable|OneDashboardPageWidgetTreemapNrqlQuery getInternalValue();
 
 ### OneDashboardPageWidgetTreemapNullValuesList <a name="OneDashboardPageWidgetTreemapNullValuesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesList.Initializer"></a>
 
 ```java
@@ -120162,6 +120880,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNullValues> getIn
 
 
 ### OneDashboardPageWidgetTreemapNullValuesOutputReference <a name="OneDashboardPageWidgetTreemapNullValuesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesOutputReference.Initializer"></a>
 
@@ -120501,6 +121221,8 @@ public IResolvable|OneDashboardPageWidgetTreemapNullValues getInternalValue();
 
 ### OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList <a name="OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -120660,6 +121382,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapNullValuesSeriesO
 
 
 ### OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapNullValuesSeriesOverridesOutputReference.Initializer"></a>
 
@@ -120985,6 +121709,8 @@ public IResolvable|OneDashboardPageWidgetTreemapNullValuesSeriesOverrides getInt
 
 
 ### OneDashboardPageWidgetTreemapOutputReference <a name="OneDashboardPageWidgetTreemapOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapOutputReference.Initializer"></a>
 
@@ -121894,6 +122620,8 @@ public IResolvable|OneDashboardPageWidgetTreemap getInternalValue();
 
 ### OneDashboardPageWidgetTreemapUnitsList <a name="OneDashboardPageWidgetTreemapUnitsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsList.Initializer"></a>
 
 ```java
@@ -122053,6 +122781,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapUnits> getInterna
 
 
 ### OneDashboardPageWidgetTreemapUnitsOutputReference <a name="OneDashboardPageWidgetTreemapUnitsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsOutputReference.Initializer"></a>
 
@@ -122392,6 +123122,8 @@ public IResolvable|OneDashboardPageWidgetTreemapUnits getInternalValue();
 
 ### OneDashboardPageWidgetTreemapUnitsSeriesOverridesList <a name="OneDashboardPageWidgetTreemapUnitsSeriesOverridesList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsSeriesOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsSeriesOverridesList.Initializer"></a>
 
 ```java
@@ -122551,6 +123283,8 @@ public IResolvable|java.util.List<OneDashboardPageWidgetTreemapUnitsSeriesOverri
 
 
 ### OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference <a name="OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardPageWidgetTreemapUnitsSeriesOverridesOutputReference.Initializer"></a>
 
@@ -122877,6 +123611,8 @@ public IResolvable|OneDashboardPageWidgetTreemapUnitsSeriesOverrides getInternal
 
 ### OneDashboardVariableItemList <a name="OneDashboardVariableItemList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableItemList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableItemList.Initializer"></a>
 
 ```java
@@ -123036,6 +123772,8 @@ public IResolvable|java.util.List<OneDashboardVariableItem> getInternalValue();
 
 
 ### OneDashboardVariableItemOutputReference <a name="OneDashboardVariableItemOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableItemOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableItemOutputReference.Initializer"></a>
 
@@ -123355,6 +124093,8 @@ public IResolvable|OneDashboardVariableItem getInternalValue();
 
 ### OneDashboardVariableList <a name="OneDashboardVariableList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableList.Initializer"></a>
 
 ```java
@@ -123514,6 +124254,8 @@ public IResolvable|java.util.List<OneDashboardVariable> getInternalValue();
 
 
 ### OneDashboardVariableNrqlQueryOutputReference <a name="OneDashboardVariableNrqlQueryOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableNrqlQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableNrqlQueryOutputReference.Initializer"></a>
 
@@ -123815,6 +124557,8 @@ public OneDashboardVariableNrqlQuery getInternalValue();
 
 ### OneDashboardVariableOptionsList <a name="OneDashboardVariableOptionsList" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOptionsList.Initializer"></a>
 
 ```java
@@ -123974,6 +124718,8 @@ public IResolvable|java.util.List<OneDashboardVariableOptions> getInternalValue(
 
 
 ### OneDashboardVariableOptionsOutputReference <a name="OneDashboardVariableOptionsOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOptionsOutputReference.Initializer"></a>
 
@@ -124357,6 +125103,8 @@ public IResolvable|OneDashboardVariableOptions getInternalValue();
 
 
 ### OneDashboardVariableOutputReference <a name="OneDashboardVariableOutputReference" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-newrelic.oneDashboard.OneDashboardVariableOutputReference.Initializer"></a>
 
